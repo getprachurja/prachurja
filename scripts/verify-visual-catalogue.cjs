@@ -15,6 +15,16 @@ await page.locator('.plant-card').first().getByRole('button',{name:'Add to cart'
 await page.goto(base+'/cart');await page.getByText('₹349 each · ₹349 total').waitFor();
 await page.goto(base+'/balcony-catalogue');
 if(await page.locator('.combo-card').count()!==8)throw Error('Missing combos');
+for(const route of ['/','/balcony-gardens']){
+ await page.goto(base+route);
+ if(await page.locator('.combo-preview-card').count()!==8)throw Error('Missing visible combo previews '+route);
+}
+for(const route of ['/combo-packs','/packages']){
+ await page.goto(base+route);
+ await page.getByRole('heading',{name:'Vastu Combo Packages',exact:true}).waitFor();
+ if(await page.locator('.combo-card').count()!==8)throw Error('Wrong packages route '+route);
+}
+await page.goto(base+'/combo-packs');
 await page.locator('.combo-card').first().getByRole('button',{name:'Add to enquiry'}).click();
 await page.goto(base+'/cart');if(await page.locator('.cart-item').count()!==2)throw Error('Combo cart failed');
 await page.goto(base+'/balcony-catalogue');
@@ -24,15 +34,17 @@ for(const name of ['Vastu placement','Native & Ayurvedic','Nursery directory','P
 }
 for(const width of [1440,390]){
  await page.setViewportSize({width,height:900});
- for(const route of ['/nursery','/plants/spider-plant','/balcony-catalogue']){
+ for(const route of ['/','/nursery','/plants/spider-plant','/combo-packs','/packages','/balcony-catalogue']){
   await page.goto(base+route);await page.waitForTimeout(700);
   const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>window.innerWidth+2);
   if(overflow)throw Error('Horizontal overflow '+width+' '+route);
   await page.screenshot({path:`qa/visual-${width}-${route.replaceAll('/','-')}.png`,fullPage:false});
  }
 }
-for(const image of await page.locator('.combo-card>img').all()){await image.scrollIntoViewIfNeeded();await image.evaluate(i=>i.decode());}
-const photos=await page.locator('.combo-card>img').evaluateAll(imgs=>imgs.every(i=>i.complete&&i.naturalWidth>0));
+const visuals=page.locator('.combo-card .combo-plant-visuals img');
+if(await visuals.count()<16)throw Error('Missing included-plant visuals');
+for(const image of await visuals.all()){await image.scrollIntoViewIfNeeded();await image.evaluate(i=>i.decode());}
+const photos=await visuals.evaluateAll(imgs=>imgs.every(i=>i.complete&&i.naturalWidth>0));
 if(!photos)throw Error('Photo missing');
 const res=await page.request.get(base+'/api/admin/workbook');if(res.status()!==403)throw Error('Workbook unprotected');
 if(errors.length)throw Error(errors.join('\n'));

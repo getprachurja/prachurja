@@ -1677,5 +1677,23 @@
       "name": "Self-watering reservoir inserts",
       "price": 299
     }
+  ],
+  "legacyPotGuide": [
+    {
+      "potSize": "4 - 5 in",
+      "usage": "Trailing hanging baskets, Tulsi & flowering vines (Spider Plant, Hoya, Aparajita, Punarnava)"
+    },
+    {
+      "potSize": "5 - 6 in",
+      "usage": "Bushy foliage, fragrant jasmines & Ayurvedic climbers (Mogra, Juhi, Giloy, Shatavari, Bhumi Champa)"
+    },
+    {
+      "potSize": "6 in",
+      "usage": "Deep-rooted shade floor plants & dwarf Parijat (Cast Iron, Zebra Calathea, Parijat)"
+    },
+    {
+      "potSize": "6 - 8 in",
+      "usage": "Tall screening palms for balcony corners (Areca Palm, Bamboo Palm)"
+    }
   ]
 }

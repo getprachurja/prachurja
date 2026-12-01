@@ -51,10 +51,21 @@ def cell_value(cell):
 sheets=[]
 for sheet in w:
     sheets.append({'name':sheet.title,'rows':[[cell_value(c) for c in row] for row in sheet]})
+legacy = load_workbook(sys.argv[2], data_only=False) if len(sys.argv)>2 else None
+workbooks = [{'name':Path(sys.argv[1]).name, 'sheets':sheets}]
+legacy_tips=[]
+if legacy:
+    legacy_sheets=[{'name':s.title,'rows':[[cell_value(c) for c in row] for row in s]} for s in legacy]
+    workbooks.insert(0,{'name':Path(sys.argv[2]).name,'sheets':legacy_sheets})
+    current_tips={r[2] for r in list(w['Summary & Pot Guide'].values)[4:10]}
+    legacy_tips=[{'potSize':r[0],'usage':r[2]} for r in list(legacy['Summary & Pot Guide'].values)[4:10] if r[2] not in current_tips]
 data={'plants':len(plants),'combos':combos,'sheets':sheets,'addOns':[{'id':'brass-macrame-hooks','name':'Brass/macrame ceiling hooks','price':149},{'id':'organic-booster-pack','name':'Neem-cake + seaweed organic booster pack','price':199},{'id':'reservoir-inserts','name':'Self-watering reservoir inserts','price':299}]}
+data['workbooks']=workbooks
+data['legacyPotGuide']=legacy_tips
 Path('data/plant-catalogue-private.json').write_text(json.dumps(plants,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 Path('data/plant-catalogue.json').write_text(json.dumps([{k:v for k,v in p.items() if k!='wholesaleCost'} for p in plants],ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 Path('data/balcony-workbook-source.json').write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+data.pop('workbooks')
 for combo in data['combos']:
     for key in ['wholesaleCost','grossMargin','grossMarginPercent']: combo.pop(key)
 data['sheets'] = [dict(s,rows=[r for r in s['rows']]) for s in sheets if s['name'] not in ['Prachurja Balcony Catalogue','Website SEO & Care Cards']]

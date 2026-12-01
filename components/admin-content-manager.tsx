@@ -61,7 +61,7 @@ export function AdminContentManager() {
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
   const [busy, setBusy] = useState(true);
   const [notice, setNotice] = useState("");
-  const [sourceWorkbook, setSourceWorkbook] = useState<{sheets:Array<{name:string;rows:unknown[]}>} | null>(null);
+  const [sourceWorkbook, setSourceWorkbook] = useState<{sheets:Array<{name:string;rows:unknown[]}>;workbooks?:Array<{name:string;sheets:Array<{name:string;rows:unknown[]}>}>} | null>(null);
   const config = configs[resource];
   const EmptyIcon = config.icon;
 
@@ -180,7 +180,7 @@ export function AdminContentManager() {
 
   return (
     <section className="admin-content-manager">
-      <details className="source-workbook" onToggle={event => {if(event.currentTarget.open && !sourceWorkbook) fetch('/api/admin/workbook').then(r=>r.ok?r.json():Promise.reject()).then(setSourceWorkbook).catch(()=>setNotice('Unable to load source workbook.'));}}><summary>Complete source workbook: all seven sheets, costs, formulas, combos & operational notes</summary>{sourceWorkbook?.sheets.map(sheet => <details key={sheet.name}><summary>{sheet.name}</summary><pre>{JSON.stringify(sheet.rows,null,2)}</pre></details>)}</details>
+      <details className="source-workbook" onToggle={event => {if(event.currentTarget.open && !sourceWorkbook) fetch('/api/admin/workbook').then(r=>r.ok?r.json():Promise.reject()).then(setSourceWorkbook).catch(()=>setNotice('Unable to load source workbook.'));}}><summary>Both source workbooks: all 11 sheets, costs, formulas, combos & operational notes</summary>{(sourceWorkbook?.workbooks ?? (sourceWorkbook ? [{name:"Visual catalogue",sheets:sourceWorkbook.sheets}] : [])).map(workbook=><details key={workbook.name}><summary>{workbook.name} ({workbook.sheets.length} sheets)</summary>{workbook.sheets.map(sheet=><details key={sheet.name}><summary>{sheet.name}</summary><pre>{JSON.stringify(sheet.rows,null,2)}</pre></details>)}</details>)}</details>
       <div className="admin-resource-tabs" aria-label="Content types">
         {(Object.keys(configs) as Resource[]).map((key) => {
           const Icon = configs[key].icon;

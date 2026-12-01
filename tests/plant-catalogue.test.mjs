@@ -29,6 +29,8 @@ test("all seven source sheets, eight priced combos and care-card copy are retain
   const source=JSON.parse(read("data/balcony-workbook-source.json"));
   const guide=JSON.parse(read("data/balcony-guide.json"));
   assert.equal(source.sheets.length,7);
+  assert.deepEqual(source.workbooks.map(book=>book.sheets.length),[4,7]);
+  assert.equal(guide.legacyPotGuide.length,4);
   assert.equal(guide.combos.length,8);
   for(const combo of guide.combos){
     assert.ok(combo.price>0);
@@ -37,6 +39,17 @@ test("all seven source sheets, eight priced combos and care-card copy are retain
     assert.equal(combo.grossMargin,undefined);
   }
   assert.ok(guide.combos.some(c=>c.needsConfirmation));
+});
+
+test("workbook combo packs are discoverable from main navigation, homepage and old packages route",()=>{
+  const platform=read('components/platform-app.tsx');
+  assert.match(platform,/\["Combo Packs", "\/combo-packs"\]/);
+  assert.match(platform,/<ComboPacksPreview \/>/);
+  assert.match(platform,/path==="\/combo-packs" \|\| path==="\/packages"/);
+  assert.match(read('components/balcony-gardens-page.tsx'),/<ComboPacksPreview \/>/);
+  const preview=read('components/combo-packs-preview.tsx');
+  assert.match(preview,/guide\.combos\.map/);
+  assert.match(preview,/ComboPlantVisuals/);
 });
 
 test("all supplied fields flow through public details, admin editing and the API", () => {

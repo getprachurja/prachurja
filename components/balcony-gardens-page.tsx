@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { ArrowRight, Flower2, Leaf, Sprout } from "lucide-react";
+import ComboPacksPreview from "@/components/combo-packs-preview";
 
 const enquiryUrl = "/contact?subject=balcony-garden";
 
@@ -33,6 +34,7 @@ export default function BalconyGardensPage() {
         </div>
       </section>
 
+      <ComboPacksPreview />
       <section className="section balcony-plant-section">
         <div className="shell">
           <div className="section-heading"><div><p className="eyebrow">Choose what you love</p><h2>Three ways to bring your balcony to life</h2></div></div>
