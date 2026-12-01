@@ -14,10 +14,13 @@ export type Plant = {
   careNotes: string;
   recommendedNurseries: string;
   sku: string;
-  wholesaleCost: number;
   retailBundlePrice: number;
   ayurvedicPartUsed: string;
   householdPreparation: string;
+  vastuCompliance: string;
+  vastuDirection: string;
+  vastuBenefit: string;
+  flowerProperties: string;
   image: string;
 };
 

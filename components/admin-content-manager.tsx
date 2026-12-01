@@ -15,7 +15,7 @@ const configs: Record<Resource, Config> = {
     { key: "botanicalName", label: "Scientific name", required: true },
     { key: "localName", label: "Indian / Hindi / Marathi name", required: true },
     { key: "id", label: "URL slug", required: true, hint: "Lowercase letters, numbers and hyphens" },
-    { key: "layer", label: "Catalogue collection", type: "select", options: ["Core Low-Light Balcony Foliage", "Native Flowering & Ayurvedic Species"] },
+    { key: "layer", label: "Catalogue collection", type: "select", options: ["Core Low-Light Balcony Foliage", "Native Flowering & Ayurvedic Species", "Dedicated Vastu Indoor & Balcony Species"] },
     { key: "region", label: "Origin / ecological context", required: true },
     { key: "installation", label: "Balcony installation", required: true },
     { key: "sunlight", label: "Sunlight requirement", required: true },
@@ -28,6 +28,10 @@ const configs: Record<Resource, Config> = {
     { key: "retailBundlePrice", label: "Suggested retail bundle price (₹) — admin only", type: "number" },
     { key: "ayurvedicPartUsed", label: "Ayurvedic part used", type: "textarea" },
     { key: "householdPreparation", label: "Household preparation & wellness use", type: "textarea" },
+    { key: "vastuCompliance", label: "Vastu status (traditional belief)" },
+    { key: "vastuDirection", label: "Best Vastu direction" },
+    { key: "vastuBenefit", label: "Vastu significance (source description)", type: "textarea" },
+    { key: "flowerProperties", label: "Flower & Ayurvedic properties (source description)", type: "textarea" },
     { key: "imageUrl", label: "Image URL", type: "url" },
     { key: "sortOrder", label: "Display order", type: "number" },
     { key: "featured", label: "Featured plant", type: "checkbox" },
@@ -57,6 +61,7 @@ export function AdminContentManager() {
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
   const [busy, setBusy] = useState(true);
   const [notice, setNotice] = useState("");
+  const [sourceWorkbook, setSourceWorkbook] = useState<{sheets:Array<{name:string;rows:unknown[]}>} | null>(null);
   const config = configs[resource];
   const EmptyIcon = config.icon;
 
@@ -121,7 +126,7 @@ export function AdminContentManager() {
 
   function edit(item: Item) {
     setEditing(String(item.id));
-    setForm({ ...config.empty, ...item });
+    setForm({ ...config.empty, ...item, ...(typeof item.details === "object" && item.details ? item.details : {}) });
     setNotice("");
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
@@ -175,6 +180,7 @@ export function AdminContentManager() {
 
   return (
     <section className="admin-content-manager">
+      <details className="source-workbook" onToggle={event => {if(event.currentTarget.open && !sourceWorkbook) fetch('/api/admin/workbook').then(r=>r.ok?r.json():Promise.reject()).then(setSourceWorkbook).catch(()=>setNotice('Unable to load source workbook.'));}}><summary>Complete source workbook: all seven sheets, costs, formulas, combos & operational notes</summary>{sourceWorkbook?.sheets.map(sheet => <details key={sheet.name}><summary>{sheet.name}</summary><pre>{JSON.stringify(sheet.rows,null,2)}</pre></details>)}</details>
       <div className="admin-resource-tabs" aria-label="Content types">
         {(Object.keys(configs) as Resource[]).map((key) => {
           const Icon = configs[key].icon;

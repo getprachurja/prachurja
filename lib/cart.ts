@@ -1,10 +1,12 @@
 import type { PlantLayer } from "@/lib/plant-catalogue";
+import catalogue from "@/data/plant-catalogue.json";
+import guide from "@/data/balcony-guide.json";
 
 export type CartItem = {
   id: string;
   name: string;
   subtitle: string;
-  category: "Native plant" | PlantLayer | "Local product";
+  category: "Native plant" | PlantLayer | "Local product" | "Balcony combo" | "Balcony add-on";
   unitPrice: number;
   quantity: number;
   image?: string;
@@ -25,7 +27,12 @@ export function readCart(): CartItem[] {
   if (typeof window === "undefined") return [];
   try {
     const value = JSON.parse(window.localStorage.getItem(CART_STORAGE_KEY) ?? "[]");
-    return Array.isArray(value) ? value.filter((item) => item?.id && item?.quantity > 0) : [];
+    return Array.isArray(value) ? value.filter((item) => item?.id && item?.quantity > 0).map((item) => {
+      const plant = catalogue.find(p => `plant-${p.id}` === item.id);
+      const combo = guide.combos.find(c => `combo-${c.sku.toLowerCase()}` === item.id);
+      const addon = guide.addOns.find(a => `addon-${a.id}` === item.id);
+      return {...item, unitPrice: plant?.retailBundlePrice ?? combo?.price ?? addon?.price ?? item.unitPrice};
+    }) : [];
   } catch {
     return [];
   }

@@ -6,17 +6,37 @@ const root = new URL("../", import.meta.url);
 const read = (path) => readFileSync(new URL(path, root), "utf8");
 const catalogue = JSON.parse(read("data/plant-catalogue.json"));
 
-test("the supplied balcony catalogue contains only the 45 workbook plants", () => {
-  assert.equal(catalogue.length, 45);
-  assert.equal(new Set(catalogue.map((plant) => plant.id)).size, 45);
-  assert.equal(new Set(catalogue.map((plant) => plant.sku)).size, 45);
+test("the supplied visual catalogue contains all 55 workbook plants", () => {
+  assert.equal(catalogue.length, 55);
+  assert.equal(new Set(catalogue.map((plant) => plant.id)).size, 55);
+  assert.equal(new Set(catalogue.map((plant) => plant.sku)).size, 55);
   assert.equal(catalogue.filter((plant) => plant.layer === "Core Low-Light Balcony Foliage").length, 30);
   assert.equal(catalogue.filter((plant) => plant.layer === "Native Flowering & Ayurvedic Species").length, 15);
   assert.equal(catalogue[0].commonName, "Spider Plant");
   assert.equal(catalogue[0].botanicalName, "Chlorophytum comosum");
   assert.equal(catalogue[0].sku, "PRC-FOL-001");
-  assert.equal(catalogue.at(-1).commonName, "Jivanti (Cork Swallow-Wort)");
-  assert.equal(catalogue.at(-1).sku, "PRC-AYU-045");
+  assert.equal(catalogue[44].commonName, "Jivanti (Cork Swallow-Wort)");
+  assert.equal(catalogue[44].sku, "PRC-AYU-045");
+  assert.equal(catalogue.filter(p=>p.layer==="Dedicated Vastu Indoor & Balcony Species").length,10);
+  for(const plant of catalogue) {
+    assert.ok(plant.retailBundlePrice>0);
+    assert.ok(readFileSync(new URL(`public${plant.imageUrl}`,root)).length>100);
+    assert.equal(plant.wholesaleCost,undefined);
+  }
+});
+
+test("all seven source sheets, eight priced combos and care-card copy are retained", () => {
+  const source=JSON.parse(read("data/balcony-workbook-source.json"));
+  const guide=JSON.parse(read("data/balcony-guide.json"));
+  assert.equal(source.sheets.length,7);
+  assert.equal(guide.combos.length,8);
+  for(const combo of guide.combos){
+    assert.ok(combo.price>0);
+    assert.ok(combo.care && combo.description && combo.metaDescription);
+    assert.equal(combo.wholesaleCost,undefined);
+    assert.equal(combo.grossMargin,undefined);
+  }
+  assert.ok(guide.combos.some(c=>c.needsConfirmation));
 });
 
 test("all supplied fields flow through public details, admin editing and the API", () => {

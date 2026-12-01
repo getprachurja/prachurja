@@ -3,6 +3,7 @@ import catalogue from "@/data/plant-catalogue.json";
 export const plantLayers = [
   "Core Low-Light Balcony Foliage",
   "Native Flowering & Ayurvedic Species",
+  "Dedicated Vastu Indoor & Balcony Species",
 ] as const;
 export type PlantLayer = (typeof plantLayers)[number];
 
@@ -20,10 +21,14 @@ export type BalconyPlant = {
   careNotes: string;
   recommendedNurseries: string;
   sku: string;
-  wholesaleCost: number;
   retailBundlePrice: number;
   ayurvedicPartUsed: string;
   householdPreparation: string;
+  imageUrl: string;
+  vastuCompliance: string;
+  vastuDirection: string;
+  vastuBenefit: string;
+  flowerProperties?: string;
 };
 
 const suppliedCatalogue = catalogue as BalconyPlant[];
@@ -42,11 +47,14 @@ export const fullPlantCatalogue = suppliedCatalogue.map((plant) => ({
   careNotes: plant.careNotes,
   recommendedNurseries: plant.recommendedNurseries,
   sku: plant.sku,
-  wholesaleCost: plant.wholesaleCost,
   retailBundlePrice: plant.retailBundlePrice,
   ayurvedicPartUsed: plant.ayurvedicPartUsed,
   householdPreparation: plant.householdPreparation,
-  image: `/api/plant-image?name=${encodeURIComponent(plant.botanicalName)}&layer=${encodeURIComponent(plant.layer)}`,
+  vastuCompliance: plant.vastuCompliance,
+  vastuDirection: plant.vastuDirection,
+  vastuBenefit: plant.vastuBenefit,
+  flowerProperties: plant.flowerProperties ?? "",
+  image: plant.imageUrl,
 }));
 
 export const plantLayerCounts = Object.fromEntries(

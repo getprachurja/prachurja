@@ -3,6 +3,7 @@ import { getChatGPTUser } from "@/app/chatgpt-auth";
 import { errorResponse, normalizeEmail, reference } from "@/lib/api-utils";
 import { getPortalRole } from "@/lib/portal-auth";
 import { insertRow, selectRows } from "@/lib/supabase-data";
+import guide from "@/data/balcony-guide.json";
 
 const schema = z.object({
   name: z.string().trim().min(2).max(100),
@@ -46,6 +47,8 @@ export async function POST(request: Request) {
         })
       : [];
     const plantsById = new Map(plantRows.map((plant) => [plant.id, plant]));
+    for (const combo of guide.combos) plantsById.set(`combo-${combo.sku.toLowerCase()}`, {id:`combo-${combo.sku.toLowerCase()}`, commonName:combo.name, botanicalName:combo.sku, price:combo.price});
+    for (const addon of guide.addOns) plantsById.set(`addon-${addon.id}`, {id:`addon-${addon.id}`,commonName:addon.name,botanicalName:"Balcony accessory",price:addon.price});
     if (cartItems.some((item) => !plantsById.has(item.id))) {
       return Response.json({ error: "One or more nursery plants are no longer available. Please review your cart." }, { status: 400 });
     }

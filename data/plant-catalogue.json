@@ -13,10 +13,13 @@
     "careNotes": "Cocopeat + Vermicompost + Perlite (2:1:1). Thrives in Mumbai humidity; avoid harsh afternoon sun.",
     "recommendedNurseries": "Krishna Plant Nursery (Thane West), Ratanshi Agro-Hortitech (Byculla), Ugaoo",
     "sku": "PRC-FOL-001",
-    "wholesaleCost": 90.0,
-    "retailBundlePrice": 349.0,
+    "retailBundlePrice": 349,
     "ayurvedicPartUsed": "",
-    "householdPreparation": ""
+    "householdPreparation": "",
+    "vastuCompliance": "Vastu Approved",
+    "vastuDirection": "East / North / North-East",
+    "vastuBenefit": "Purifies stagnant air and promotes calm, steady positive flow; hanging baskets uplift corner energy.",
+    "imageUrl": "/images/balcony/prc-fol-001.png"
   },
   {
     "id": "areca-palm",
@@ -32,10 +35,13 @@
     "careNotes": "Well-draining loamy soil + sand + compost. Great natural humidifier for Mumbai apartments.",
     "recommendedNurseries": "Ratanshi Agro-Hortitech (Byculla), New Garden Guru (Thane), Laxmi Rose Nursery (Goregaon)",
     "sku": "PRC-FOL-002",
-    "wholesaleCost": 220.0,
-    "retailBundlePrice": 799.0,
+    "retailBundlePrice": 799,
     "ayurvedicPartUsed": "",
-    "householdPreparation": ""
+    "householdPreparation": "",
+    "vastuCompliance": "Vastu Approved",
+    "vastuDirection": "East / North-East / South-East",
+    "vastuBenefit": "Top Vastu palm for prosperity, health, and vitality; softens sharp structural corners and balances humidity.",
+    "imageUrl": "/images/balcony/prc-fol-002.png"
   },
   {
     "id": "parlor-palm",
@@ -51,10 +57,13 @@
     "careNotes": "Peat/cocopeat rich well-draining mix. Tolerates dim indoor corners & shaded balconies.",
     "recommendedNurseries": "Krishna Plant Nursery (Thane West), Studio Rock & Garden (Byculla), Ugaoo",
     "sku": "PRC-FOL-003",
-    "wholesaleCost": 140.0,
-    "retailBundlePrice": 499.0,
+    "retailBundlePrice": 499,
     "ayurvedicPartUsed": "",
-    "householdPreparation": ""
+    "householdPreparation": "",
+    "vastuCompliance": "Vastu Approved",
+    "vastuDirection": "North / East",
+    "vastuBenefit": "Attracts peaceful, harmonious energy in shaded living corners and study balconies.",
+    "imageUrl": "/images/balcony/prc-fol-003.png"
   },
   {
     "id": "boston-fern",
@@ -70,10 +79,13 @@
     "careNotes": "High cocopeat + leaf mould mix. Loves Mumbai coastal humidity; keep soil evenly moist.",
     "recommendedNurseries": "Green Touch Landscaping (Thane), Ratanshi Agro-Hortitech (Byculla), Pathare Nursery",
     "sku": "PRC-FOL-004",
-    "wholesaleCost": 130.0,
-    "retailBundlePrice": 449.0,
+    "retailBundlePrice": 449,
     "ayurvedicPartUsed": "",
-    "householdPreparation": ""
+    "householdPreparation": "",
+    "vastuCompliance": "Vastu Approved",
+    "vastuDirection": "East / North-East",
+    "vastuBenefit": "Brings freshness, emotional balance, and cooling water-element harmony to shaded balconies.",
+    "imageUrl": "/images/balcony/prc-fol-004.png"
   },
   {
     "id": "bird-s-nest-fern",
@@ -89,10 +101,13 @@
     "careNotes": "Chunky orchid bark + cocopeat + compost. Water around rosette, never into center crown.",
     "recommendedNurseries": "Krishna Plant Nursery (Thane West), Piharaa Landscape Studio (Thane), Ugaoo",
     "sku": "PRC-FOL-005",
-    "wholesaleCost": 160.0,
-    "retailBundlePrice": 549.0,
+    "retailBundlePrice": 549,
     "ayurvedicPartUsed": "",
-    "householdPreparation": ""
+    "householdPreparation": "",
+    "vastuCompliance": "Vastu Approved",
+    "vastuDirection": "North / East",
+    "vastuBenefit": "Symbolizes upward growth and renewal; ideal for calming north-facing apartment balconies.",
+    "imageUrl": "/images/balcony/prc-fol-005.png"
   },
   {
     "id": "maidenhair-fern",
@@ -108,10 +123,13 @@
     "careNotes": "Moisture-retentive cocopeat + vermicompost. Thrives in monsoon & humid Mumbai air.",
     "recommendedNurseries": "Ratanshi Agro-Hortitech (Byculla), Aishraj Horticulture (Thane), NurseryLive",
     "sku": "PRC-FOL-006",
-    "wholesaleCost": 120.0,
-    "retailBundlePrice": 429.0,
+    "retailBundlePrice": 429,
     "ayurvedicPartUsed": "",
-    "householdPreparation": ""
+    "householdPreparation": "",
+    "vastuCompliance": "Vastu Approved",
+    "vastuDirection": "North-East / East",
+    "vastuBenefit": "Enhances serenity and gentle positivity in cool, shaded east/north corners.",
+    "imageUrl": "/images/balcony/prc-fol-006.png"
   },
   {
     "id": "button-fern",
@@ -127,10 +145,13 @@
     "careNotes": "Well-draining peat/cocopeat + perlite. Compact trailing fronds ideal for small balconies.",
     "recommendedNurseries": "Krishna Plant Nursery (Thane West), Greenary World (Thane), Bombay Greens",
     "sku": "PRC-FOL-007",
-    "wholesaleCost": 110.0,
-    "retailBundlePrice": 399.0,
+    "retailBundlePrice": 399,
     "ayurvedicPartUsed": "",
-    "householdPreparation": ""
+    "householdPreparation": "",
+    "vastuCompliance": "Vastu Approved",
+    "vastuDirection": "North / East",
+    "vastuBenefit": "Compact rounded foliage encourages smooth, harmonious energy flow without clutter.",
+    "imageUrl": "/images/balcony/prc-fol-007.png"
   },
   {
     "id": "staghorn-fern",
@@ -146,10 +167,13 @@
     "careNotes": "Sphagnum moss + coco chips + bark. Can be mounted on wood or hung in wire baskets.",
     "recommendedNurseries": "Piharaa Landscape Studio (Thane), Studio Rock & Garden (Byculla), Ugaoo",
     "sku": "PRC-FOL-008",
-    "wholesaleCost": 280.0,
-    "retailBundlePrice": 899.0,
+    "retailBundlePrice": 899,
     "ayurvedicPartUsed": "",
-    "householdPreparation": ""
+    "householdPreparation": "",
+    "vastuCompliance": "Vastu Approved",
+    "vastuDirection": "East / North",
+    "vastuBenefit": "Unique sculptural foliage brings vitality and creativity to vertical wall/hanging spaces.",
+    "imageUrl": "/images/balcony/prc-fol-008.png"
   },
   {
     "id": "rattlesnake-calathea",
@@ -165,10 +189,13 @@
     "careNotes": "Cocopeat + perlite + compost (3:1:1). Use filtered/RO water to avoid leaf tip browning.",
     "recommendedNurseries": "Krishna Plant Nursery (Thane West), Green Earth Nursery (Byculla), Ugaoo",
     "sku": "PRC-FOL-009",
-    "wholesaleCost": 180.0,
-    "retailBundlePrice": 599.0,
+    "retailBundlePrice": 599,
     "ayurvedicPartUsed": "",
-    "householdPreparation": ""
+    "householdPreparation": "",
+    "vastuCompliance": "Vastu Approved",
+    "vastuDirection": "North / East",
+    "vastuBenefit": "Rhythmic day-night leaf movement fosters mindfulness, peace, and restful sleep energy.",
+    "imageUrl": "/images/balcony/prc-fol-009.png"
   },
   {
     "id": "peacock-plant",
@@ -184,10 +211,13 @@
     "careNotes": "Acidic, airy cocopeat-bark mix. Leaves fold up at night; thrives in warm Mumbai nights.",
     "recommendedNurseries": "Krishna Plant Nursery (Thane West), Ratanshi Agro-Hortitech (Byculla), Ugaoo",
     "sku": "PRC-FOL-010",
-    "wholesaleCost": 190.0,
-    "retailBundlePrice": 649.0,
+    "retailBundlePrice": 649,
     "ayurvedicPartUsed": "",
-    "householdPreparation": ""
+    "householdPreparation": "",
+    "vastuCompliance": "Vastu Approved",
+    "vastuDirection": "East / North-East",
+    "vastuBenefit": "Ornamental patterned leaves uplift mood and invite harmony into dim indoor corners.",
+    "imageUrl": "/images/balcony/prc-fol-010.png"
   },
   {
     "id": "pinstripe-calathea",
@@ -203,10 +233,13 @@
     "careNotes": "Keep humidity high (60%+ in Mumbai suits it naturally). Avoid direct harsh sunlight.",
     "recommendedNurseries": "Krishna Plant Nursery (Thane West), Deco World (Byculla), Ugaoo",
     "sku": "PRC-FOL-011",
-    "wholesaleCost": 180.0,
-    "retailBundlePrice": 599.0,
+    "retailBundlePrice": 599,
     "ayurvedicPartUsed": "",
-    "householdPreparation": ""
+    "householdPreparation": "",
+    "vastuCompliance": "Vastu Approved",
+    "vastuDirection": "North / East",
+    "vastuBenefit": "Soft upward-reaching leaves promote calm focus and positive household vibrations.",
+    "imageUrl": "/images/balcony/prc-fol-011.png"
   },
   {
     "id": "zebra-plant",
@@ -222,10 +255,13 @@
     "careNotes": "Rich organic soil + cocopeat + sand. Velvety leaves; wipe gently with damp cloth.",
     "recommendedNurseries": "Krishna Plant Nursery (Thane West), Green Touch Landscaping (Thane)",
     "sku": "PRC-FOL-012",
-    "wholesaleCost": 220.0,
-    "retailBundlePrice": 749.0,
+    "retailBundlePrice": 749,
     "ayurvedicPartUsed": "",
-    "householdPreparation": ""
+    "householdPreparation": "",
+    "vastuCompliance": "Vastu Approved",
+    "vastuDirection": "East / North-East",
+    "vastuBenefit": "Lush velvety foliage supports abundance and grounded emotional warmth.",
+    "imageUrl": "/images/balcony/prc-fol-012.png"
   },
   {
     "id": "red-prayer-plant",
@@ -241,10 +277,13 @@
     "careNotes": "Trailing habit makes it ideal for hanging planters in shaded east/north Mumbai balconies.",
     "recommendedNurseries": "Krishna Plant Nursery (Thane West), Rajkumar Nursery (Thane), Ugaoo",
     "sku": "PRC-FOL-013",
-    "wholesaleCost": 150.0,
-    "retailBundlePrice": 499.0,
+    "retailBundlePrice": 499,
     "ayurvedicPartUsed": "",
-    "householdPreparation": ""
+    "householdPreparation": "",
+    "vastuCompliance": "Vastu Approved",
+    "vastuDirection": "East / North",
+    "vastuBenefit": "Known as the Prayer Plant; symbolizes gratitude, harmony, and peaceful family relationships.",
+    "imageUrl": "/images/balcony/prc-fol-013.png"
   },
   {
     "id": "baby-rubber-plant",
@@ -260,10 +299,13 @@
     "careNotes": "Succulent-like leaves store water; let top 2 inches dry out. Very forgiving for beginners.",
     "recommendedNurseries": "Ratanshi Agro-Hortitech (Byculla), Pathare Nursery (Thane), Ugaoo",
     "sku": "PRC-FOL-014",
-    "wholesaleCost": 110.0,
-    "retailBundlePrice": 399.0,
+    "retailBundlePrice": 399,
     "ayurvedicPartUsed": "",
-    "householdPreparation": ""
+    "householdPreparation": "",
+    "vastuCompliance": "Vastu Approved",
+    "vastuDirection": "South-East / East",
+    "vastuBenefit": "Thick, glossy rounded leaves attract financial stability and steady growth (non-toxic alternative to Ficus Rubber Plant).",
+    "imageUrl": "/images/balcony/prc-fol-014.png"
   },
   {
     "id": "watermelon-peperomia",
@@ -279,10 +321,13 @@
     "careNotes": "Light, airy mix (50% cocopeat, 30% perlite, 20% compost). Avoid overwatering in monsoon.",
     "recommendedNurseries": "Krishna Plant Nursery (Thane West), Studio Rock & Garden (Byculla), Ugaoo",
     "sku": "PRC-FOL-015",
-    "wholesaleCost": 140.0,
-    "retailBundlePrice": 479.0,
+    "retailBundlePrice": 479,
     "ayurvedicPartUsed": "",
-    "householdPreparation": ""
+    "householdPreparation": "",
+    "vastuCompliance": "Vastu Approved",
+    "vastuDirection": "North / East / South-East",
+    "vastuBenefit": "Rounded coin-like foliage symbolizes prosperity, abundance, and joyful energy.",
+    "imageUrl": "/images/balcony/prc-fol-015.png"
   },
   {
     "id": "ripple-peperomia",
@@ -298,10 +343,13 @@
     "careNotes": "Compact rosette; bottom-water to prevent crown rot in humid Mumbai weather.",
     "recommendedNurseries": "Krishna Plant Nursery (Thane West), Bombay Greens (Mumbai), Ugaoo",
     "sku": "PRC-FOL-016",
-    "wholesaleCost": 130.0,
-    "retailBundlePrice": 449.0,
+    "retailBundlePrice": 449,
     "ayurvedicPartUsed": "",
-    "householdPreparation": ""
+    "householdPreparation": "",
+    "vastuCompliance": "Vastu Approved",
+    "vastuDirection": "North / East",
+    "vastuBenefit": "Compact textured leaves bring groundedness and calm to tabletops and balcony ledges.",
+    "imageUrl": "/images/balcony/prc-fol-016.png"
   },
   {
     "id": "peperomia-trailing-jade",
@@ -317,10 +365,13 @@
     "careNotes": "Delicate trailing stems; thrives in shaded balcony corners with good airflow.",
     "recommendedNurseries": "Krishna Plant Nursery (Thane West), Ugaoo, Urvann",
     "sku": "PRC-FOL-017",
-    "wholesaleCost": 110.0,
-    "retailBundlePrice": 399.0,
+    "retailBundlePrice": 399,
     "ayurvedicPartUsed": "",
-    "householdPreparation": ""
+    "householdPreparation": "",
+    "vastuCompliance": "Vastu Approved",
+    "vastuDirection": "South-East / North",
+    "vastuBenefit": "Trailing round leaves mirror Jade/Coin energy for wealth flow while remaining 100% pet-safe.",
+    "imageUrl": "/images/balcony/prc-fol-017.png"
   },
   {
     "id": "aluminum-plant",
@@ -336,10 +387,13 @@
     "careNotes": "Pinch tips regularly to keep bushy. Silver-patterned leaves brighten dark corners.",
     "recommendedNurseries": "Ratanshi Agro-Hortitech (Byculla), Gupta Nursery (Byculla), NurseryLive",
     "sku": "PRC-FOL-018",
-    "wholesaleCost": 100.0,
-    "retailBundlePrice": 379.0,
+    "retailBundlePrice": 379,
     "ayurvedicPartUsed": "",
-    "householdPreparation": ""
+    "householdPreparation": "",
+    "vastuCompliance": "Vastu Approved",
+    "vastuDirection": "North / East",
+    "vastuBenefit": "Bright silver-patterned foliage dispels dullness and stimulates clarity in shaded rooms.",
+    "imageUrl": "/images/balcony/prc-fol-018.png"
   },
   {
     "id": "chinese-money-plant",
@@ -355,10 +409,13 @@
     "careNotes": "Well-draining sandy loam + compost. Produces easy-to-propagate baby pups.",
     "recommendedNurseries": "Krishna Plant Nursery (Thane West), Ugaoo, Bombay Greens",
     "sku": "PRC-FOL-019",
-    "wholesaleCost": 150.0,
-    "retailBundlePrice": 499.0,
+    "retailBundlePrice": 499,
     "ayurvedicPartUsed": "",
-    "householdPreparation": ""
+    "householdPreparation": "",
+    "vastuCompliance": "Vastu Approved",
+    "vastuDirection": "South-East / North / East",
+    "vastuBenefit": "Premier Vastu wealth & luck plant; round coin-shaped leaves attract prosperity and good fortune.",
+    "imageUrl": "/images/balcony/prc-fol-019.png"
   },
   {
     "id": "creeping-charlie-swedish-ivy",
@@ -374,10 +431,13 @@
     "careNotes": "Fast-growing non-toxic spiller for hanging baskets; trim periodically for dense foliage.",
     "recommendedNurseries": "Ratanshi Agro-Hortitech (Byculla), Shraddha Nursery (Thane), Urvann",
     "sku": "PRC-FOL-020",
-    "wholesaleCost": 90.0,
-    "retailBundlePrice": 349.0,
+    "retailBundlePrice": 349,
     "ayurvedicPartUsed": "",
-    "householdPreparation": ""
+    "householdPreparation": "",
+    "vastuCompliance": "Vastu Approved",
+    "vastuDirection": "North / South-East",
+    "vastuBenefit": "Lush trailing green spiller symbolizes continuous growth and smooth progress (pet-safe Money Plant alternative).",
+    "imageUrl": "/images/balcony/prc-fol-020.png"
   },
   {
     "id": "nerve-plant",
@@ -393,10 +453,13 @@
     "careNotes": "Loves Mumbai's high humidity; dramatic wilting signals when it needs water.",
     "recommendedNurseries": "Krishna Plant Nursery (Thane West), Pathare Nursery (Thane), Ugaoo",
     "sku": "PRC-FOL-021",
-    "wholesaleCost": 100.0,
-    "retailBundlePrice": 379.0,
+    "retailBundlePrice": 379,
     "ayurvedicPartUsed": "",
-    "householdPreparation": ""
+    "householdPreparation": "",
+    "vastuCompliance": "Vastu Approved",
+    "vastuDirection": "North-East / East",
+    "vastuBenefit": "Delicate veined foliage nurtures attentiveness, calm, and emotional balance.",
+    "imageUrl": "/images/balcony/prc-fol-021.png"
   },
   {
     "id": "polka-dot-plant",
@@ -412,10 +475,13 @@
     "careNotes": "Pink, red, or white speckled leaves. Pinch flower spikes to maintain leaf vibrancy.",
     "recommendedNurseries": "Ratanshi Agro-Hortitech (Byculla), Laxmi Rose Nursery (Goregaon), NurseryLive",
     "sku": "PRC-FOL-022",
-    "wholesaleCost": 90.0,
-    "retailBundlePrice": 349.0,
+    "retailBundlePrice": 349,
     "ayurvedicPartUsed": "",
-    "householdPreparation": ""
+    "householdPreparation": "",
+    "vastuCompliance": "Vastu Approved",
+    "vastuDirection": "East / North",
+    "vastuBenefit": "Cheerful speckled leaves bring playful, uplifting energy to children's rooms and study balconies.",
+    "imageUrl": "/images/balcony/prc-fol-022.png"
   },
   {
     "id": "cast-iron-plant",
@@ -431,10 +497,13 @@
     "careNotes": "Nearly indestructible in deep shade, dust, and irregular watering. Ideal for north balconies.",
     "recommendedNurseries": "Ratanshi Agro-Hortitech (Byculla), New Garden Guru (Thane)",
     "sku": "PRC-FOL-023",
-    "wholesaleCost": 240.0,
-    "retailBundlePrice": 799.0,
+    "retailBundlePrice": 799,
     "ayurvedicPartUsed": "",
-    "householdPreparation": ""
+    "householdPreparation": "",
+    "vastuCompliance": "Vastu Approved",
+    "vastuDirection": "South / South-West / East",
+    "vastuBenefit": "Provides protective stability, resilience, and grounding energy in low-light corners.",
+    "imageUrl": "/images/balcony/prc-fol-023.png"
   },
   {
     "id": "wax-plant-hoya",
@@ -450,10 +519,13 @@
     "careNotes": "Semi-succulent epiphytic vine; prefers being slightly root-bound to bloom fragrant clusters.",
     "recommendedNurseries": "Krishna Plant Nursery (Thane West), Piharaa Landscape Studio (Thane), Ugaoo",
     "sku": "PRC-FOL-024",
-    "wholesaleCost": 160.0,
-    "retailBundlePrice": 549.0,
+    "retailBundlePrice": 549,
     "ayurvedicPartUsed": "",
-    "householdPreparation": ""
+    "householdPreparation": "",
+    "vastuCompliance": "Vastu Approved",
+    "vastuDirection": "East / North-East",
+    "vastuBenefit": "Heart-shaped waxy leaves foster love, harmony, and enduring relationships.",
+    "imageUrl": "/images/balcony/prc-fol-024.png"
   },
   {
     "id": "lipstick-plant",
@@ -469,10 +541,13 @@
     "careNotes": "Cascading glossy leaves with bright tubular red flowers; thrives in warm humid balconies.",
     "recommendedNurseries": "Ratanshi Agro-Hortitech (Byculla), Green Touch Landscaping (Thane), NurseryLive",
     "sku": "PRC-FOL-025",
-    "wholesaleCost": 150.0,
-    "retailBundlePrice": 529.0,
+    "retailBundlePrice": 529,
     "ayurvedicPartUsed": "",
-    "householdPreparation": ""
+    "householdPreparation": "",
+    "vastuCompliance": "Vastu Approved",
+    "vastuDirection": "East / South-East",
+    "vastuBenefit": "Vibrant red tubular blooms energize stagnant corners with warmth and vitality.",
+    "imageUrl": "/images/balcony/prc-fol-025.png"
   },
   {
     "id": "goldfish-plant",
@@ -488,10 +563,13 @@
     "careNotes": "Compact trailing stems with orange pouch-like blooms; well-draining cocopeat-bark mix.",
     "recommendedNurseries": "Krishna Plant Nursery (Thane West), Studio Rock & Garden (Byculla)",
     "sku": "PRC-FOL-026",
-    "wholesaleCost": 150.0,
-    "retailBundlePrice": 529.0,
+    "retailBundlePrice": 529,
     "ayurvedicPartUsed": "",
-    "householdPreparation": ""
+    "householdPreparation": "",
+    "vastuCompliance": "Vastu Approved",
+    "vastuDirection": "East / South-East",
+    "vastuBenefit": "Bright orange blooms symbolize abundance, joy, and auspicious movement.",
+    "imageUrl": "/images/balcony/prc-fol-026.png"
   },
   {
     "id": "bamboo-palm",
@@ -507,10 +585,13 @@
     "careNotes": "Clumping slender stems; filters indoor air and tolerates dim shaded balconies well.",
     "recommendedNurseries": "Ratanshi Agro-Hortitech (Byculla), New Garden Guru (Thane), Ugaoo",
     "sku": "PRC-FOL-027",
-    "wholesaleCost": 250.0,
-    "retailBundlePrice": 849.0,
+    "retailBundlePrice": 849,
     "ayurvedicPartUsed": "",
-    "householdPreparation": ""
+    "householdPreparation": "",
+    "vastuCompliance": "Vastu Approved",
+    "vastuDirection": "East / North-East / South-East",
+    "vastuBenefit": "Brings upward growth, protection, and clean air; excellent Vastu screening palm.",
+    "imageUrl": "/images/balcony/prc-fol-027.png"
   },
   {
     "id": "ponytail-palm",
@@ -526,10 +607,13 @@
     "careNotes": "Stores water in bulbous trunk; drought-tolerant, use gritty sandy soil to prevent rot.",
     "recommendedNurseries": "Ratanshi Agro-Hortitech (Byculla), Om Sai Nursery (Dahisar), Ugaoo",
     "sku": "PRC-FOL-028",
-    "wholesaleCost": 220.0,
-    "retailBundlePrice": 749.0,
+    "retailBundlePrice": 749,
     "ayurvedicPartUsed": "",
-    "householdPreparation": ""
+    "householdPreparation": "",
+    "vastuCompliance": "Vastu Approved",
+    "vastuDirection": "South / South-West / East",
+    "vastuBenefit": "Sturdy bulbous base anchors stability and long-term grounding energy.",
+    "imageUrl": "/images/balcony/prc-fol-028.png"
   },
   {
     "id": "moth-orchid",
@@ -545,10 +629,13 @@
     "careNotes": "Pot in chunky pine bark + charcoal (no soil). Thrives in Mumbai's coastal warmth & humidity.",
     "recommendedNurseries": "Krishna Plant Nursery (Thane West), Studio Rock & Garden (Byculla), Ugaoo",
     "sku": "PRC-FOL-029",
-    "wholesaleCost": 350.0,
-    "retailBundlePrice": 1099.0,
+    "retailBundlePrice": 1099,
     "ayurvedicPartUsed": "",
-    "householdPreparation": ""
+    "householdPreparation": "",
+    "vastuCompliance": "Vastu Approved",
+    "vastuDirection": "North-East / East / North",
+    "vastuBenefit": "Symbolizes beauty, purity, and spiritual refinement; thrives in east-facing shaded balconies.",
+    "imageUrl": "/images/balcony/prc-fol-029.png"
   },
   {
     "id": "purple-waffle-plant",
@@ -564,10 +651,13 @@
     "careNotes": "Metallic purple undersides; thrives in high humidity and shaded balcony railings.",
     "recommendedNurseries": "Ratanshi Agro-Hortitech (Byculla), Gupta Nursery (Byculla), NurseryLive",
     "sku": "PRC-FOL-030",
-    "wholesaleCost": 100.0,
-    "retailBundlePrice": 379.0,
+    "retailBundlePrice": 379,
     "ayurvedicPartUsed": "",
-    "householdPreparation": ""
+    "householdPreparation": "",
+    "vastuCompliance": "Vastu Approved",
+    "vastuDirection": "East / South-East",
+    "vastuBenefit": "Deep purple undersides bring royal, uplifting energy and balance fiery south-east zones.",
+    "imageUrl": "/images/balcony/prc-fol-030.png"
   },
   {
     "id": "tulsi-holy-basil-krishna-and-rama",
@@ -583,10 +673,14 @@
     "careNotes": "Loamy soil + vermicompost + cocopeat (2:1:1). Pinch flower buds (manjari) regularly to keep bushy in shaded balconies.",
     "recommendedNurseries": "Ratanshi Agro-Hortitech (Byculla), Krishna Plant Nursery (Thane West), Ugaoo",
     "sku": "PRC-AYU-031",
-    "wholesaleCost": 70.0,
-    "retailBundlePrice": 299.0,
+    "retailBundlePrice": 299,
     "ayurvedicPartUsed": "Fresh Leaves & Inflorescence (Manjari)",
-    "householdPreparation": "Warm herbal infusion (Kadha) with ginger & black pepper for respiratory & seasonal immunity support."
+    "householdPreparation": "Warm herbal infusion (Kadha) with ginger & black pepper for respiratory & seasonal immunity support.",
+    "vastuCompliance": "Highly Auspicious (Supreme Vastu)",
+    "vastuDirection": "North-East (Ishan) / East / North",
+    "vastuBenefit": "Most sacred Vastu plant; clears negative energy, purifies air, and brings spiritual harmony & health.",
+    "imageUrl": "/images/balcony/prc-ayu-031.png",
+    "flowerProperties": "Native Ayurvedic & Sacred Herb (Small lavender-white flower spikes; Kapha-Vata balancer, respiratory & immunity support)"
   },
   {
     "id": "brahmi-water-hyssop",
@@ -602,10 +696,14 @@
     "careNotes": "Moisture-retentive cocopeat + river silt + compost. Thrives in Mumbai humidity; keep soil consistently damp.",
     "recommendedNurseries": "Ratanshi Agro-Hortitech (Byculla), HerbalPlantsLive, Krishna Plant Nursery (Thane West)",
     "sku": "PRC-AYU-032",
-    "wholesaleCost": 80.0,
-    "retailBundlePrice": 329.0,
+    "retailBundlePrice": 329,
     "ayurvedicPartUsed": "Whole Aerial Herb & Tender Leaves",
-    "householdPreparation": "Fresh leaf juice (Swarasa) or steeped herbal tea for mental clarity, focus & stress relief."
+    "householdPreparation": "Fresh leaf juice (Swarasa) or steeped herbal tea for mental clarity, focus & stress relief.",
+    "vastuCompliance": "Vastu Approved (Sattvic)",
+    "vastuDirection": "North-East / North",
+    "vastuBenefit": "Enhances intellect, mental clarity, and Sattvic calmness; water-element affinity suits North.",
+    "imageUrl": "/images/balcony/prc-ayu-032.png",
+    "flowerProperties": "Native Ayurvedic Trailing Herb (Delicate white-blue flowers; Medhya Rasayana for memory, focus & calming)"
   },
   {
     "id": "mandukaparni-gotu-kola",
@@ -621,10 +719,14 @@
     "careNotes": "High cocopeat + vermicompost mix. Prefers shaded, humid balcony corners; trails gracefully over basket rims.",
     "recommendedNurseries": "Ratanshi Agro-Hortitech (Byculla), Aishraj Horticulture (Thane), Urvann",
     "sku": "PRC-AYU-033",
-    "wholesaleCost": 80.0,
-    "retailBundlePrice": 329.0,
+    "retailBundlePrice": 329,
     "ayurvedicPartUsed": "Fresh Leaves & Stems",
-    "householdPreparation": "Crushed leaf chutney/juice or cooling infusion for skin rejuvenation & cognitive wellness."
+    "householdPreparation": "Crushed leaf chutney/juice or cooling infusion for skin rejuvenation & cognitive wellness.",
+    "vastuCompliance": "Vastu Approved (Sattvic)",
+    "vastuDirection": "North / North-East",
+    "vastuBenefit": "Promotes serenity, memory, and healing vibrations in shaded meditation balconies.",
+    "imageUrl": "/images/balcony/prc-ayu-033.png",
+    "flowerProperties": "Native Ayurvedic Creeper (Tiny pinkish-white flowers; skin healing, cognitive & nervous system tonic)"
   },
   {
     "id": "aparajita-butterfly-pea",
@@ -640,10 +742,14 @@
     "careNotes": "Well-draining loamy soil + compost. Train on balcony grill/trellis; blooms year-round in Mumbai.",
     "recommendedNurseries": "Krishna Plant Nursery (Thane West), Laxmi Rose Nursery (Goregaon), Ugaoo",
     "sku": "PRC-AYU-034",
-    "wholesaleCost": 90.0,
-    "retailBundlePrice": 369.0,
+    "retailBundlePrice": 369,
     "ayurvedicPartUsed": "Fresh or Dried Blue/White Flowers",
-    "householdPreparation": "Steeped caffeine-free Shankhapushpi blue tea with lemon for antioxidants & calming."
+    "householdPreparation": "Steeped caffeine-free Shankhapushpi blue tea with lemon for antioxidants & calming.",
+    "vastuCompliance": "Highly Auspicious (Vastu Sacred)",
+    "vastuDirection": "North-East / East",
+    "vastuBenefit": "Sacred flower of Lord Shiva & Vishnu; attracts divine grace, peace, and wisdom.",
+    "imageUrl": "/images/balcony/prc-ayu-034.png",
+    "flowerProperties": "Native Flowering & Ayurvedic Climber (Vibrant cobalt-blue/white edible blooms; nootropic, antioxidant & pollinator magnet)"
   },
   {
     "id": "parijat-night-flowering-jasmine",
@@ -659,10 +765,14 @@
     "careNotes": "Red soil + compost + sand. Choose grafted dwarf nursery stock for balcony pots; prune post-monsoon.",
     "recommendedNurseries": "Ratanshi Agro-Hortitech (Byculla), New Garden Guru (Thane), Laxmi Rose Nursery (Goregaon)",
     "sku": "PRC-AYU-035",
-    "wholesaleCost": 180.0,
-    "retailBundlePrice": 649.0,
+    "retailBundlePrice": 649,
     "ayurvedicPartUsed": "Leaves, Flowers & Bark",
-    "householdPreparation": "Warm leaf decoction (Kwatha) traditionally used for joint comfort; fragrant night-blooming puja/decor."
+    "householdPreparation": "Warm leaf decoction (Kwatha) traditionally used for joint comfort; fragrant night-blooming puja/decor.",
+    "vastuCompliance": "Highly Auspicious (Vastu Sacred)",
+    "vastuDirection": "North-East / East / North-West",
+    "vastuBenefit": "Heavenly night-blooming fragrance removes Vastu doshas, invites prosperity, and calms the mind.",
+    "imageUrl": "/images/balcony/prc-ayu-035.png",
+    "flowerProperties": "Native Fragrant Flowering & Ayurvedic Shrub (White-orange night blooms; used in Ayurveda for joint comfort & fever)"
   },
   {
     "id": "mogra-arabian-jasmine",
@@ -678,10 +788,14 @@
     "careNotes": "Rich loamy soil + vermicompost + bonemeal. Responds well to light pruning after each flush in Mumbai.",
     "recommendedNurseries": "Ratanshi Agro-Hortitech (Byculla), Krishna Plant Nursery (Thane West), Ugaoo",
     "sku": "PRC-AYU-036",
-    "wholesaleCost": 110.0,
-    "retailBundlePrice": 429.0,
+    "retailBundlePrice": 429,
     "ayurvedicPartUsed": "Fresh Flowers & Leaves",
-    "householdPreparation": "Cold floral water infusion (Arka) or crushed leaf poultice for cooling Pitta & natural fragrance."
+    "householdPreparation": "Cold floral water infusion (Arka) or crushed leaf poultice for cooling Pitta & natural fragrance.",
+    "vastuCompliance": "Highly Auspicious (Vastu Sacred)",
+    "vastuDirection": "North / East / North-East",
+    "vastuBenefit": "Sweet fragrance attracts love, positivity, and harmonious domestic energy.",
+    "imageUrl": "/images/balcony/prc-ayu-036.png",
+    "flowerProperties": "Native Fragrant Flowering & Ayurvedic Shrub (Intensely fragrant white blossoms; cooling Pitta balancer & aromatherapy)"
   },
   {
     "id": "juhi-star-jasmine",
@@ -697,10 +811,14 @@
     "careNotes": "Cocopeat + garden soil + compost. Lighter vine than Mogra; tolerates shaded balcony railings well.",
     "recommendedNurseries": "Ratanshi Agro-Hortitech (Byculla), Pathare Nursery (Thane)",
     "sku": "PRC-AYU-037",
-    "wholesaleCost": 110.0,
-    "retailBundlePrice": 429.0,
+    "retailBundlePrice": 429,
     "ayurvedicPartUsed": "Fragrant Flowers & Tender Leaves",
-    "householdPreparation": "Aromatic floral infusion & crushed leaf paste for minor skin soothing."
+    "householdPreparation": "Aromatic floral infusion & crushed leaf paste for minor skin soothing.",
+    "vastuCompliance": "Highly Auspicious (Vastu Sacred)",
+    "vastuDirection": "East / North-East",
+    "vastuBenefit": "Uplifts mood, purifies atmosphere, and invites auspiciousness into apartment entrances/balconies.",
+    "imageUrl": "/images/balcony/prc-ayu-037.png",
+    "flowerProperties": "Native Ayurvedic & Fragrant Climber (Star-shaped white flowers; Ayurvedic wound-healing & soothing properties)"
   },
   {
     "id": "karpooravalli-indian-borage-ajwain",
@@ -716,10 +834,14 @@
     "careNotes": "Well-draining cocopeat + perlite + compost. Semi-succulent leaves thrive in low-light Mumbai balconies.",
     "recommendedNurseries": "Krishna Plant Nursery (Thane West), Bombay Greens, Urvann",
     "sku": "PRC-AYU-038",
-    "wholesaleCost": 75.0,
-    "retailBundlePrice": 319.0,
+    "retailBundlePrice": 319,
     "ayurvedicPartUsed": "Succulent Aromatic Leaves",
-    "householdPreparation": "Steamed/crushed leaf juice with honey or brewed tea for cough, throat irritation & digestion."
+    "householdPreparation": "Steamed/crushed leaf juice with honey or brewed tea for cough, throat irritation & digestion.",
+    "vastuCompliance": "Vastu Approved (Ayurvedic)",
+    "vastuDirection": "South-East (Agni) / East",
+    "vastuBenefit": "Aromatic digestive & respiratory herb; harmonizes kitchen-adjacent and south-east balconies.",
+    "imageUrl": "/images/balcony/prc-ayu-038.png",
+    "flowerProperties": "Native Ayurvedic Aromatic Trailing Herb (Pale purple flower spikes; instant relief for cough, cold & digestion)"
   },
   {
     "id": "guduchi-giloy",
@@ -735,10 +857,14 @@
     "careNotes": "Hardy heart-leaved climber; thrives in coastal shade with minimal care once rooted on balcony grill.",
     "recommendedNurseries": "Ratanshi Agro-Hortitech (Byculla), New Garden Guru (Thane), NurseryLive",
     "sku": "PRC-AYU-039",
-    "wholesaleCost": 95.0,
-    "retailBundlePrice": 379.0,
+    "retailBundlePrice": 379,
     "ayurvedicPartUsed": "Mature Woody Stem (Fresh or Dried)",
-    "householdPreparation": "Crushed stem boiled in water (Guduchi Kwatha) for daily immunity & metabolic balance."
+    "householdPreparation": "Crushed stem boiled in water (Guduchi Kwatha) for daily immunity & metabolic balance.",
+    "vastuCompliance": "Highly Auspicious (Amrita)",
+    "vastuDirection": "North-East / East",
+    "vastuBenefit": "Known as Amrita (nectar of immortality); fosters vitality, protection, and wellness.",
+    "imageUrl": "/images/balcony/prc-ayu-039.png",
+    "flowerProperties": "Native Ayurvedic Climbing Vine (Small yellow-green flower clusters; premier Rasayana immunity modulator)"
   },
   {
     "id": "shatavari-wild-asparagus",
@@ -754,10 +880,14 @@
     "careNotes": "Deep root system needs roomy pot with sandy loam + compost; feathery foliage softens balcony corners.",
     "recommendedNurseries": "Ratanshi Agro-Hortitech (Byculla), Green Touch Landscaping (Thane)",
     "sku": "PRC-AYU-040",
-    "wholesaleCost": 120.0,
-    "retailBundlePrice": 449.0,
+    "retailBundlePrice": 449,
     "ayurvedicPartUsed": "Tuberous Roots & Tender Shoots",
-    "householdPreparation": "Root powder (Churna) steeped in warm milk/water as a rejuvenating digestive & vitality tonic."
+    "householdPreparation": "Root powder (Churna) steeped in warm milk/water as a rejuvenating digestive & vitality tonic.",
+    "vastuCompliance": "Vastu Approved (Ayurvedic)",
+    "vastuDirection": "North / North-East",
+    "vastuBenefit": "Nurtures compassionate, cooling lunar energy and family well-being.",
+    "imageUrl": "/images/balcony/prc-ayu-040.png",
+    "flowerProperties": "Native Ayurvedic Feathery Climber/Hanger (Fragrant tiny white flowers; classic female & digestive Rasayana)"
   },
   {
     "id": "bhringraj-false-daisy",
@@ -773,10 +903,14 @@
     "careNotes": "Moist organic compost + cocopeat mix. Thrives naturally in Mumbai monsoon and shaded balconies.",
     "recommendedNurseries": "Ratanshi Agro-Hortitech (Byculla), HerbalPlantsLive",
     "sku": "PRC-AYU-041",
-    "wholesaleCost": 75.0,
-    "retailBundlePrice": 299.0,
+    "retailBundlePrice": 299,
     "ayurvedicPartUsed": "Whole Flowering Herb & Leaves",
-    "householdPreparation": "Fresh leaf juice simmered in coconut/sesame oil for traditional hair & scalp nourishment."
+    "householdPreparation": "Fresh leaf juice simmered in coconut/sesame oil for traditional hair & scalp nourishment.",
+    "vastuCompliance": "Vastu Approved (Ayurvedic)",
+    "vastuDirection": "North / East",
+    "vastuBenefit": "Supports vitality and regeneration; thrives peacefully in shaded monsoon balconies.",
+    "imageUrl": "/images/balcony/prc-ayu-041.png",
+    "flowerProperties": "Native Ayurvedic Flowering Herb (Small white daisy-like flowers; renowned for hair & liver health in Ayurveda)"
   },
   {
     "id": "punarnava-spreading-hogweed",
@@ -792,10 +926,14 @@
     "careNotes": "Low-growing spreading habit suits hanging planters; drought-hardy once established in sandy compost.",
     "recommendedNurseries": "Ratanshi Agro-Hortitech (Byculla), HerbalPlantsLive",
     "sku": "PRC-AYU-042",
-    "wholesaleCost": 80.0,
-    "retailBundlePrice": 319.0,
+    "retailBundlePrice": 319,
     "ayurvedicPartUsed": "Whole Spreading Herb & Roots",
-    "householdPreparation": "Mild leaf/root decoction traditionally used as a gentle rejuvenating & detoxifying herb."
+    "householdPreparation": "Mild leaf/root decoction traditionally used as a gentle rejuvenating & detoxifying herb.",
+    "vastuCompliance": "Vastu Approved (Ayurvedic)",
+    "vastuDirection": "North / East",
+    "vastuBenefit": "Symbolizes renewal and resilience; clears stagnant energy in low-light corners.",
+    "imageUrl": "/images/balcony/prc-ayu-042.png",
+    "flowerProperties": "Native Ayurvedic Trailing Flowering Plant (Tiny magenta-pink flower clusters; kidney & anti-inflammatory herb)"
   },
   {
     "id": "balsam-gulmehendi-terda",
@@ -811,10 +949,14 @@
     "careNotes": "Iconic Mumbai & Konkan monsoon native flower; grows effortlessly in shaded balconies with moist soil.",
     "recommendedNurseries": "Krishna Plant Nursery (Thane West), Laxmi Rose Nursery (Goregaon), Ugaoo",
     "sku": "PRC-AYU-043",
-    "wholesaleCost": 75.0,
-    "retailBundlePrice": 299.0,
+    "retailBundlePrice": 299,
     "ayurvedicPartUsed": "Fresh Flowers & Leaves",
-    "householdPreparation": "Crushed flower/leaf cooling topical paste for minor skin heat & monsoon balcony color."
+    "householdPreparation": "Crushed flower/leaf cooling topical paste for minor skin heat & monsoon balcony color.",
+    "vastuCompliance": "Vastu Approved (Native)",
+    "vastuDirection": "East / North-East",
+    "vastuBenefit": "Cheerful native blooms bring lightness, joy, and seasonal vitality.",
+    "imageUrl": "/images/balcony/prc-ayu-043.png",
+    "flowerProperties": "Native Western Ghats Flowering & Ayurvedic Herb (Pink, white & red blossoms; cooling anti-inflammatory paste)"
   },
   {
     "id": "peacock-ginger-bhumi-champa",
@@ -830,10 +972,14 @@
     "careNotes": "Native shade-loving ginger with patterned leaves; thrives in dim Mumbai balconies with rich leaf mould.",
     "recommendedNurseries": "Studio Rock & Garden (Byculla), Piharaa Landscape Studio (Thane)",
     "sku": "PRC-AYU-044",
-    "wholesaleCost": 150.0,
-    "retailBundlePrice": 529.0,
+    "retailBundlePrice": 529,
     "ayurvedicPartUsed": "Aromatic Rhizome & Leaves",
-    "householdPreparation": "Traditional aromatic rhizome paste for swelling/sprains; ornamental shade-loving ground cover."
+    "householdPreparation": "Traditional aromatic rhizome paste for swelling/sprains; ornamental shade-loving ground cover.",
+    "vastuCompliance": "Vastu Approved (Sacred / Ayurvedic)",
+    "vastuDirection": "North-East / East",
+    "vastuBenefit": "Rare forest-floor sacred blossom; brings serene, meditative earth energy.",
+    "imageUrl": "/images/balcony/prc-ayu-044.png",
+    "flowerProperties": "Native Forest Floor Flowering & Ayurvedic Herb (Orchid-like purple-white ground blooms; aromatic rhizome)"
   },
   {
     "id": "jivanti-cork-swallow-wort",
@@ -849,9 +995,233 @@
     "careNotes": "Cocopeat + loamy soil + compost. Gentle twining vine ideal for shaded apartment grills.",
     "recommendedNurseries": "Ratanshi Agro-Hortitech (Byculla), HerbalPlantsLive",
     "sku": "PRC-AYU-045",
-    "wholesaleCost": 110.0,
-    "retailBundlePrice": 419.0,
+    "retailBundlePrice": 419,
     "ayurvedicPartUsed": "Tender Leaves, Twigs & Fruits",
-    "householdPreparation": "Cooked as a leafy vegetable (Bhaji) or mild infusion for ocular & general vitality support."
+    "householdPreparation": "Cooked as a leafy vegetable (Bhaji) or mild infusion for ocular & general vitality support.",
+    "vastuCompliance": "Vastu Approved (Ayurvedic)",
+    "vastuDirection": "East / North-East",
+    "vastuBenefit": "Promotes life-force (Prana), longevity, and gentle upward growth.",
+    "imageUrl": "/images/balcony/prc-ayu-045.png",
+    "flowerProperties": "Native Ayurvedic Climber (Clusters of greenish-yellow star flowers; vitality & eye-health Rasayana)"
+  },
+  {
+    "commonName": "Bamboo Palm (Vastu Lucky Bamboo Substitute)",
+    "botanicalName": "Chamaedorea cataractarum",
+    "localName": "Cat Palm / Vastu Bamboo Palm",
+    "region": "Southern Mexico (Cultivated in India)",
+    "installation": "Floor Pot",
+    "sunlight": "Low to Medium Indirect",
+    "rootingPotSize": "6 in",
+    "finalPotSize": "10 - 12 in",
+    "careNotes": "Cocopeat + garden soil + perlite. 100% pet-safe non-toxic Vastu alternative to Dracaena Lucky Bamboo; keep evenly moist.",
+    "recommendedNurseries": "Ratanshi Agro-Hortitech (Byculla), Krishna Plant Nursery (Thane West), Ugaoo",
+    "sku": "PRC-VAS-046",
+    "retailBundlePrice": 749,
+    "vastuCompliance": "Highly Auspicious (Vastu)",
+    "vastuDirection": "East / South-East / North",
+    "vastuBenefit": "Mimics true bamboo's upward hollow-stem energy for wealth, luck & protection without Dracaena toxicity.",
+    "id": "bamboo-palm-vastu-lucky-bamboo-substitute",
+    "layer": "Dedicated Vastu Indoor & Balcony Species",
+    "ayurvedicPartUsed": "",
+    "householdPreparation": "",
+    "imageUrl": "/images/balcony/prc-vas-046.png"
+  },
+  {
+    "commonName": "Ashoka Dwarf Indoor / Sita Ashoka",
+    "botanicalName": "Saraca asoca (Dwarf Container Stock)",
+    "localName": "Sita Ashoka (Marathi: Ashok)",
+    "region": "Native to India & Western Ghats",
+    "installation": "Floor Pot (Dwarf Nursery Stock)",
+    "sunlight": "Low to Filtered Light",
+    "rootingPotSize": "6 in",
+    "finalPotSize": "12 - 14 in",
+    "careNotes": "Rich loamy red soil + vermicompost. Keep in deep filtered balcony shade; tender copper-red new leaves.",
+    "recommendedNurseries": "Ratanshi Agro-Hortitech (Byculla), New Garden Guru (Thane)",
+    "sku": "PRC-VAS-047",
+    "retailBundlePrice": 849,
+    "vastuCompliance": "Highly Auspicious (Vastu Sacred)",
+    "vastuDirection": "North / North-East / East",
+    "vastuBenefit": "Literally means 'remover of sorrow'; revered in Vastu for dispelling grief and bringing harmony.",
+    "id": "ashoka-dwarf-indoor-sita-ashoka",
+    "layer": "Dedicated Vastu Indoor & Balcony Species",
+    "ayurvedicPartUsed": "",
+    "householdPreparation": "",
+    "imageUrl": "/images/balcony/prc-vas-047.png"
+  },
+  {
+    "commonName": "Krishna Kamal (Blue Passion Flower)",
+    "botanicalName": "Passiflora caerulea",
+    "localName": "Krishna Kamal / Rakhi Bel",
+    "region": "South America (Naturalized in India)",
+    "installation": "Hanging / Railing Trellis",
+    "sunlight": "Filtered Light to Partial Shade",
+    "rootingPotSize": "5 - 6 in",
+    "finalPotSize": "10 - 12 in",
+    "careNotes": "Well-draining compost + sandy loam. Twines effortlessly on Mumbai balcony grills; blooms in coastal humidity.",
+    "recommendedNurseries": "Krishna Plant Nursery (Thane West), Laxmi Rose Nursery (Goregaon), NurseryLive",
+    "sku": "PRC-VAS-048",
+    "retailBundlePrice": 499,
+    "vastuCompliance": "Highly Auspicious (Vastu Sacred)",
+    "vastuDirection": "East / North-East",
+    "vastuBenefit": "Sacred spiral blooms symbolize cosmic harmony, devotion, and positive energy at balcony entrances.",
+    "id": "krishna-kamal-blue-passion-flower",
+    "layer": "Dedicated Vastu Indoor & Balcony Species",
+    "ayurvedicPartUsed": "",
+    "householdPreparation": "",
+    "imageUrl": "/images/balcony/prc-vas-048.png"
+  },
+  {
+    "commonName": "Maranta Lemon Lime (Prayer Plant)",
+    "botanicalName": "Maranta leuconeura 'Lemon Lime'",
+    "localName": "Hari Prarthana Bel",
+    "region": "Brazil",
+    "installation": "Hanging Basket",
+    "sunlight": "Low Indirect Light",
+    "rootingPotSize": "4 - 5 in",
+    "finalPotSize": "6 - 8 in",
+    "careNotes": "High cocopeat + perlite + compost. Neon-green patterned trailing leaves brighten dim north balconies.",
+    "recommendedNurseries": "Krishna Plant Nursery (Thane West), Studio Rock & Garden (Byculla), Ugaoo",
+    "sku": "PRC-VAS-049",
+    "retailBundlePrice": 569,
+    "vastuCompliance": "Vastu Approved",
+    "vastuDirection": "North / East",
+    "vastuBenefit": "Vibrant green stripes activate Mercury (Budha) energy for communication, clarity, and peaceful sleep.",
+    "id": "maranta-lemon-lime-prayer-plant",
+    "layer": "Dedicated Vastu Indoor & Balcony Species",
+    "ayurvedicPartUsed": "",
+    "householdPreparation": "",
+    "imageUrl": "/images/balcony/prc-vas-049.png"
+  },
+  {
+    "commonName": "Calathea Orbifolia (Round-Leaf Prayer Plant)",
+    "botanicalName": "Goeppertia orbifolia",
+    "localName": "Gol Patta Calathea",
+    "region": "Bolivia",
+    "installation": "Floor / Table Pot",
+    "sunlight": "Low to Medium Indirect",
+    "rootingPotSize": "5 - 6 in",
+    "finalPotSize": "8 - 10 in",
+    "careNotes": "Cocopeat + bark + perlite. Large, round silver-striped leaves love Mumbai's 65%+ humidity.",
+    "recommendedNurseries": "Krishna Plant Nursery (Thane West), Piharaa Landscape Studio (Thane), Ugaoo",
+    "sku": "PRC-VAS-050",
+    "retailBundlePrice": 799,
+    "vastuCompliance": "Vastu Approved",
+    "vastuDirection": "North / East / South-East",
+    "vastuBenefit": "Large, broad rounded leaves signify abundance, generosity, and calm emotional stability.",
+    "id": "calathea-orbifolia-round-leaf-prayer-plant",
+    "layer": "Dedicated Vastu Indoor & Balcony Species",
+    "ayurvedicPartUsed": "",
+    "householdPreparation": "",
+    "imageUrl": "/images/balcony/prc-vas-050.png"
+  },
+  {
+    "commonName": "Peperomia Hope (Trailing Coin Peperomia)",
+    "botanicalName": "Peperomia deppeana × quadrifolia",
+    "localName": "Vastu Coin Vine / Hope Peperomia",
+    "region": "Central / South America",
+    "installation": "Hanging Basket",
+    "sunlight": "Low to Medium Indirect",
+    "rootingPotSize": "4 in",
+    "finalPotSize": "6 - 8 in",
+    "careNotes": "Chunky airy mix (50% cocopeat, 30% perlite, 20% compost). Thick coin-shaped leaves on trailing vines.",
+    "recommendedNurseries": "Krishna Plant Nursery (Thane West), Bombay Greens, Ugaoo",
+    "sku": "PRC-VAS-051",
+    "retailBundlePrice": 499,
+    "vastuCompliance": "Vastu Approved (Wealth)",
+    "vastuDirection": "South-East / North",
+    "vastuBenefit": "Coin-like succulent leaves attract financial luck and optimism (pet-safe Vastu Jade/Money Plant alternative).",
+    "id": "peperomia-hope-trailing-coin-peperomia",
+    "layer": "Dedicated Vastu Indoor & Balcony Species",
+    "ayurvedicPartUsed": "",
+    "householdPreparation": "",
+    "imageUrl": "/images/balcony/prc-vas-051.png"
+  },
+  {
+    "commonName": "Kentia Palm (Sentry Palm)",
+    "botanicalName": "Howea forsteriana",
+    "localName": "Kentia Palm / Shahi Palm",
+    "region": "Lord Howe Island (South Pacific)",
+    "installation": "Floor Pot",
+    "sunlight": "Very Low to Low Light",
+    "rootingPotSize": "6 - 8 in",
+    "finalPotSize": "12 - 14 in",
+    "careNotes": "Well-draining sandy loam + compost. Tolerates deep indoor shade and AC rooms better than almost any palm.",
+    "recommendedNurseries": "Ratanshi Agro-Hortitech (Byculla), Studio Rock & Garden (Byculla)",
+    "sku": "PRC-VAS-052",
+    "retailBundlePrice": 1299,
+    "vastuCompliance": "Vastu Approved",
+    "vastuDirection": "East / North-East / South-East",
+    "vastuBenefit": "Graceful arching fronds bring dignified, calming prosperity to dim living rooms and entryways.",
+    "id": "kentia-palm-sentry-palm",
+    "layer": "Dedicated Vastu Indoor & Balcony Species",
+    "ayurvedicPartUsed": "",
+    "householdPreparation": "",
+    "imageUrl": "/images/balcony/prc-vas-052.png"
+  },
+  {
+    "commonName": "Lady Palm (Broadleaf Bamboo Palm)",
+    "botanicalName": "Rhapis excelsa",
+    "localName": "Rhapis Palm / Pankha Palm",
+    "region": "Southern China & Taiwan",
+    "installation": "Floor Pot",
+    "sunlight": "Very Low to Filtered Light",
+    "rootingPotSize": "6 in",
+    "finalPotSize": "10 - 12 in",
+    "careNotes": "Rich organic soil + cocopeat + sand. Slow-growing, pest-resistant fan palm ideal for shaded Mumbai flats.",
+    "recommendedNurseries": "Ratanshi Agro-Hortitech (Byculla), New Garden Guru (Thane)",
+    "sku": "PRC-VAS-053",
+    "retailBundlePrice": 1099,
+    "vastuCompliance": "Vastu Approved",
+    "vastuDirection": "East / North / South-East",
+    "vastuBenefit": "Fan-shaped segmented fronds disperse stagnant Chi/Prana and create a serene, balanced room aura.",
+    "id": "lady-palm-broadleaf-bamboo-palm",
+    "layer": "Dedicated Vastu Indoor & Balcony Species",
+    "ayurvedicPartUsed": "",
+    "householdPreparation": "",
+    "imageUrl": "/images/balcony/prc-vas-053.png"
+  },
+  {
+    "commonName": "Swedish Ivy (Vastu Prosperity Creeper)",
+    "botanicalName": "Plectranthus verticillatus",
+    "localName": "Kuber Bel / Scalloped Trailing Mint",
+    "region": "Southeast Africa",
+    "installation": "Hanging Basket",
+    "sunlight": "Low to Medium Indirect",
+    "rootingPotSize": "4 - 5 in",
+    "finalPotSize": "6 - 8 in",
+    "careNotes": "Light cocopeat + vermicompost mix. Fast-trailing scalloped leaves; pinch tips for lush cascade.",
+    "recommendedNurseries": "Ratanshi Agro-Hortitech (Byculla), Pathare Nursery (Thane), Urvann",
+    "sku": "PRC-VAS-054",
+    "retailBundlePrice": 379,
+    "vastuCompliance": "Vastu Approved (Wealth)",
+    "vastuDirection": "South-East / North / East",
+    "vastuBenefit": "Scalloped coin-like leaves cascade down balconies to attract steady wealth flow (100% non-toxic).",
+    "id": "swedish-ivy-vastu-prosperity-creeper",
+    "layer": "Dedicated Vastu Indoor & Balcony Species",
+    "ayurvedicPartUsed": "",
+    "householdPreparation": "",
+    "imageUrl": "/images/balcony/prc-vas-054.png"
+  },
+  {
+    "commonName": "Banana Dwarf Cavendish (Indoor/Balcony Kela)",
+    "botanicalName": "Musa acuminata 'Dwarf Cavendish'",
+    "localName": "Chota Kela / Kadali (Marathi: Kel)",
+    "region": "Southeast Asia & India",
+    "installation": "Floor Pot (Dwarf Variety)",
+    "sunlight": "Medium Filtered Light",
+    "rootingPotSize": "6 - 8 in",
+    "finalPotSize": "12 - 14 in",
+    "careNotes": "Nutrient-rich loamy soil + vermicompost + cocopeat. Dwarf cultivar stays compact (3-4 ft) in balcony pots.",
+    "recommendedNurseries": "Ratanshi Agro-Hortitech (Byculla), Laxmi Rose Nursery (Goregaon), NurseryLive",
+    "sku": "PRC-VAS-055",
+    "retailBundlePrice": 699,
+    "vastuCompliance": "Highly Auspicious (Vastu Sacred)",
+    "vastuDirection": "North-East (Ishan) / East",
+    "vastuBenefit": "Sacred to Lord Vishnu & Brihaspati (Jupiter); symbolizes fertility, prosperity, and auspicious beginnings.",
+    "id": "banana-dwarf-cavendish-indoor-balcony-kela",
+    "layer": "Dedicated Vastu Indoor & Balcony Species",
+    "ayurvedicPartUsed": "",
+    "householdPreparation": "",
+    "imageUrl": "/images/balcony/prc-vas-055.png"
   }
 ]

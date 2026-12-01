@@ -61,7 +61,7 @@ export default function AssessmentFormPage() {
       const summary = items.map((item) => `${item.quantity} × ${item.name} (${item.category})`).join(", ");
       const plants = items.flatMap((item) => item.id.startsWith("plant-")
         ? [{ id: item.id.slice("plant-".length), quantity: item.quantity }]
-        : []);
+        : item.id.startsWith("combo-") || item.id.startsWith("addon-") ? [{id:item.id, quantity:item.quantity}] : []);
       setValue("objective", "Nursery or product enquiry");
       setValue("message", `Cart enquiry: ${summary}. Please confirm availability, suitability and delivery.`);
       setCartAttached(items.reduce((count, item) => count + item.quantity, 0));

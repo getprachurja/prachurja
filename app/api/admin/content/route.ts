@@ -16,7 +16,7 @@ const schemas = {
     commonName: shortText,
     botanicalName: shortText,
     localName: shortText,
-    layer: z.enum(["Core Low-Light Balcony Foliage", "Native Flowering & Ayurvedic Species"]),
+    layer: z.enum(["Core Low-Light Balcony Foliage", "Native Flowering & Ayurvedic Species", "Dedicated Vastu Indoor & Balcony Species"]),
     region: shortText,
     installation: shortText,
     sunlight: shortText,
@@ -29,6 +29,11 @@ const schemas = {
     retailBundlePrice: z.number().min(0).max(10_000_000),
     ayurvedicPartUsed: z.string().trim().max(1000),
     householdPreparation: longText,
+    details: z.record(z.string(), z.unknown()).optional(),
+    vastuCompliance: z.string().max(1000).optional(),
+    vastuDirection: z.string().max(1000).optional(),
+    vastuBenefit: longText.optional(),
+    flowerProperties: longText.optional(),
     imageUrl: url,
     featured: z.boolean(),
     active: z.boolean(),
@@ -45,6 +50,17 @@ const tables = {
   blogs: "blog_posts",
   projects: "restoration_projects",
 } as const;
+
+function plantStorageFields(row: Record<string, unknown>) {
+  row.price = row.retailBundlePrice;
+  row.plantSize = row.finalPotSize;
+  const details = {...(row.details as Record<string,unknown> ?? {})};
+  for (const key of ["vastuCompliance","vastuDirection","vastuBenefit","flowerProperties"]) {
+    if (typeof row[key] === "string") details[key] = row[key];
+    delete row[key];
+  }
+  row.details = details;
+}
 
 async function administrator() {
   const user = await getChatGPTUser();
@@ -81,6 +97,7 @@ export async function POST(request: Request) {
     if (!item.success) return Response.json({ error: item.error.issues[0]?.message ?? "Invalid content" }, { status: 400 });
     const now = new Date().toISOString();
     const row: Record<string, unknown> = { ...item.data, createdAt: now, updatedAt: now };
+    if (resource.data === "plants") plantStorageFields(row);
     if (resource.data === "blogs") {
       Object.assign(row, {
         authorEmail: user.email,
@@ -106,6 +123,7 @@ export async function PATCH(request: Request) {
       return Response.json({ error: item.success ? "The URL slug cannot be changed." : item.error.issues[0]?.message ?? "Invalid content" }, { status: 400 });
     }
     const row: Record<string, unknown> = { ...item.data, updatedAt: new Date().toISOString() };
+    if (resource.data === "plants") plantStorageFields(row);
     delete row.id;
     if (resource.data === "blogs") {
       Object.assign(row, {

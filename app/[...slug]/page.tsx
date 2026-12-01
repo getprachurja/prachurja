@@ -3,6 +3,17 @@ import PlatformApp from "@/components/platform-app";
 import PortalAccessGate from "@/components/portal-access-gate";
 import { requireChatGPTUser } from "@/app/chatgpt-auth";
 import { canAccessPortal, getPortalRole, portalRoute } from "@/lib/portal-auth";
+import guide from "@/data/balcony-guide.json";
+import catalogue from "@/data/plant-catalogue.json";
+
+export async function generateMetadata({params}:{params:Promise<{slug?:string[]}>}) {
+  const {slug=[]}=await params;
+  const combo=slug[0]==="products" ? guide.combos.find(c=>c.slug===slug[1]) : undefined;
+  if(combo) return {title:combo.seoTitle,description:combo.metaDescription,keywords:combo.keywords};
+  const plant=slug[0]==="plants" ? catalogue.find(p=>p.id===slug[1]) : undefined;
+  if(plant) return {title:`${plant.commonName} | Prachurja™`,description:`${plant.botanicalName}. ${plant.installation}. ${plant.sunlight}. Plant + pot + soil mix ₹${plant.retailBundlePrice}.`};
+  return {};
+}
 
 export const dynamic = "force-dynamic";
 
