@@ -10,8 +10,28 @@ type Config = { label: string; singular: string; icon: typeof Trees; titleKey: s
 const PAGE_SIZE = 8;
 
 const configs: Record<Resource, Config> = {
-  plants: { label: "Plants & trees", singular: "plant", icon: Trees, titleKey: "commonName", subtitleKey: "botanicalName", empty: { id: "", commonName: "", botanicalName: "", layer: "Tree Layer", region: "", ecologicalRole: "", waterRequirement: "Moderate", plantSize: "60–90 cm", price: 0, stockStatus: "Available", imageUrl: "", description: "", featured: false, active: true, sortOrder: 0 }, fields: [
-    { key: "commonName", label: "Common name", required: true }, { key: "botanicalName", label: "Botanical name", required: true }, { key: "id", label: "URL slug", required: true, hint: "Lowercase letters, numbers and hyphens" }, { key: "layer", label: "Vegetation layer", type: "select", options: ["Shrub Layer", "Sub-Tree Layer", "Tree Layer", "Canopy Tree Layer"] }, { key: "region", label: "Native range / provenance note", required: true }, { key: "ecologicalRole", label: "Ecological role", required: true }, { key: "waterRequirement", label: "Water requirement", type: "select", options: ["Low", "Moderate", "High"] }, { key: "plantSize", label: "Plant size", required: true }, { key: "price", label: "Indicative price (₹)", type: "number" }, { key: "stockStatus", label: "Stock status", type: "select", options: ["Available", "Low stock", "Contract grow"] }, { key: "imageUrl", label: "Image URL", type: "url" }, { key: "description", label: "Description", type: "textarea" }, { key: "sortOrder", label: "Display order", type: "number" }, { key: "featured", label: "Featured plant", type: "checkbox" }, { key: "active", label: "Visible on website", type: "checkbox" },
+  plants: { label: "Balcony plants", singular: "plant", icon: Trees, titleKey: "commonName", subtitleKey: "botanicalName", empty: { id: "", commonName: "", botanicalName: "", localName: "", layer: "Core Low-Light Balcony Foliage", region: "", installation: "", sunlight: "", rootingPotSize: "", finalPotSize: "", careNotes: "", recommendedNurseries: "", sku: "", wholesaleCost: 0, retailBundlePrice: 0, ayurvedicPartUsed: "", householdPreparation: "", imageUrl: "", featured: false, active: true, sortOrder: 0 }, fields: [
+    { key: "commonName", label: "Common English name", required: true },
+    { key: "botanicalName", label: "Scientific name", required: true },
+    { key: "localName", label: "Indian / Hindi / Marathi name", required: true },
+    { key: "id", label: "URL slug", required: true, hint: "Lowercase letters, numbers and hyphens" },
+    { key: "layer", label: "Catalogue collection", type: "select", options: ["Core Low-Light Balcony Foliage", "Native Flowering & Ayurvedic Species"] },
+    { key: "region", label: "Origin / ecological context", required: true },
+    { key: "installation", label: "Balcony installation", required: true },
+    { key: "sunlight", label: "Sunlight requirement", required: true },
+    { key: "rootingPotSize", label: "Rooting pot size", required: true },
+    { key: "finalPotSize", label: "Final balcony pot size", required: true },
+    { key: "careNotes", label: "Mumbai potting mix & care notes", type: "textarea", required: true },
+    { key: "recommendedNurseries", label: "Recommended Mumbai & Thane nurseries", type: "textarea", required: true },
+    { key: "sku", label: "Prachurja SKU", required: true },
+    { key: "wholesaleCost", label: "Estimated wholesale plant cost (₹) — admin only", type: "number" },
+    { key: "retailBundlePrice", label: "Suggested retail bundle price (₹) — admin only", type: "number" },
+    { key: "ayurvedicPartUsed", label: "Ayurvedic part used", type: "textarea" },
+    { key: "householdPreparation", label: "Household preparation & wellness use", type: "textarea" },
+    { key: "imageUrl", label: "Image URL", type: "url" },
+    { key: "sortOrder", label: "Display order", type: "number" },
+    { key: "featured", label: "Featured plant", type: "checkbox" },
+    { key: "active", label: "Visible on website", type: "checkbox" },
   ] },
   products: { label: "Local products", singular: "product", icon: Package, titleKey: "name", subtitleKey: "producer", empty: { id: "", name: "", category: "", producer: "", location: "", price: 0, badge: "", imageUrl: "", description: "", featured: false, active: true, sortOrder: 0 }, fields: [
     { key: "name", label: "Product name", required: true }, { key: "id", label: "URL slug", required: true }, { key: "category", label: "Category", required: true }, { key: "producer", label: "Producer or group", required: true }, { key: "location", label: "Location", required: true }, { key: "price", label: "Price (₹)", type: "number" }, { key: "badge", label: "Product badge" }, { key: "imageUrl", label: "Image URL", type: "url" }, { key: "description", label: "Description", type: "textarea" }, { key: "sortOrder", label: "Display order", type: "number" }, { key: "featured", label: "Featured product", type: "checkbox" }, { key: "active", label: "Visible on website", type: "checkbox" },

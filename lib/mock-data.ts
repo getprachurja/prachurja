@@ -4,13 +4,20 @@ export type Plant = {
   id: string;
   common: string;
   botanical: string;
+  localName: string;
   region: string;
-  role: string;
   layer: PlantLayer;
-  water: "Low" | "Moderate" | "High";
-  size: string;
-  price: number;
-  stock: "Available" | "Low stock" | "Contract grow";
+  installation: string;
+  sunlight: string;
+  rootingPotSize: string;
+  finalPotSize: string;
+  careNotes: string;
+  recommendedNurseries: string;
+  sku: string;
+  wholesaleCost: number;
+  retailBundlePrice: number;
+  ayurvedicPartUsed: string;
+  householdPreparation: string;
   image: string;
 };
 

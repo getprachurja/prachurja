@@ -71,11 +71,11 @@ test("nursery shopping, detailed plant references and the quotation cart remain 
     read("app/api/catalog/route.ts"),
   ]);
 
-  assert.match(platform, /Search common name, botanical name or layer/);
-  assert.match(platform, /Species characteristics/);
-  assert.match(platform, /Planting & care/);
+  assert.match(platform, /Search name, SKU, installation or sunlight/);
+  assert.match(platform, /Plant characteristics/);
+  assert.match(platform, /Mumbai potting mix & care notes/);
   assert.match(platform, /Add to cart/);
-  assert.match(platform, /Request bulk quotation/);
+  assert.match(platform, /Enquire about this plant/);
   assert.match(cart, /No payment is taken here/);
   assert.match(cart, /Continue to assessment/);
   assert.match(cartStore, /prachurja_cart_v1/);

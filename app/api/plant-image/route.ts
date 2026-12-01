@@ -3,27 +3,25 @@ import { NextRequest } from "next/server";
 export const runtime = "nodejs";
 
 const fallbackByLayer: Record<string, string> = {
-  "Shrub Layer": "/hero-restoration.png",
-  "Sub-Tree Layer": "/hero-restoration.png",
-  "Tree Layer": "/hero-restoration.png",
-  "Canopy Tree Layer": "/hero-restoration.png",
+  "Core Low-Light Balcony Foliage": "/hero-restoration.png",
+  "Native Flowering & Ayurvedic Species": "/hero-restoration.png",
 };
 
 function safeName(value: string | null) {
   const name = value?.trim() ?? "";
-  return /^[A-Za-z][A-Za-z .-]{2,100}$/.test(name) ? name : "";
+  return /^[A-Za-z0-9][A-Za-z0-9 .,'’()&×\/-]{2,160}$/.test(name) ? name : "";
 }
 
 export async function GET(request: NextRequest) {
   const name = safeName(request.nextUrl.searchParams.get("name"));
-  const layer = request.nextUrl.searchParams.get("layer") ?? "Tree Layer";
+  const layer = request.nextUrl.searchParams.get("layer") ?? "Core Low-Light Balcony Foliage";
   const fallback = new URL(fallbackByLayer[layer] ?? "/hero-restoration.png", request.url);
 
   if (!name) return Response.redirect(fallback, 307);
 
   try {
     const summary = await fetch(`https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(name)}`, {
-      headers: { "User-Agent": "PrachurjaBotanicalCatalogue/1.0 (https://prachurja-six.vercel.app)" },
+      headers: { "User-Agent": "PrachurjaBotanicalCatalogue/1.0 (https://prachurja.in)" },
       signal: AbortSignal.timeout(6000),
       next: { revalidate: 604800 },
     });
@@ -47,7 +45,7 @@ export async function GET(request: NextRequest) {
     search.searchParams.set("format", "json");
     search.searchParams.set("origin", "*");
     const response = await fetch(search, {
-      headers: { "User-Agent": "PrachurjaBotanicalCatalogue/1.0 (https://prachurja-six.vercel.app)" },
+      headers: { "User-Agent": "PrachurjaBotanicalCatalogue/1.0 (https://prachurja.in)" },
       signal: AbortSignal.timeout(6000),
       next: { revalidate: 604800 },
     });
