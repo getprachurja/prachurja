@@ -21,6 +21,10 @@ for row in master.iter_rows(min_row=5, max_row=59, values_only=True):
     p['layer'] = 'Core Low-Light Balcony Foliage' if n <= 30 else 'Native Flowering & Ayurvedic Species' if n <= 45 else 'Dedicated Vastu Indoor & Balcony Species'
     p.setdefault('ayurvedicPartUsed',''); p.setdefault('householdPreparation','')
     p['imageUrl'] = f'/images/balcony/{sku.lower()}.png'
+    photo_manifest=Path('data/plant-photo-sources.json')
+    if photo_manifest.exists():
+        photo=next((item for item in json.loads(photo_manifest.read_text(encoding='utf8')) if item['sku']==sku),None)
+        if photo:p['imageUrl']=photo['imageUrl']
     plants.append(p)
 for image in master._images:
     plant = plants[image.anchor._from.row - 4]

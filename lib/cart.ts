@@ -31,7 +31,7 @@ export function readCart(): CartItem[] {
       const plant = catalogue.find(p => `plant-${p.id}` === item.id);
       const combo = guide.combos.find(c => `combo-${c.sku.toLowerCase()}` === item.id);
       const addon = guide.addOns.find(a => `addon-${a.id}` === item.id);
-      return {...item, unitPrice: plant?.retailBundlePrice ?? combo?.price ?? addon?.price ?? item.unitPrice};
+      return {...item, image:plant?.imageUrl ?? combo?.image ?? item.image, unitPrice: plant?.retailBundlePrice ?? combo?.price ?? addon?.price ?? item.unitPrice};
     }) : [];
   } catch {
     return [];

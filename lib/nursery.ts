@@ -37,7 +37,7 @@ export const fallbackPlants: NurseryPlant[] = (catalogue as BalconyPlant[]).map(
   plantSize: plant.finalPotSize,
   price: plant.retailBundlePrice,
   stockStatus: "Available",
-  imageUrl: `/api/plant-image?name=${encodeURIComponent(plant.botanicalName)}&layer=${encodeURIComponent(plant.layer)}`,
+  imageUrl: plant.imageUrl,
   description: `${plant.installation}. ${plant.sunlight}. ${plant.careNotes}`,
   featured: index < 4,
   active: true,
