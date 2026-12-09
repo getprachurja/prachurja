@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://prachurja.in"),
   title: { default: "Prachurja™", template: "%s · Prachurja™" },
   description: "A connected ecological restoration platform for native nurseries, local livelihoods, field operations and measurable recovery.",
-  icons: { icon: "/prachurja-logo-final.jpeg", shortcut: "/prachurja-logo-final.jpeg" },
+  icons: { icon: "/prachurja-logo-final.jpeg?v=20261209", shortcut: "/prachurja-logo-final.jpeg?v=20261209" },
   openGraph: {
     title: "Prachurja™",
     description: "Ecological restoration, measured over time.",
