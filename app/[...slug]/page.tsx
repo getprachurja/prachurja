@@ -5,6 +5,7 @@ import { requireChatGPTUser } from "@/app/chatgpt-auth";
 import { canAccessPortal, getPortalRole, portalRoute } from "@/lib/portal-auth";
 import guide from "@/data/balcony-guide.json";
 import catalogue from "@/data/plant-catalogue.json";
+import restorationCatalogue from "@/data/restoration-plants.json";
 
 export async function generateMetadata({params}:{params:Promise<{slug?:string[]}>}) {
   const {slug=[]}=await params;
@@ -12,6 +13,9 @@ export async function generateMetadata({params}:{params:Promise<{slug?:string[]}
   if(combo) return {title:combo.seoTitle,description:combo.metaDescription,keywords:combo.keywords};
   const plant=slug[0]==="plants" ? catalogue.find(p=>p.id===slug[1]) : undefined;
   if(plant) return {title:`${plant.commonName} | Prachurja™`,description:`${plant.botanicalName}. ${plant.installation}. ${plant.sunlight}. Plant + pot + soil mix ₹${plant.retailBundlePrice}.`};
+  const tree=slug[0]==="restoration-plants" ? restorationCatalogue.find(p=>p.id===slug[1]) : undefined;
+  if(tree) return {title:`${tree.botanicalName} | Prachurja™`,description:`${tree.botanicalName} · ${tree.layer}. Explore the Trees & Restoration Plants collection. Availability and pricing confirmed on enquiry.`};
+  if(slug[0]==="trees-restoration-plants") return {title:"Trees & Restoration Plants | Prachurja™",description:"Explore 150 original planting entries across shrub, sub-tree, tree and canopy layers."};
   return {};
 }
 

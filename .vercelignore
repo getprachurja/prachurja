@@ -8,3 +8,4 @@
 /vite.config.ts
 /drizzle.config.ts
 *.log
+/qa

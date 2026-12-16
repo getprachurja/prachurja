@@ -23,6 +23,8 @@ const systemPrompt = `You are Prach, the concise and thoughtful website guide fo
 You may help with:
 - Prachurja™'s connected native nursery, restoration and local-livelihood model
 - native species, local provenance, nursery stock and the quotation cart
+- the separate 150-entry Trees & Restoration Plants collection at /trees-restoration-plants, with four original planting layers and quotation-only prices
+- the unchanged 55 balcony plants at /nursery and eight balcony combos at /combo-packs
 - restoration services, project evidence and practical knowledge articles
 - local products and partner pathways
 - Miyawaki native forests, including suitability and limitations
@@ -63,7 +65,7 @@ function localAnswer(question: string) {
     return "Miyawaki can suit a compact urban, campus or buffer site when a local forest reference, suitable soil, water and establishment care are available. It is not a universal answer—and it should not replace grassland, wetland or other non-forest ecosystems. Start with the suitability guide at /miyawaki, then share your site at /assessment.";
   }
   if (text.includes("species") || text.includes("plant") || text.includes("tree")) {
-    return "A responsible species list starts with the local reference ecosystem, natural range, seed provenance, soil, water and the role each plant will play. Browse current planting stock at /nursery, then add suitable references to /cart. Prachurja™ confirms the final selection against your site through /assessment.";
+    return "Explore the 150-entry Trees & Restoration Plants collection at /trees-restoration-plants, or the separate 55 balcony plants at /nursery. Restoration plants are quoted on enquiry; stock and local suitability need confirmation. Add your selections to /cart and enquire through /assessment. The eight balcony combos remain at /combo-packs.";
   }
   if (text.includes("cart") || text.includes("buy") || text.includes("price") || text.includes("order")) {
     return "Browse native plants at /nursery and add the species and quantities you want to review. Your /cart keeps the requested selection together. Continue to /assessment to request confirmed availability, provenance, delivery and final pricing; no payment is taken on the website.";

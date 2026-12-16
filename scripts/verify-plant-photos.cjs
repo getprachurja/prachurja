@@ -24,7 +24,7 @@ const base=process.env.QA_BASE_URL||'http://localhost:3100';
   }
  }
  await page.goto(base+'/plant-photo-credits');
- if(await page.locator('.photo-credits-grid>article').count()!==55)throw Error('Missing photo credits');
+ if(await page.locator('.photo-credits-grid>article').count()!==205)throw Error('Missing photo credits');
  const r=await page.request.get(base+'/api/plant-image?name='+encodeURIComponent(plants[0].botanicalName),{maxRedirects:0});
  if(!r.headers()['location'].endsWith(plants[0].imageUrl))throw Error('Pinned image endpoint mismatch');
  console.log('PASS: all 55 card/SKU/photo mappings and image decoding; representative details, cultivars, credits, desktop/mobile layout and pinned endpoint');

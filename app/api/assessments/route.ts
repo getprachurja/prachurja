@@ -46,7 +46,10 @@ export async function POST(request: Request) {
           limit: 100,
         })
       : [];
-    const plantsById = new Map(plantRows.map((plant) => [plant.id, plant]));
+    const restorationRows = cartItems.some(item => item.id.startsWith("restoration-"))
+      ? await selectRows<{id:string; commonName:string; botanicalName:string}>("restoration_plants", {filters:{active:true}}) : [];
+    const plantsById = new Map<string, {id:string;commonName:string;botanicalName:string;price:number|string|null}>(plantRows.map((plant) => [plant.id, plant]));
+    for (const plant of restorationRows) plantsById.set(`restoration-${plant.id}`, {...plant, price:null});
     for (const combo of guide.combos) plantsById.set(`combo-${combo.sku.toLowerCase()}`, {id:`combo-${combo.sku.toLowerCase()}`, commonName:combo.name, botanicalName:combo.sku, price:combo.price});
     for (const addon of guide.addOns) plantsById.set(`addon-${addon.id}`, {id:`addon-${addon.id}`,commonName:addon.name,botanicalName:"Balcony accessory",price:addon.price});
     if (cartItems.some((item) => !plantsById.has(item.id))) {
@@ -58,9 +61,10 @@ export async function POST(request: Request) {
         id: item.id,
         commonName: plant.commonName,
         botanicalName: plant.botanicalName,
-        unitPrice: Number(plant.price),
+        unitPrice: plant.price === null ? null : Number(plant.price),
         quantity: item.quantity,
-        indicativeTotal: Number(plant.price) * item.quantity,
+        indicativeTotal: plant.price === null ? null : Number(plant.price) * item.quantity,
+        ...(plant.price === null ? {pricingStatus:"Quotation required"} : {}),
       };
     });
     const id = crypto.randomUUID();

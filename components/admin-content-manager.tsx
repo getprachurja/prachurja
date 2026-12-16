@@ -3,13 +3,16 @@
 import { useEffect, useMemo, useState } from "react";
 import { BookOpenText, Check, FolderKanban, LoaderCircle, Package, Pencil, Plus, Save, Search, Trash2, Trees } from "lucide-react";
 
-type Resource = "plants" | "products" | "blogs" | "projects";
+type Resource = "plants" | "restoration" | "products" | "blogs" | "projects";
 type Item = Record<string, string | number | boolean | null>;
 type Field = { key: string; label: string; type?: "text" | "number" | "textarea" | "checkbox" | "select" | "url"; options?: string[]; required?: boolean; hint?: string };
 type Config = { label: string; singular: string; icon: typeof Trees; titleKey: string; subtitleKey: string; fields: Field[]; empty: Item };
 const PAGE_SIZE = 8;
 
 const configs: Record<Resource, Config> = {
+  restoration: {label:"Trees & Restoration Plants",singular:"restoration plant",icon:Trees,titleKey:"commonName",subtitleKey:"layer",empty:{id:"",sku:"",commonName:"",botanicalName:"",layer:"Shrub Layer",imageUrl:"",description:"",active:true,sortOrder:0},fields:[
+    {key:"commonName",label:"Display name",required:true},{key:"botanicalName",label:"Botanical name",required:true},{key:"id",label:"URL slug",required:true},{key:"sku",label:"SKU",required:true},{key:"layer",label:"Planting layer",type:"select",options:["Shrub Layer","Sub-Tree Layer","Tree Layer","Canopy Tree Layer"]},{key:"imageUrl",label:"Verified plant image URL",type:"url"},{key:"description",label:"Description / site suitability notes",type:"textarea"},{key:"sortOrder",label:"Display order",type:"number"},{key:"active",label:"Visible on website",type:"checkbox"},
+  ]},
   plants: { label: "Balcony plants", singular: "plant", icon: Trees, titleKey: "commonName", subtitleKey: "botanicalName", empty: { id: "", commonName: "", botanicalName: "", localName: "", layer: "Core Low-Light Balcony Foliage", region: "", installation: "", sunlight: "", rootingPotSize: "", finalPotSize: "", careNotes: "", recommendedNurseries: "", sku: "", wholesaleCost: 0, retailBundlePrice: 0, ayurvedicPartUsed: "", householdPreparation: "", imageUrl: "", featured: false, active: true, sortOrder: 0 }, fields: [
     { key: "commonName", label: "Common English name", required: true },
     { key: "botanicalName", label: "Scientific name", required: true },

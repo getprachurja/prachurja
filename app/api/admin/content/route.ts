@@ -4,13 +4,14 @@ import { errorResponse } from "@/lib/api-utils";
 import { getPortalRole } from "@/lib/portal-auth";
 import { deleteRows, insertRow, selectRows, updateRows } from "@/lib/supabase-data";
 
-const resourceSchema = z.enum(["plants", "products", "blogs", "projects"]);
+const resourceSchema = z.enum(["plants", "restoration", "products", "blogs", "projects"]);
 const slug = z.string().trim().min(2).max(100).regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/, "Use a lowercase URL slug.");
 const shortText = z.string().trim().min(1).max(240);
 const longText = z.string().trim().max(12000);
-const url = z.union([z.literal(""), z.string().url().max(1000), z.string().startsWith("/api/media/").max(200)]);
+const url = z.union([z.literal(""), z.string().url().max(1000), z.string().startsWith("/api/media/").max(200), z.string().regex(/^\/images\/[a-zA-Z0-9_./-]+$/).max(200)]);
 
 const schemas = {
+  restoration: z.object({id:slug,sku:shortText,commonName:shortText,botanicalName:shortText,layer:z.enum(["Shrub Layer","Sub-Tree Layer","Tree Layer","Canopy Tree Layer"]),imageUrl:url,description:longText,active:z.boolean(),sortOrder:z.number().int().min(0).max(10000)}),
   plants: z.object({
     id: slug,
     commonName: shortText,
@@ -45,6 +46,7 @@ const schemas = {
 } as const;
 
 const tables = {
+  restoration: "restoration_plants",
   plants: "catalog_plants",
   products: "marketplace_products",
   blogs: "blog_posts",
