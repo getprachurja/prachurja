@@ -1,0 +1,485 @@
+{
+  "PRC-REST-009": {
+    "note": "Found on open hillsides and riverbanks at roughly 1,670–2,500 m.",
+    "source": "https://indiaflora-ces.iisc.ac.in/herbsheet.php?cat=13&id=1370",
+    "label": "IISc India Flora Online",
+    "habitat": true
+  },
+  "PRC-REST-036": {
+    "note": "Reported from deciduous forest and open ground, including less fertile soils.",
+    "source": "https://indiaflora-ces.iisc.ac.in/FloraPeninsular/herbsheet.php?cat=7&id=4564",
+    "label": "IISc Herbarium JCB"
+  },
+  "PRC-REST-039": {
+    "note": "Recorded in coastal habitats and on plains; check local salinity and drainage before planting.",
+    "source": "https://indiaflora-ces.iisc.ac.in/herbsheet.php?cat=13&id=12427",
+    "label": "IISc India Flora Online",
+    "habitat": true
+  },
+  "PRC-REST-059": {
+    "note": "Kew places the plant mainly in seasonally dry tropical habitats.",
+    "source": "https://powo.science.kew.org/taxon/862929-1",
+    "label": "Kew Plants of the World Online",
+    "habitat": true
+  },
+  "PRC-REST-135": {
+    "note": "The Indian flora reports trees in cool valleys. Check local shade and water movement.",
+    "source": "https://indiaflora-ces.iisc.ac.in/herbsheet.php?cat=13&id=1047",
+    "label": "IISc India Flora Online",
+    "habitat": true
+  },
+  "PRC-REST-140": {
+    "note": "Reported from semi-evergreen and moist deciduous forest. Compare root-zone moisture to a nearby reference site.",
+    "source": "https://indiaflora-ces.iisc.ac.in/FloraPeninsular/herbsheet.php?cat=7&id=6077",
+    "label": "IISc Herbarium JCB",
+    "habitat": true
+  },
+  "PRC-REST-010": {
+    "note": "Associated with tropical and subtropical settings.",
+    "source": "https://powo.science.kew.org/taxon/545686-1",
+    "label": "Kew Plants of the World Online",
+    "habitat": true
+  },
+  "PRC-REST-016": {
+    "note": "Associated with seasonally dry tropical habitats; assess dry-season conditions.",
+    "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A767047-1",
+    "label": "Kew Plants of the World Online",
+    "habitat": true
+  },
+  "PRC-REST-018": {
+    "note": "Recorded in deciduous forests of the Eastern Ghats.",
+    "source": "https://indiaflora-ces.iisc.ac.in/EasternGhats/herbsheet.php?cat=4&id=2270",
+    "label": "IISc India Flora Online",
+    "habitat": true
+  },
+  "PRC-REST-021": {
+    "note": "Recorded in planted hedges and as an escape from cultivation.",
+    "source": "https://indiaflora-ces.iisc.ac.in/FloraPeninsular/plants.php?name=Justicia+gendarussa",
+    "label": "IISc India Flora Online",
+    "habitat": true
+  },
+  "PRC-REST-024": {
+    "note": "Recorded in open deciduous forest, fallow fields and disturbed ground.",
+    "source": "https://indiaflora-ces.iisc.ac.in/FloraPeninsular/plants.php?name=Leucas+aspera",
+    "label": "IISc India Flora Online",
+    "habitat": true
+  },
+  "PRC-REST-025": {
+    "note": "In cultivation, fertile soil with good drainage is preferred. Oleander is toxic.",
+    "source": "https://plants.ces.ncsu.edu/plants/nerium-oleander/",
+    "label": "NC State Extension",
+    "habitat": false
+  },
+  "PRC-REST-028": {
+    "note": "Recorded in degraded moist deciduous forest and forest plantations; confirm local plant identity before applying this record.",
+    "source": "https://indiaflora-ces.iisc.ac.in/FloraPeninsular/herbsheet.php?cat=7&id=3921",
+    "label": "IISc India Flora Online",
+    "habitat": true
+  },
+  "PRC-REST-040": {
+    "note": "Recorded in both moist and dry deciduous forests.",
+    "source": "https://indiaflora-ces.iisc.ac.in/FloraPeninsular/herbsheet.php?cat=7&id=8228",
+    "label": "IISc India Flora Online",
+    "habitat": true
+  },
+  "PRC-REST-041": {
+    "note": "Recorded in dry deciduous forests and on foothill edges.",
+    "source": "https://indiaflora-ces.iisc.ac.in/herbsheet.php?cat=13&id=358",
+    "label": "IISc India Flora Online",
+    "habitat": true
+  },
+  "PRC-REST-043": {
+    "note": "The Indian flora reports it from semi-evergreen forest and sacred groves; verify identity and provenance.",
+    "source": "https://indiaflora-ces.iisc.ac.in/herbsheet.php?cat=13&id=310",
+    "label": "IISc India Flora Online",
+    "habitat": true
+  },
+  "PRC-REST-046": {
+    "note": "Recorded in scrub, deciduous foothills and dry deciduous forests.",
+    "source": "https://indiaflora-ces.iisc.ac.in/herbsheet.php?cat=13&id=1221",
+    "label": "IISc India Flora Online",
+    "habitat": true
+  },
+  "PRC-REST-049": {
+    "note": "Recorded on dry, stony ground, in scrub and in tropical dry deciduous forest.",
+    "source": "https://indiaflora-ces.iisc.ac.in/herbsheet.php?cat=13&id=2174",
+    "label": "IISc India Flora Online",
+    "habitat": false
+  },
+  "PRC-REST-062": {
+    "note": "Use a local reference habitat and measure soil texture, drainage and pH. The flora does not establish a field-soil range for India.",
+    "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A79318-1/general-information",
+    "label": "Kew Plants of the World Online",
+    "habitat": true
+  },
+  "PRC-REST-065": {
+    "note": "Recorded in tropical dry-deciduous forest.",
+    "source": "https://indiaflora-ces.iisc.ac.in/herbsheet.php?cat=13&id=7588",
+    "label": "IISc India Flora Online",
+    "habitat": true
+  },
+  "PRC-REST-066": {
+    "note": "Recorded in tropical evergreen forest.",
+    "source": "https://indiaflora-ces.iisc.ac.in/herbsheet.php?cat=13&id=7805",
+    "label": "IISc India Flora Online",
+    "habitat": true
+  },
+  "PRC-REST-074": {
+    "note": "Recorded in evergreen, deciduous and scrub habitats.",
+    "source": "https://indiaflora-ces.iisc.ac.in/herbsheet.php?cat=13&id=8766",
+    "label": "IISc India Flora Online",
+    "habitat": true
+  },
+  "PRC-REST-077": {
+    "note": "Kew treats this plant as Monoon longifolium and places it primarily in wet tropical habitats.",
+    "source": "https://powo.science.kew.org/taxon/77123022-1",
+    "label": "Kew Plants of the World Online",
+    "habitat": true
+  },
+  "PRC-REST-081": {
+    "note": "Recorded in deciduous forests and sacred groves.",
+    "source": "https://indiaflora-ces.iisc.ac.in/FloraPeninsular/plants.php?name=Drypetes+roxburghii",
+    "label": "IISc India Flora Online",
+    "habitat": true
+  },
+  "PRC-REST-086": {
+    "note": "Recorded in deciduous and semi-evergreen forest, including lowland sites.",
+    "source": "https://indiaflora-ces.iisc.ac.in/FloraPeninsular/herbsheet.php?cat=7&id=644",
+    "label": "IISc India Flora Online",
+    "habitat": true
+  },
+  "PRC-REST-087": {
+    "note": "Associated primarily with seasonally dry tropical habitats.",
+    "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A554290-1/general-information",
+    "label": "Kew Plants of the World Online",
+    "habitat": true
+  },
+  "PRC-REST-090": {
+    "note": "Recorded on dry exposed slopes, forest margins and grassland.",
+    "source": "https://indiaflora-ces.iisc.ac.in/FloraPeninsular/plants.php?name=Ziziphus+rugosa",
+    "label": "IISc India Flora Online",
+    "habitat": true
+  },
+  "PRC-REST-099": {
+    "note": "The horticultural record for subsp. nodosa lists moist, freely draining soil. Confirm subspecies before applying this guidance.",
+    "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/7/2789",
+    "label": "NParks Flora & Fauna Web",
+    "habitat": false
+  },
+  "PRC-REST-104": {
+    "note": "Recorded across dry deciduous, moist deciduous and semi-evergreen forests; the Indian flora notes drought resistance.",
+    "source": "https://indiaflora-ces.iisc.ac.in/FloraPeninsular/herbsheet.php?cat=7&id=3521",
+    "label": "IISc India Flora Online",
+    "habitat": true
+  },
+  "PRC-REST-105": {
+    "note": "Recorded in scrub and dry deciduous forest.",
+    "source": "https://indiaflora-ces.iisc.ac.in/herbsheet.php?cat=13&id=4019",
+    "label": "IISc India Flora Online",
+    "habitat": true
+  },
+  "PRC-REST-108": {
+    "note": "Recorded in moist deciduous and semi-evergreen forests.",
+    "source": "https://indiaflora-ces.iisc.ac.in/herbsheet.php?cat=13&id=6833",
+    "label": "IISc India Flora Online",
+    "habitat": true
+  },
+  "PRC-REST-110": {
+    "note": "Recorded in deciduous and semi-evergreen forests.",
+    "source": "https://indiaflora-ces.iisc.ac.in/FloraPeninsular/herbsheet.php?cat=7&id=5232",
+    "label": "IISc India Flora Online",
+    "habitat": true
+  },
+  "PRC-REST-111": {
+    "note": "Recorded in deciduous forests.",
+    "source": "https://indiaflora-ces.iisc.ac.in/herbsheet.php?cat=13&id=7492",
+    "label": "IISc India Flora Online",
+    "habitat": true
+  },
+  "PRC-REST-115": {
+    "note": "Recorded in dry and moist deciduous forests.",
+    "source": "https://indiaflora-ces.iisc.ac.in/herbsheet.php?cat=13&id=7865",
+    "label": "IISc India Flora Online",
+    "habitat": true
+  },
+  "PRC-REST-116": {
+    "note": "Associated primarily with wet tropical habitats.",
+    "source": "https://powo.science.kew.org/taxon/110118-1",
+    "label": "Kew Plants of the World Online",
+    "habitat": true
+  },
+  "PRC-REST-127": {
+    "note": "Native to the Lesser Antilles and associated with wet tropical habitats. Not a native restoration species in India.",
+    "source": "https://powo.science.kew.org/taxon/110996-1",
+    "label": "Kew Plants of the World Online",
+    "habitat": true
+  },
+  "PRC-REST-143": {
+    "note": "Recorded in several habitats, including monsoon and coastal forests and cliffs.",
+    "source": "https://www.nparks.gov.sg/florafaunaweb/flora/4/1/4196",
+    "label": "NParks Flora & Fauna Web",
+    "habitat": true
+  },
+  "PRC-REST-004": {
+    "note": "Kew retains Ardisia solanacea as distinct and describes its range as primarily subtropical. Confirm the plant identity before applying growing guidance.",
+    "source": "https://powo.science.kew.org/taxon/18339-2",
+    "label": "Kew Plants of the World Online",
+    "habitat": true
+  },
+  "PRC-REST-146": {
+    "note": "The Western Ghats botanical reference reports open evergreen forest below about 700 m. Verify stock identification and site conditions.",
+    "source": "https://biotik.org/india/species/m/mammsuri/mammsuri_en.html",
+    "label": "BIOTIK Western Ghats flora",
+    "habitat": true
+  },
+  "PRC-REST-005": {
+    "note": "Moist soil with good drainage.",
+    "source": "https://www.nparks.gov.sg/florafaunaweb/flora/5/6/5624",
+    "label": "NParks Flora & Fauna Web"
+  },
+  "PRC-REST-006": {
+    "note": "Fertile loam with good drainage.",
+    "source": "https://www.nparks.gov.sg/florafaunaweb/flora/8/4/8449",
+    "label": "NParks Flora & Fauna Web"
+  },
+  "PRC-REST-008": {
+    "note": "Moist soil that drains well.",
+    "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/6/3605",
+    "label": "NParks Flora & Fauna Web"
+  },
+  "PRC-REST-011": {
+    "note": "Free-draining soil; tolerates dry spells and salt spray.",
+    "source": "https://www.nparks.gov.sg/florafaunaweb/flora/1/7/1774",
+    "label": "NParks Flora & Fauna Web"
+  },
+  "PRC-REST-013": {
+    "note": "Tolerates a range of moisture and drainage conditions, including saline root zones and periodic waterlogging.",
+    "source": "https://www.nparks.gov.sg/florafaunaweb/flora/1/8/1823",
+    "label": "NParks Flora & Fauna Web"
+  },
+  "PRC-REST-017": {
+    "note": "For cultivated hibiscus, use moist, freely draining, fertile loam.",
+    "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/0/2095",
+    "label": "NParks Flora & Fauna Web"
+  },
+  "PRC-REST-020": {
+    "note": "Moist, freely draining soil.",
+    "source": "https://www.nparks.gov.sg/florafaunaweb/flora/5/5/5574",
+    "label": "NParks Flora & Fauna Web"
+  },
+  "PRC-REST-023": {
+    "note": "Moist, free-draining loam; salt exposure is tolerated.",
+    "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/1/2191",
+    "label": "NParks Flora & Fauna Web"
+  },
+  "PRC-REST-029": {
+    "note": "Choose a root zone with good drainage.",
+    "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/3/2347",
+    "label": "NParks Flora & Fauna Web"
+  },
+  "PRC-REST-030": {
+    "note": "Tolerates salt exposure and a range of root-zone moisture, including wet ground; fertile loam can be used in cultivation.",
+    "source": "https://www.nparks.gov.sg/florafaunaweb/flora/4/6/4609",
+    "label": "NParks Flora & Fauna Web"
+  },
+  "PRC-REST-031": {
+    "note": "Moist, freely draining soil.",
+    "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/4/2404",
+    "label": "NParks Flora & Fauna Web"
+  },
+  "PRC-REST-032": {
+    "note": "Moist soil with good drainage in cultivation.",
+    "source": "https://www.nparks.gov.sg/florafaunaweb/flora/6/1/6126",
+    "label": "NParks Flora & Fauna Web"
+  },
+  "PRC-REST-035": {
+    "note": "Fertile, freely draining loam in cultivation.",
+    "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/4/2475",
+    "label": "NParks Flora & Fauna Web"
+  },
+  "PRC-REST-037": {
+    "note": "Moist soil with good drainage.",
+    "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/4/2488",
+    "label": "NParks Flora & Fauna Web"
+  },
+  "PRC-REST-053": {
+    "note": "Moist, freely drained soil.",
+    "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/8/3849",
+    "label": "NParks Flora & Fauna Web"
+  },
+  "PRC-REST-056": {
+    "note": "Recorded beside rivers and along forest margins. Confirm local hydrology rather than assuming permanent waterlogging tolerance.",
+    "source": "https://www.nparks.gov.sg/florafaunaweb/flora/8/0/8062",
+    "label": "NParks Flora & Fauna Web"
+  },
+  "PRC-REST-058": {
+    "note": "Moist and fertile loam with good drainage.",
+    "source": "https://www.nparks.gov.sg/florafaunaweb/flora/1/4/1405",
+    "label": "NParks Flora & Fauna Web"
+  },
+  "PRC-REST-063": {
+    "note": "Moist and freely draining soil is preferred. Established plants can tolerate occasional dry or wet periods.",
+    "source": "https://plants.ces.ncsu.edu/plants/lagerstroemia-indica/",
+    "label": "NC State Extension"
+  },
+  "PRC-REST-064": {
+    "note": "Good drainage; tolerates dry conditions.",
+    "source": "https://www.nparks.gov.sg/florafaunaweb/flora/6/3/6381",
+    "label": "NParks Flora & Fauna Web"
+  },
+  "PRC-REST-067": {
+    "note": "Free-draining, fertile loam.",
+    "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/0/3030",
+    "label": "NParks Flora & Fauna Web"
+  },
+  "PRC-REST-073": {
+    "note": "Moist, freely draining soil.",
+    "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2270",
+    "label": "NParks Flora & Fauna Web"
+  },
+  "PRC-REST-075": {
+    "note": "Moist, fertile loam that drains well; the reference uses the synonym Cicca acida.",
+    "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/6/3669",
+    "label": "NParks Flora & Fauna Web"
+  },
+  "PRC-REST-076": {
+    "note": "Moist, fertile loam with good drainage; the reference uses the synonym Emblica officinalis.",
+    "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/6/3699",
+    "label": "NParks Flora & Fauna Web"
+  },
+  "PRC-REST-084": {
+    "note": "The Kerala cultivation reference favours moist tropical sites with reliable rainfall and notes tolerance of partial shade. It does not specify an exact field-soil pH.",
+    "source": "https://nmpb.nic.in/sites/default/files/publications/Agro-techniques_of_selected_medicinal_plants_Vol-I-Part-II.pdf#page=61",
+    "label": "National Medicinal Plants Board"
+  },
+  "PRC-REST-119": {
+    "note": "Well-drained soil in cultivation.",
+    "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/0/3096",
+    "label": "NParks Flora & Fauna Web"
+  },
+  "PRC-REST-136": {
+    "note": "Tolerates wet or waterlogged ground and fertile loam. Check local flood duration before planting.",
+    "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/7/2743",
+    "label": "NParks Flora & Fauna Web"
+  },
+  "PRC-REST-139": {
+    "note": "Freely draining, fertile loam.",
+    "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/9/2902",
+    "label": "NParks Flora & Fauna Web"
+  },
+  "PRC-REST-141": {
+    "note": "Prefers good drainage; the forestry reference reports tolerance across acidic, neutral and alkaline soils.",
+    "source": "https://iwst.icfre.gov.in/docs/Wood%20is%20Good%2C%20Grow%20More%2C%20Use%20More%20Magazine%20-%20Vol.%20I%2C%20Issue%20IV%20January-March%202021.pdf#page=15",
+    "label": "ICFRE Institute of Wood Science and Technology"
+  },
+  "PRC-REST-142": {
+    "note": "Fertile, well-drained loam in cultivation.",
+    "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/9/2915",
+    "label": "NParks Flora & Fauna Web"
+  },
+  "PRC-REST-145": {
+    "note": "Fertile loam with good drainage in cultivation.",
+    "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/0/3041",
+    "label": "NParks Flora & Fauna Web"
+  },
+  "PRC-REST-147": {
+    "note": "Use soil that drains freely.",
+    "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/1/3151",
+    "label": "NParks Flora & Fauna Web"
+  },
+  "PRC-REST-002": {
+    "note": "Kew places this species primarily in the wet tropical biome. Match local moist habitats; no specific field-soil pH has been verified.",
+    "source": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:910784-1",
+    "label": "Kew Plants of the World Online"
+  },
+  "PRC-REST-014": {
+    "note": "Forage reference: tolerates a broad range of soil textures. Best growth is reported around pH 5–7 with moderate fertility; avoid saline soil.",
+    "source": "https://www.tropicalforages.info/text/entities/desmodium_intortum.htm",
+    "label": "Tropical Forages"
+  },
+  "PRC-REST-088": {
+    "note": "Recorded in tropical dry-deciduous forest. Use the local reference forest to assess soil depth and seasonal drying rather than using an unverified pH range.",
+    "source": "https://indiaflora-ces.iisc.ac.in/herbsheet.php?cat=13&id=12495",
+    "label": "IISc India Flora Online"
+  },
+  "PRC-REST-114": {
+    "note": "Cultivation references report growth in sandy loam, red soils and lateritic soils, with adequate rainfall.",
+    "source": "https://agritech.tnau.ac.in/forestry/forest_industrial_pulpwood_melia%20dubia.html",
+    "label": "Tamil Nadu Agricultural University"
+  },
+  "PRC-FOL-011": {
+    "note": "Use a moisture-retentive but freely draining potting mix; a peat-based African violet mix is one reference option.",
+    "source": "https://plants.ces.ncsu.edu/plants/goeppertia-ornata/",
+    "label": "NC State Extension"
+  },
+  "PRC-FOL-013": {
+    "note": "For the reference species, keep the mix moist but free-draining.",
+    "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2215",
+    "label": "NParks Flora & Fauna Web"
+  },
+  "PRC-FOL-014": {
+    "note": "Use a freely draining potting mix; let the surface dry somewhat and avoid keeping the root zone wet.",
+    "source": "https://plants.ces.ncsu.edu/plants/peperomia-obtusifolia/",
+    "label": "NC State Extension"
+  },
+  "PRC-FOL-016": {
+    "note": "Use a porous container mix. Let it dry partly between waterings rather than staying wet.",
+    "source": "https://plants.ces.ncsu.edu/plants/peperomia-caperata/",
+    "label": "NC State Extension"
+  },
+  "PRC-FOL-017": {
+    "note": "Use a potting mix that retains some moisture but drains readily.",
+    "source": "https://plants.ces.ncsu.edu/plants/peperomia-rotundifolia/",
+    "label": "NC State Extension"
+  },
+  "PRC-FOL-018": {
+    "note": "Use a loam-based mix that stays lightly moist and drains well.",
+    "source": "https://plants.ces.ncsu.edu/plants/pilea-cadierei/",
+    "label": "NC State Extension"
+  },
+  "PRC-FOL-020": {
+    "note": "Moist, fertile mix with good drainage. Keep this spreading plant contained.",
+    "source": "https://plants.ces.ncsu.edu/plants/pilea-nummulariifolia/",
+    "label": "NC State Extension"
+  },
+  "PRC-FOL-021": {
+    "note": "Use a loam-based container mix kept evenly moist.",
+    "source": "https://plants.ces.ncsu.edu/plants/fittonia-albivenis/",
+    "label": "NC State Extension"
+  },
+  "PRC-FOL-022": {
+    "note": "Use a free-draining compost and let the surface dry lightly before watering.",
+    "source": "https://www.rhs.org.uk/plants/73160/hypoestes-phyllostachya-v/details",
+    "label": "Royal Horticultural Society"
+  },
+  "PRC-FOL-023": {
+    "note": "Use fertile, freely draining mix; this plant tolerates some drying.",
+    "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/2/3224",
+    "label": "NParks Flora & Fauna Web"
+  },
+  "PRC-FOL-024": {
+    "note": "Choose a mix that holds light moisture without impeding drainage.",
+    "source": "https://www.nparks.gov.sg/florafaunaweb/flora/1/4/1411",
+    "label": "NParks Flora & Fauna Web"
+  },
+  "PRC-FOL-025": {
+    "note": "Choose a well-aerated, freely draining container mix.",
+    "source": "https://plants.ces.ncsu.edu/plants/aeschynanthus-radicans/",
+    "label": "NC State Extension"
+  },
+  "PRC-FOL-027": {
+    "note": "Use free-draining potting medium; avoid keeping it waterlogged.",
+    "source": "https://plants.ces.ncsu.edu/plants/chamaedorea-seifrizii/",
+    "label": "NC State Extension"
+  },
+  "PRC-FOL-030": {
+    "note": "Use a fertile, loamy mix that drains freely.",
+    "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/0/2086",
+    "label": "NParks Flora & Fauna Web"
+  },
+  "PRC-AYU-039": {
+    "note": "Reference cultivation uses well-drained sandy loam with organic matter. Avoid waterlogging.",
+    "source": "https://nmpb.nic.in/sites/default/files/publications/Agro-techniques_of_selected_medicinal_plants_Vol-I-Part-II.pdf#page=91",
+    "label": "National Medicinal Plants Board"
+  }
+}

@@ -1000,5 +1000,11 @@ footer { padding: 64px 0 22px; background: #0d2721; color: white; }
 .wildlife-groups li{margin-bottom:.4rem}
 .wildlife-note{margin-top:16px}
 .wildlife-note a{text-decoration:underline;text-underline-offset:.15em}
+.wildlife-source{text-decoration:underline;text-underline-offset:.15em;font-size:.9rem}
+.wildlife-panel h3:not(:first-child){margin-top:24px}
+.plant-wildlife-records{margin-top:20px}
+.plant-wildlife-records .wildlife-groups{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:900px){.plant-wildlife-records .wildlife-groups{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.plant-wildlife-records .wildlife-groups{grid-template-columns:1fr}}
 @media(max-width:900px){.wildlife-grid{grid-template-columns:1fr}}
 @media(max-width:480px){.wildlife-groups{grid-template-columns:1fr}}

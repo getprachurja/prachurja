@@ -1,0 +1,97 @@
+{
+  "PRC-REST-001": {
+    "wildlife": [
+      {
+        "note": "A South India field study found two carpenter-bee taxa (Xylocopa verticalis and an unidentified Xylocopa species) acted as pollinators. The study also recorded Apis cerana and Bevan’s swift as visitors.",
+        "source": "https://repository.ias.ac.in/49074/1/58-Pub.pdf",
+        "label": "Shivanna, Current Science"
+      }
+    ]
+  },
+  "PRC-REST-002": {
+    "region": {
+      "note": "India Flora Online records the species in Kerala and Tamil Nadu. This is a geographic reference, not statewide planting approval.",
+      "source": "https://indiaflora-ces.iisc.ac.in/herbsheet.php?cat=13&id=241",
+      "label": "IISc India Flora Online"
+    }
+  },
+  "PRC-REST-004": {
+    "taxonomy": {
+      "note": "Kew and the GBIF backbone treat this name differently. Until the stock identity is checked, this page does not apply records from Ardisia humilis to Ardisia solanacea.",
+      "source": "https://powo.science.kew.org/taxon/18339-2",
+      "label": "Kew Plants of the World Online"
+    },
+    "region": {
+      "note": "Kew places Ardisia solanacea in the Indian subcontinent. The state-level evidence for this precise identification still needs review.",
+      "source": "https://powo.science.kew.org/taxon/18339-2",
+      "label": "Kew Plants of the World Online"
+    }
+  },
+  "PRC-REST-014": {
+    "region": {
+      "note": "Introduced in India. Do not use this species as a native restoration plant.",
+      "source": "https://powo.science.kew.org/taxon/134286-3",
+      "label": "Kew Plants of the World Online"
+    }
+  },
+  "PRC-REST-031": {
+    "region": {
+      "note": "Introduced in India. Do not use this species as a native restoration plant.",
+      "source": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:54671-1",
+      "label": "Kew Plants of the World Online"
+    }
+  },
+  "PRC-REST-035": {
+    "region": {
+      "note": "Introduced in India. Do not use this species as a native restoration plant.",
+      "source": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1092351-2",
+      "label": "Kew Plants of the World Online"
+    }
+  },
+  "PRC-REST-056": {
+    "wildlife": [
+      {
+        "note": "NParks lists Ceratosolen solmsi marchali, a fig wasp, as a pollinator of this fig.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/8/0/8062",
+        "label": "NParks Flora & Fauna Web"
+      }
+    ]
+  },
+  "PRC-REST-107": {
+    "region": {
+      "note": "Introduced in India. Do not use this species as a native restoration plant.",
+      "source": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:130936-2",
+      "label": "Kew Plants of the World Online"
+    }
+  },
+  "PRC-REST-111": {
+    "region": {
+      "note": "Karnataka flora records include Chikkamagaluru, Hassan and Dakshina Kannada for Madhuca longifolia var. longifolia.",
+      "source": "https://indiaflora-ces.iisc.ac.in/FloraKarnataka/herbsheet.php?cat=1&id=4014",
+      "label": "IISc Herbarium JCB"
+    }
+  },
+  "PRC-REST-124": {
+    "region": {
+      "note": "Introduced in India. Do not use this species as a native restoration plant.",
+      "source": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:110661-1",
+      "label": "Kew Plants of the World Online"
+    }
+  },
+  "PRC-REST-142": {
+    "wildlife": [
+      {
+        "note": "A Wayanad study recorded the fig wasp Platyscapa quadraticeps as the pollinator, alongside other wasps with different roles.",
+        "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/1be9423f-421f-40be-b8ad-b64982bb97c2/content#page=168",
+        "label": "University of Calicut field study"
+      }
+    ]
+  },
+  "PRC-REST-147": {
+    "region": {
+      "note": "Introduced in India. Do not use this species as a native restoration plant.",
+      "source": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1080203-2",
+      "label": "Kew Plants of the World Online"
+    }
+  }
+}

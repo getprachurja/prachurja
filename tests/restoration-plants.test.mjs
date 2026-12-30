@@ -50,6 +50,30 @@ test('restoration profiles are keyed to the original SKUs and separate visiting 
   assert.deepEqual(Object.keys(profiles),plants.map(p=>p.sku));
   for(const profile of Object.values(profiles)) assert.ok(profile.family && Number.isInteger(profile.gbif));
   assert.equal(profiles['PRC-REST-001'].accepted,'Justicia adhatoda');
-  assert.match(read('components/restoration-wildlife-profile.tsx'),/Flower visitor/);
-  assert.match(read('components/restoration-wildlife-profile.tsx'),/Recorded pollinator/);
+  assert.match(read('components/plant-growing-profile.tsx'),/Flower visitor/);
+  assert.match(read('components/plant-growing-profile.tsx'),/Recorded pollinator/);
+});
+
+test('all 205 listings have taxonomic references keyed by their exact catalogue name',()=>{
+  const refs=JSON.parse(read('data/plant-growing-references.json')).plants;
+  const balcony=JSON.parse(read('data/plant-catalogue.json'));
+  const notes=JSON.parse(read('data/restoration-soil-notes.json'));
+  assert.ok(plants.every(p=>refs[p.sku].soil || notes[p.sku]?.source));
+  assert.ok(balcony.every(p=>p.careNotes || notes[p.sku]?.source));
+  assert.equal(Object.keys(refs).length,205);
+  for(const p of [...plants,...balcony]){
+    const ref=refs[p.sku];
+    assert.equal(ref.catalogueName,p.botanicalName);
+    assert.ok(ref.scientific && ref.family);
+    if(ref.rank==='species'||ref.rank==='cultivar')assert.ok(Number.isInteger(ref.gbif));
+    for(const records of Object.values(ref.wildlife??{}))for(const [taxon,role,target] of records){
+      assert.ok(taxon && target);
+      assert.ok(['pollinates','visitsFlowersOf','hasHost','eats','visits'].includes(role));
+    }
+  }
+  assert.equal(refs['PRC-FOL-029'].rank,'genus');
+  assert.equal(refs['PRC-VAS-051'].rank,'hybrid');
+  assert.match(read('components/plant-growing-profile.tsx'),/not proof of native range, statewide suitability/);
+  assert.match(read('components/platform-app.tsx'),/<PlantGrowingProfile .* balcony/);
+  assert.match(read('components/restoration-plants-page.tsx'),/<PlantGrowingProfile sku=\{selected\.sku\}/);
 });
