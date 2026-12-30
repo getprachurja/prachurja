@@ -1,0 +1,8107 @@
+{
+  "PRC-REST-001": {
+    "names": {
+      "Marathi": "Adulasa",
+      "Kannada": "Adusoge",
+      "Gujarati": "Aradusi",
+      "Hindi": "Arusa",
+      "Tamil": "Atatotai",
+      "Bengali": "Basak",
+      "Punjabi": "Basuti",
+      "Assamese": "Boga bahok",
+      "English": "Malabar Nut",
+      "Sanskrit": "Vasaka",
+      "Odia": "ବସକ",
+      "Malayalam": "ആടലോടകം"
+    },
+    "wildlife": {
+      "Butterflies": [
+        [
+          "Polyura schreiber",
+          "interactsWith"
+        ],
+        [
+          "Tirumala limniace",
+          "eats"
+        ],
+        [
+          "Hypolimnas bolina",
+          "eats"
+        ],
+        [
+          "Catopsilia pomona",
+          "eats"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Feliniopsis consummata",
+          "eats"
+        ],
+        [
+          "Pariambia pulla",
+          "eats"
+        ],
+        [
+          "Calliphora vicina",
+          "visitsFlowersOf"
+        ],
+        [
+          "Melanostoma mellina",
+          "visitsFlowersOf"
+        ]
+      ],
+      "Bees": [
+        [
+          "Lasioglossum minutissimum",
+          "visitsFlowersOf"
+        ],
+        [
+          "Megachile",
+          "visitsFlowersOf"
+        ],
+        [
+          "Xylocopa violacea",
+          "visitsFlowersOf"
+        ],
+        [
+          "Lasioglossum capitale",
+          "visitsFlowersOf"
+        ]
+      ],
+      "Birds": [
+        [
+          "Cinnyris asiaticus",
+          "visits"
+        ]
+      ]
+    },
+    "family": "Acanthaceae",
+    "accepted": "Justicia adhatoda",
+    "gbif": 3173105,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Justicia+adhatoda&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-002": {
+    "names": {},
+    "wildlife": {},
+    "family": "Acanthaceae",
+    "accepted": "Justicia beddomei",
+    "gbif": 3771728,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Justicia+beddomei&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-003": {
+    "names": {
+      "English": "Scopapel"
+    },
+    "wildlife": {
+      "Butterflies": [
+        [
+          "Graphium agamemnon",
+          "interactsWith"
+        ],
+        [
+          "Protographium zonaria",
+          "interactsWith"
+        ],
+        [
+          "Euthalia aconthea",
+          "interactsWith"
+        ],
+        [
+          "Papilio demoleus",
+          "interactsWith"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Howardia biclavis",
+          "interactsWith"
+        ],
+        [
+          "Aonidiella orientalis",
+          "interactsWith"
+        ],
+        [
+          "Aspidiotus destructor",
+          "interactsWith"
+        ],
+        [
+          "Aleurotrachelus anonae",
+          "interactsWith"
+        ]
+      ],
+      "Bees": [
+        [
+          "Trigona spinipes",
+          "interactsWith"
+        ],
+        [
+          "Trigona spinipes",
+          "eats"
+        ],
+        [
+          "Apis mellifera",
+          "pollinates"
+        ],
+        [
+          "Liotrigona madecassa",
+          "visitsFlowersOf"
+        ]
+      ],
+      "Birds": [
+        [
+          "Pternistis afer",
+          "eats"
+        ],
+        [
+          "Tockus alboterminatus",
+          "eats"
+        ],
+        [
+          "Ploceus cucullatus",
+          "eats"
+        ],
+        [
+          "Treron calvus",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Annonaceae",
+    "accepted": "Annona squamosa",
+    "gbif": 5407099,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Annona+squamosa&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-004": {
+    "names": {
+      "English": "Low shoebutton"
+    },
+    "wildlife": {
+      "Butterflies": [
+        [
+          "Abisara bifasciata",
+          "hasHost"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Chalioides sumatrensis",
+          "hasHost"
+        ],
+        [
+          "Paratalanta aureolalis",
+          "hasHost"
+        ],
+        [
+          "Collix ghosha",
+          "hasHost"
+        ],
+        [
+          "Ceroplastes rubens",
+          "hasHost"
+        ]
+      ]
+    },
+    "family": "Primulaceae",
+    "accepted": "Ardisia humilis",
+    "gbif": 5558193,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Ardisia+humilis&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-005": {
+    "names": {
+      "English": "Porcupine Flower",
+      "Hindi": "jhinti katsareya",
+      "Marathi": "पिवळी कोरांटी",
+      "Gujarati": "પીળો કાંટાશેળિયો"
+    },
+    "wildlife": {
+      "Butterflies": [
+        [
+          "Junonia lemonias",
+          "interactsWith"
+        ],
+        [
+          "Junonia iphita",
+          "interactsWith"
+        ],
+        [
+          "Junonia lemonias",
+          "eats"
+        ],
+        [
+          "Hebomoia glaucippe",
+          "eats"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Eumaerosiphum",
+          "interactsWith"
+        ],
+        [
+          "Myzus persicae",
+          "interactsWith"
+        ],
+        [
+          "Epiphyas postvittana",
+          "eats"
+        ],
+        [
+          "Meridemis detractana",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Acanthaceae",
+    "accepted": "Barleria prionitis",
+    "gbif": 3173129,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Barleria+prionitis&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-006": {
+    "names": {
+      "English": "Crested Philippine Violet"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Lathromeromina tingiphaga",
+          "interactsWith"
+        ],
+        [
+          "Myzus persicae",
+          "interactsWith"
+        ],
+        [
+          "Calesia haemorrhoa",
+          "eats"
+        ],
+        [
+          "Acherontia lachesis",
+          "eats"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Junonia lemonias",
+          "interactsWith"
+        ],
+        [
+          "Junonia hierta",
+          "eats"
+        ],
+        [
+          "Junonia genoveva",
+          "eats"
+        ],
+        [
+          "Gangara thyrsis",
+          "eats"
+        ]
+      ],
+      "Birds": [
+        [
+          "Cinnyris asiaticus",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Acanthaceae",
+    "accepted": "Barleria cristata",
+    "gbif": 3173128,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Barleria+cristata&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-007": {
+    "names": {
+      "English": "Bush Camel's Foot",
+      "Marathi": "पिवळा कांचन"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Myzus persicae",
+          "interactsWith"
+        ],
+        [
+          "Xylosandrus compactus",
+          "pathogenOf"
+        ],
+        [
+          "Ischyja manlia",
+          "eats"
+        ],
+        [
+          "Orgyia postica",
+          "eats"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Rapala varuna",
+          "eats"
+        ]
+      ],
+      "Bees": [
+        [
+          "Apis cerana",
+          "eats"
+        ],
+        [
+          "Nomia strigata",
+          "eats"
+        ],
+        [
+          "Apis dorsata",
+          "eats"
+        ],
+        [
+          "Apis cerana",
+          "visitsFlowersOf"
+        ]
+      ]
+    },
+    "family": "Fabaceae",
+    "accepted": "Bauhinia tomentosa",
+    "gbif": 2953031,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Bauhinia+tomentosa&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-008": {
+    "names": {
+      "English": "dwarf white bauhinia",
+      "Tamil": "வெள்ளை மந்தாரை",
+      "Telugu": "దేవకాంచనం"
+    },
+    "wildlife": {
+      "Butterflies": [
+        [
+          "Neptis jumbah",
+          "interactsWith"
+        ],
+        [
+          "Udaspes folus",
+          "eats"
+        ],
+        [
+          "Troides minos",
+          "eats"
+        ],
+        [
+          "Hyarotis adrastus",
+          "eats"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Cameraria bauhiniae",
+          "eats"
+        ],
+        [
+          "Watara sudra",
+          "eats"
+        ],
+        [
+          "Parlatoreopsis longispina",
+          "hasHost"
+        ],
+        [
+          "Cameraria bauhiniae",
+          "hasHost"
+        ]
+      ]
+    },
+    "family": "Fabaceae",
+    "accepted": "Bauhinia acuminata",
+    "gbif": 2953747,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Bauhinia+acuminata&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-009": {
+    "names": {
+      "English": "Indian Barberry"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Pseudaulacaspis pentagona",
+          "pathogenOf"
+        ],
+        [
+          "Pseudococcus maritimus",
+          "hasHost"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Athyma opalina",
+          "hasHost"
+        ]
+      ]
+    },
+    "family": "Berberidaceae",
+    "accepted": "Berberis aristata",
+    "gbif": 3982087,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Berberis+aristata&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-010": {
+    "names": {
+      "English": "Asiatic butterfly-bush"
+    },
+    "wildlife": {
+      "Butterflies": [
+        [
+          "Euphydryas chalcedona",
+          "interactsWith"
+        ],
+        [
+          "Choaspes benjaminii",
+          "eats"
+        ],
+        [
+          "Aglais caschmirensis",
+          "eats"
+        ],
+        [
+          "Symbrenthia lilaea",
+          "eats"
+        ]
+      ],
+      "Bees": [
+        [
+          "Apis cerana",
+          "interactsWith"
+        ],
+        [
+          "Lepidotrigona terminata",
+          "interactsWith"
+        ],
+        [
+          "Lisotrigona furva",
+          "interactsWith"
+        ],
+        [
+          "Braunsapis clarihirta",
+          "interactsWith"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Chartocerus dactylopii",
+          "interactsWith"
+        ],
+        [
+          "Pseudaulacaspis pentagona",
+          "pathogenOf"
+        ],
+        [
+          "Acherontia lachesis",
+          "eats"
+        ],
+        [
+          "Acerophagus gutierreziae",
+          "parasiteOf"
+        ]
+      ]
+    },
+    "family": "Scrophulariaceae",
+    "accepted": "Buddleja asiatica",
+    "gbif": 3173333,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Buddleja+asiatica&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-011": {
+    "names": {
+      "English": "Crown Milkweed",
+      "Hindi": "madar",
+      "Marathi": "मंदार",
+      "Punjabi": "ਅਕ",
+      "Gujarati": "આંકડો",
+      "Tamil": "ஏருக்கு",
+      "Telugu": "జిల్లేడు",
+      "Kannada": "ಎಕ",
+      "Malayalam": "എരുക്ക്"
+    },
+    "wildlife": {
+      "Butterflies": [
+        [
+          "Danaus chrysippus",
+          "interactsWith"
+        ],
+        [
+          "Danaus gilippus",
+          "interactsWith"
+        ],
+        [
+          "Belenois aurota",
+          "interactsWith"
+        ],
+        [
+          "Danaus plexippus",
+          "interactsWith"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Aphis",
+          "interactsWith"
+        ],
+        [
+          "Aphis nerii",
+          "interactsWith"
+        ],
+        [
+          "Encyrtus aurantii",
+          "interactsWith"
+        ],
+        [
+          "Metaphycus lounsburyi",
+          "interactsWith"
+        ]
+      ],
+      "Bees": [
+        [
+          "Xylocopa latipes",
+          "interactsWith"
+        ],
+        [
+          "Xylocopa auripennis",
+          "eats"
+        ],
+        [
+          "Apis cerana",
+          "eats"
+        ],
+        [
+          "Apis dorsata",
+          "eats"
+        ]
+      ],
+      "Birds": [
+        [
+          "Chrysuronia leucogaster",
+          "eats"
+        ],
+        [
+          "Cinnyris asiaticus",
+          "visitsFlowersOf"
+        ]
+      ]
+    },
+    "family": "Apocynaceae",
+    "accepted": "Calotropis gigantea",
+    "gbif": 3579089,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Calotropis+gigantea&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-012": {
+    "names": {
+      "English": "Bengal-currants",
+      "Hindi": "Karonda"
+    },
+    "wildlife": {
+      "Butterflies": [
+        [
+          "Papilio demoleus",
+          "interactsWith"
+        ],
+        [
+          "Euploea core",
+          "interactsWith"
+        ],
+        [
+          "Pachliopta aristolochiae",
+          "eats"
+        ],
+        [
+          "Eurema hecabe",
+          "eats"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Nephele hespera",
+          "interactsWith"
+        ],
+        [
+          "Bactrocera dorsalis",
+          "pathogenOf"
+        ],
+        [
+          "Ceratitis capitata",
+          "pathogenOf"
+        ],
+        [
+          "Biston suppressaria",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Apocynaceae",
+    "accepted": "Carissa carandas",
+    "gbif": 5414419,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Carissa+carandas&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-013": {
+    "names": {},
+    "wildlife": {},
+    "family": "Lamiaceae",
+    "accepted": "Clerodendrum inerme",
+    "gbif": 8100393,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Clerodendrum+inerme&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-014": {
+    "names": {
+      "English": "Greenleaf Ticktrefoil"
+    },
+    "wildlife": {
+      "Bees": [
+        [
+          "Megachile ecuadoria",
+          "eats"
+        ],
+        [
+          "Lasioglossum",
+          "visitsFlowersOf"
+        ],
+        [
+          "Deltoptila",
+          "visitsFlowersOf"
+        ],
+        [
+          "Bombus weisi",
+          "visitsFlowersOf"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Phodoryctis caerulea",
+          "hasHost"
+        ],
+        [
+          "Hypena conscitalis",
+          "hasHost"
+        ],
+        [
+          "Cosmorrhyncha acrocosma",
+          "hasHost"
+        ],
+        [
+          "Omiodes indicata",
+          "hasHost"
+        ]
+      ]
+    },
+    "family": "Fabaceae",
+    "accepted": "Desmodium intortum",
+    "gbif": 2967846,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Desmodium+intortum&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-015": {
+    "names": {
+      "English": "Florida hopbush"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Aspidiotus nerii",
+          "interactsWith"
+        ],
+        [
+          "Guayaquila minuta",
+          "interactsWith"
+        ],
+        [
+          "Tetraleurodes mori",
+          "interactsWith"
+        ],
+        [
+          "Trialeurodes floridensis",
+          "interactsWith"
+        ]
+      ],
+      "Bees": [
+        [
+          "Leioproctus amabilis",
+          "interactsWith"
+        ],
+        [
+          "Apis mellifera",
+          "eats"
+        ],
+        [
+          "Apis florea",
+          "eats"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Hypochrysops ignitus",
+          "eats"
+        ],
+        [
+          "Udara blackburni",
+          "eats"
+        ],
+        [
+          "Hypolimnas bolina",
+          "eats"
+        ],
+        [
+          "Udara blackburni",
+          "hasHost"
+        ]
+      ],
+      "Birds": [
+        [
+          "Alisterus scapularis",
+          "eats"
+        ],
+        [
+          "Sphyrapicus varius",
+          "visitsFlowersOf"
+        ],
+        [
+          "Aves",
+          "vectorOf"
+        ],
+        [
+          "Zonotrichia capensis",
+          "coOccursWith"
+        ]
+      ]
+    },
+    "family": "Sapindaceae",
+    "accepted": "Dodonaea viscosa",
+    "gbif": 5421144,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Dodonaea+viscosa&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-016": {
+    "names": {
+      "Marathi": "गिडेसा"
+    },
+    "wildlife": {
+      "Butterflies": [
+        [
+          "Tirumala septentrionis",
+          "eats"
+        ],
+        [
+          "Danaus genutia",
+          "eats"
+        ],
+        [
+          "Euploea core",
+          "eats"
+        ],
+        [
+          "Junonia iphita",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Rubiaceae",
+    "accepted": "Spermadictyon suaveolens",
+    "gbif": 2907470,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Spermadictyon+suaveolens&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-017": {
+    "names": {
+      "English": "China-rose",
+      "Hindi": "गुड़हल",
+      "Marathi": "जास्वंद",
+      "Bengali": "জবা",
+      "Tamil": "செம்பருத்தி",
+      "Telugu": "మందార పువ్వు",
+      "Kannada": "ದಾಸವಾಳೆ",
+      "Malayalam": "ചെമ്പരത്തി"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Chartocerus kerrichi",
+          "interactsWith"
+        ],
+        [
+          "Niesthrea louisianica",
+          "interactsWith"
+        ],
+        [
+          "Pinnaspis strachani",
+          "interactsWith"
+        ],
+        [
+          "Aphis",
+          "interactsWith"
+        ]
+      ],
+      "Bees": [
+        [
+          "Apis mellifera",
+          "eats"
+        ],
+        [
+          "Apis mellifera",
+          "pollinates"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Eagris sabadius",
+          "eats"
+        ],
+        [
+          "Acytolepis puspa",
+          "eats"
+        ]
+      ],
+      "Birds": [
+        [
+          "Lophornis chalybeus",
+          "pollinates"
+        ],
+        [
+          "Thalurania glaucopis",
+          "pollinates"
+        ],
+        [
+          "Heliomaster squamosus",
+          "pollinates"
+        ],
+        [
+          "Phaethornis eurynome",
+          "pollinates"
+        ]
+      ]
+    },
+    "family": "Malvaceae",
+    "accepted": "Hibiscus rosa-sinensis",
+    "gbif": 3152559,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Hibiscus+rosa-sinensis&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-018": {
+    "names": {
+      "English": "Hiptage"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Encarsia abundantia",
+          "interactsWith"
+        ],
+        [
+          "Megalurothrips usitatus",
+          "pathogenOf"
+        ],
+        [
+          "Flatopsis nivea",
+          "eats"
+        ],
+        [
+          "Encarsia abundantia",
+          "parasiteOf"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Burara oedipodea",
+          "interactsWith"
+        ],
+        [
+          "Burara jaina",
+          "interactsWith"
+        ],
+        [
+          "Burara jaina formosana",
+          "interactsWith"
+        ],
+        [
+          "Badamia exclamationis",
+          "interactsWith"
+        ]
+      ],
+      "Bees": [
+        [
+          "Xylocopa ruficeps",
+          "visitsFlowersOf"
+        ]
+      ]
+    },
+    "family": "Malpighiaceae",
+    "accepted": "Hiptage benghalensis",
+    "gbif": 3191302,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Hiptage+benghalensis&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-019": {
+    "names": {
+      "English": "Indian indigo",
+      "Tamil": "அவுரி"
+    },
+    "wildlife": {
+      "Butterflies": [
+        [
+          "Leptotes plinius",
+          "eats"
+        ],
+        [
+          "Burca concolor",
+          "eats"
+        ],
+        [
+          "Leptotes pirithous",
+          "eats"
+        ],
+        [
+          "Leptotes cassius",
+          "eats"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Helicoverpa armigera",
+          "hasHost"
+        ],
+        [
+          "Tathorhynchus exsiccata",
+          "hasHost"
+        ],
+        [
+          "Liocrobyla indigofera",
+          "hasHost"
+        ],
+        [
+          "Petasobathra sirina",
+          "eats"
+        ]
+      ],
+      "Bees": [
+        [
+          "Macronomia negligenda",
+          "interactsWith"
+        ],
+        [
+          "Macronomia leucomelanura",
+          "interactsWith"
+        ],
+        [
+          "Austronomia hirsutula",
+          "interactsWith"
+        ],
+        [
+          "Lasioglossum",
+          "pollinates"
+        ]
+      ]
+    },
+    "family": "Fabaceae",
+    "accepted": "Indigofera tinctoria",
+    "gbif": 2972043,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Indigofera+tinctoria&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-020": {
+    "names": {
+      "English": "Indian hasmine",
+      "Marathi": "जुई",
+      "Hindi": "जूही",
+      "Assamese": "জুহি ফুল",
+      "Odia": "ଯୁଇ",
+      "Tamil": "முல்லை மலர்",
+      "Kannada": "ಸಣ್ಣ ಮೊಲ್ಲೆ",
+      "Malayalam": "സൂചിമുല്ല"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Spodoptera ornithogalli",
+          "pathogenOf"
+        ],
+        [
+          "Pseudaulacaspis pentagona",
+          "pathogenOf"
+        ],
+        [
+          "Aleurodicus dispersus",
+          "pathogenOf"
+        ],
+        [
+          "Orgyia leucostigma",
+          "pathogenOf"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Vanessa cardui",
+          "eats"
+        ]
+      ],
+      "Birds": [
+        [
+          "Psittacula krameri",
+          "eats"
+        ],
+        [
+          "Treron bicinctus",
+          "eats"
+        ],
+        [
+          "Sturnia malabarica",
+          "eats"
+        ],
+        [
+          "Streptopelia decaocto",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Oleaceae",
+    "accepted": "Jasminum auriculatum",
+    "gbif": 3682675,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Jasminum+auriculatum&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-021": {
+    "names": {
+      "English": "Warer willow",
+      "Malayalam": "വാതംകൊല്ലി"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Coccophagus cooperatus",
+          "interactsWith"
+        ],
+        [
+          "Emrahia acanthis",
+          "eats"
+        ],
+        [
+          "Coccophagus cooperatus",
+          "parasiteOf"
+        ],
+        [
+          "Saissetia coffeae",
+          "hasHost"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Ixias marianne",
+          "eats"
+        ],
+        [
+          "Kallima paralekta",
+          "eats"
+        ],
+        [
+          "Graphium agamemnon",
+          "eats"
+        ],
+        [
+          "Ariadne merione",
+          "eats"
+        ]
+      ],
+      "Bees": [
+        [
+          "Apis dorsata",
+          "eats"
+        ],
+        [
+          "Apis florea",
+          "eats"
+        ],
+        [
+          "Apis cerana",
+          "eats"
+        ],
+        [
+          "Oxytrigona cagafogo",
+          "visitsFlowersOf"
+        ]
+      ]
+    },
+    "family": "Acanthaceae",
+    "accepted": "Justicia gendarussa",
+    "gbif": 7447231,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Justicia+gendarussa&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-022": {
+    "names": {
+      "Odia": "Benjati",
+      "English": "Camphire",
+      "Kannada": "Gorante",
+      "Tamil": "Marithondi",
+      "Gujarati": "Medi",
+      "Bengali": "Mehedi",
+      "Hindi": "Mehendi",
+      "Marathi": "Mendhi",
+      "Sanskrit": "Mendika",
+      "Malayalam": "Mailanchi",
+      "Punjabi": "Mehndri"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Encarsia acaudaleyrodis",
+          "interactsWith"
+        ],
+        [
+          "Aleurodicus dispersus",
+          "pathogenOf"
+        ],
+        [
+          "Scirtothrips dorsalis",
+          "pathogenOf"
+        ],
+        [
+          "Guayaquila pallescens",
+          "eats"
+        ]
+      ],
+      "Bees": [
+        [
+          "Scaptotrigona pectoralis",
+          "visitsFlowersOf"
+        ],
+        [
+          "Eulaema polychroma",
+          "visitsFlowersOf"
+        ],
+        [
+          "Eulaema cingulata",
+          "visitsFlowersOf"
+        ]
+      ]
+    },
+    "family": "Lythraceae",
+    "accepted": "Lawsonia inermis",
+    "gbif": 5420912,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Lawsonia+inermis&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-023": {
+    "names": {
+      "English": "Bandicoot Berry",
+      "Marathi": "दिंडा",
+      "Assamese": "আহিনা"
+    },
+    "wildlife": {
+      "Birds": [
+        [
+          "Mixornis gularis",
+          "interactsWith"
+        ],
+        [
+          "Leptocoma zeylonica",
+          "eats"
+        ],
+        [
+          "Treron vernans",
+          "visits"
+        ],
+        [
+          "Aves",
+          "vectorOf"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Streptocranus longispinis",
+          "interactsWith"
+        ],
+        [
+          "Xyleborus bispinatus",
+          "interactsWith"
+        ],
+        [
+          "Xylosandrus crassiusculus",
+          "interactsWith"
+        ],
+        [
+          "Planiculus immersus",
+          "interactsWith"
+        ]
+      ],
+      "Bees": [
+        [
+          "Apis florea",
+          "interactsWith"
+        ],
+        [
+          "Xylocopa ruficornis",
+          "eats"
+        ],
+        [
+          "Nomia westwoodi",
+          "eats"
+        ],
+        [
+          "Apis cerana",
+          "eats"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Cigaritis lohita",
+          "interactsWith"
+        ],
+        [
+          "Tajuria jehana",
+          "eats"
+        ],
+        [
+          "Prosotas nora",
+          "eats"
+        ],
+        [
+          "Oriens goloides",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Vitaceae",
+    "accepted": "Leea indica",
+    "gbif": 4160336,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Leea+indica&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-024": {
+    "names": {
+      "English": "Common leucas",
+      "Tamil": "Thumbai",
+      "Hindi": "गूमा",
+      "Marathi": "तुंबी",
+      "Assamese": "দোৰোণ",
+      "Bengali": "শ্বেতাদ্রোণ",
+      "Kannada": "ತುಂಬೆಗಿಡ",
+      "Malayalam": "തുമ്പ"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Leptomastix nigrocoxalis",
+          "interactsWith"
+        ],
+        [
+          "Aleurodicus dispersus",
+          "pathogenOf"
+        ],
+        [
+          "Hishimonus phycitis",
+          "eats"
+        ],
+        [
+          "Austroagallia fagonica",
+          "eats"
+        ]
+      ],
+      "Bees": [
+        [
+          "Amegilla albigena",
+          "interactsWith"
+        ],
+        [
+          "Tetragonula iridipennis",
+          "interactsWith"
+        ],
+        [
+          "Apis cerana",
+          "interactsWith"
+        ],
+        [
+          "Apis florea",
+          "interactsWith"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Suastus gremius",
+          "eats"
+        ],
+        [
+          "Pseudozizeeria maha",
+          "eats"
+        ],
+        [
+          "Taractrocera ceramas",
+          "eats"
+        ],
+        [
+          "Iambrix salsala",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Lamiaceae",
+    "accepted": "Leucas aspera",
+    "gbif": 5607947,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Leucas+aspera&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-025": {
+    "names": {
+      "English": "Ceylone Rose",
+      "Marathi": "कण्हेर",
+      "Hindi": "कनेर",
+      "Bengali": "করবী",
+      "Gujarati": "કરેણ",
+      "Telugu": "గన్నేరు",
+      "Malayalam": "അരളി"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Microterys kenyaensis",
+          "interactsWith"
+        ],
+        [
+          "Signiphora",
+          "interactsWith"
+        ],
+        [
+          "Afrencyrtus obscuratus",
+          "interactsWith"
+        ],
+        [
+          "Metaphycus davoodii",
+          "interactsWith"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Euploea mulciber",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Apocynaceae",
+    "accepted": "Nerium oleander",
+    "gbif": 3169756,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Nerium+oleander&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-026": {
+    "names": {
+      "English": "Holy Basil",
+      "Hindi": "tulsi",
+      "Marathi": "तुळस",
+      "Bengali": "তুলসী",
+      "Punjabi": "ਤੁਲਸੀ",
+      "Gujarati": "તુલસી",
+      "Odia": "ତୁଳସୀ",
+      "Tamil": "துளசி",
+      "Telugu": "తులసి",
+      "Kannada": "ತುಳಸಿ",
+      "Malayalam": "തുളസി"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Coleomegilla maculata",
+          "interactsWith"
+        ],
+        [
+          "Autographa gamma",
+          "interactsWith"
+        ],
+        [
+          "Icerya purchasi",
+          "interactsWith"
+        ],
+        [
+          "Thrips palmi",
+          "pathogenOf"
+        ]
+      ],
+      "Bees": [
+        [
+          "Apis mellifera",
+          "interactsWith"
+        ],
+        [
+          "Bombus impatiens",
+          "interactsWith"
+        ],
+        [
+          "Zadontomerus",
+          "interactsWith"
+        ],
+        [
+          "Apis cerana",
+          "eats"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Pseudoborbo bevani",
+          "eats"
+        ],
+        [
+          "Talicada nyseus",
+          "eats"
+        ],
+        [
+          "Telicota colon",
+          "eats"
+        ],
+        [
+          "Leptosia nina",
+          "eats"
+        ]
+      ],
+      "Birds": [
+        [
+          "Haemorhous mexicanus",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Lamiaceae",
+    "accepted": "Ocimum tenuiflorum",
+    "gbif": 2927100,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Ocimum+tenuiflorum&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-027": {
+    "names": {
+      "English": "Holy Basil",
+      "Hindi": "tulsi",
+      "Marathi": "तुळस",
+      "Bengali": "তুলসী",
+      "Punjabi": "ਤੁਲਸੀ",
+      "Gujarati": "તુલસી",
+      "Odia": "ତୁଳସୀ",
+      "Tamil": "துளசி",
+      "Telugu": "తులసి",
+      "Kannada": "ತುಳಸಿ",
+      "Malayalam": "തുളസി"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Coleomegilla maculata",
+          "interactsWith"
+        ],
+        [
+          "Autographa gamma",
+          "interactsWith"
+        ],
+        [
+          "Icerya purchasi",
+          "interactsWith"
+        ],
+        [
+          "Thrips palmi",
+          "pathogenOf"
+        ]
+      ],
+      "Bees": [
+        [
+          "Apis mellifera",
+          "interactsWith"
+        ],
+        [
+          "Bombus impatiens",
+          "interactsWith"
+        ],
+        [
+          "Zadontomerus",
+          "interactsWith"
+        ],
+        [
+          "Apis cerana",
+          "eats"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Pseudoborbo bevani",
+          "eats"
+        ],
+        [
+          "Talicada nyseus",
+          "eats"
+        ],
+        [
+          "Telicota colon",
+          "eats"
+        ],
+        [
+          "Leptosia nina",
+          "eats"
+        ]
+      ],
+      "Birds": [
+        [
+          "Haemorhous mexicanus",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Lamiaceae",
+    "accepted": "Ocimum tenuiflorum",
+    "gbif": 2927100,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Ocimum+tenuiflorum&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-028": {
+    "names": {
+      "English": "Gale of The Wind",
+      "Marathi": "भुईआवळा",
+      "Sanskrit": "भूम्यामलकी",
+      "Assamese": "ভুঁই আমলখি",
+      "Punjabi": "ਭੂਈ ਆਂਵਲਾ",
+      "Gujarati": "ભૂઈ આમળો",
+      "Odia": "ଭୂଇଁ ଆମଳା",
+      "Tamil": "கீரநெல்லி",
+      "Telugu": "భూఆమ్ల",
+      "Kannada": "ನೆಲನೆಲ್ಲಿಕಾಯಿ",
+      "Malayalam": "ഭൂയാമലക"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Aleurothrixus",
+          "interactsWith"
+        ],
+        [
+          "Scirtothrips dorsalis",
+          "pathogenOf"
+        ],
+        [
+          "Thrips palmi",
+          "pathogenOf"
+        ],
+        [
+          "Philaenus spumarius",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Phyllanthaceae",
+    "accepted": "Phyllanthus niruri",
+    "gbif": 5381945,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Phyllanthus+niruri&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-029": {
+    "names": {
+      "English": "Indian leadwort"
+    },
+    "wildlife": {
+      "Butterflies": [
+        [
+          "Papilio polytes",
+          "eats"
+        ],
+        [
+          "Tajuria jehana",
+          "eats"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Crobylophora daricella",
+          "hasHost"
+        ]
+      ]
+    },
+    "family": "Plumbaginaceae",
+    "accepted": "Plumbago indica",
+    "gbif": 3082286,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Plumbago+indica&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-030": {
+    "names": {
+      "English": "bastard guelder"
+    },
+    "wildlife": {
+      "Bees": [
+        [
+          "Apis florea",
+          "interactsWith"
+        ],
+        [
+          "Apis mellifera",
+          "eats"
+        ],
+        [
+          "Lasioglossum mahense",
+          "eats"
+        ],
+        [
+          "Megachile seychellensis",
+          "eats"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Catopsilia pomona",
+          "interactsWith"
+        ],
+        [
+          "Euploea sylvester",
+          "interactsWith"
+        ],
+        [
+          "Eagris sabadius maheta",
+          "eats"
+        ],
+        [
+          "Luthrodes pandava",
+          "eats"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Campsomeris phalerata",
+          "interactsWith"
+        ],
+        [
+          "Bactrocera dorsalis",
+          "pathogenOf"
+        ],
+        [
+          "Bactrocera tryoni",
+          "pathogenOf"
+        ],
+        [
+          "Xenaleyrodes artocarpi",
+          "eats"
+        ]
+      ],
+      "Birds": [
+        [
+          "Cleptornis marchei",
+          "eats"
+        ],
+        [
+          "Zosterops lateralis",
+          "eats"
+        ],
+        [
+          "Ptilinopus purpuratus",
+          "eats"
+        ],
+        [
+          "Corvus albus",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Lamiaceae",
+    "accepted": "Premna serratifolia",
+    "gbif": 6411486,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Premna+serratifolia&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-031": {
+    "names": {
+      "English": "Cracker Plant"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Aleurothrixus",
+          "interactsWith"
+        ],
+        [
+          "Paraleyrodes urichii",
+          "interactsWith"
+        ],
+        [
+          "Aleurodicus",
+          "interactsWith"
+        ],
+        [
+          "Syngamia latimarginalis",
+          "interactsWith"
+        ]
+      ],
+      "Bees": [
+        [
+          "Bombus medius",
+          "interactsWith"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Junonia iphita",
+          "interactsWith"
+        ],
+        [
+          "Zizula hylax",
+          "interactsWith"
+        ],
+        [
+          "Junonia almana",
+          "interactsWith"
+        ],
+        [
+          "Junonia hedonia",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Acanthaceae",
+    "accepted": "Ruellia tuberosa",
+    "gbif": 5415418,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Ruellia+tuberosa&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-032": {
+    "names": {
+      "English": "Matara-tea",
+      "Hindi": "avarum",
+      "Marathi": "तरवड",
+      "Gujarati": "આવળ",
+      "Tamil": "ஆவாரை"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Trichogrammatoidea brevicaudata",
+          "interactsWith"
+        ],
+        [
+          "Lymantria ampla",
+          "interactsWith"
+        ],
+        [
+          "Biston suppressaria",
+          "interactsWith"
+        ],
+        [
+          "Olene mendosa",
+          "interactsWith"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Catopsilia pomona",
+          "interactsWith"
+        ],
+        [
+          "Catopsilia pyranthe",
+          "interactsWith"
+        ],
+        [
+          "Anthene lycaenoides",
+          "eats"
+        ],
+        [
+          "Catopsilia pomona",
+          "eats"
+        ]
+      ],
+      "Bees": [
+        [
+          "Xylocopa tenuiscapa",
+          "eats"
+        ],
+        [
+          "Nomia iridescens",
+          "eats"
+        ],
+        [
+          "Xylocopa ruficornis",
+          "eats"
+        ],
+        [
+          "Nomia iridescens",
+          "visitsFlowersOf"
+        ]
+      ]
+    },
+    "family": "Fabaceae",
+    "accepted": "Senna auriculata",
+    "gbif": 2956966,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Senna+auriculata&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-033": {
+    "names": {
+      "English": "Black Nightshade"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Estigmene acrea",
+          "interactsWith"
+        ],
+        [
+          "Pentatomidae",
+          "interactsWith"
+        ],
+        [
+          "Hebata decipiens",
+          "eats"
+        ],
+        [
+          "Epitrix brevis",
+          "eats"
+        ]
+      ],
+      "Birds": [
+        [
+          "Zosterops lateralis",
+          "eatenBy"
+        ],
+        [
+          "Turdus merula",
+          "eatenBy"
+        ],
+        [
+          "Hemiphaga novaeseelandiae",
+          "eatenBy"
+        ],
+        [
+          "Prosthemadera novaeseelandiae",
+          "eatenBy"
+        ]
+      ],
+      "Bees": [
+        [
+          "Lasioglossum",
+          "pollinates"
+        ],
+        [
+          "Lasioglossum sp.1",
+          "pollinates"
+        ]
+      ]
+    },
+    "family": "Solanaceae",
+    "accepted": "Solanum nigrum",
+    "gbif": 9150405,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Solanum+nigrum&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-034": {
+    "names": {
+      "English": "Devil's-fig"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Brachymeria costalimai",
+          "interactsWith"
+        ],
+        [
+          "BOLD:ACZ0352",
+          "interactsWith"
+        ],
+        [
+          "Blepyrus insularis",
+          "interactsWith"
+        ],
+        [
+          "Manduca sexta",
+          "interactsWith"
+        ]
+      ],
+      "Bees": [
+        [
+          "Exomalopsis analis",
+          "interactsWith"
+        ],
+        [
+          "Zonamegilla",
+          "visitsFlowersOf"
+        ],
+        [
+          "Exomalopsis similis",
+          "visitsFlowersOf"
+        ],
+        [
+          "Caenaugochlora",
+          "visitsFlowersOf"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Dircenna klugii",
+          "eats"
+        ],
+        [
+          "Mechanitis menapis",
+          "eats"
+        ],
+        [
+          "BOLD:AAA6832",
+          "hasHost"
+        ],
+        [
+          "Mechanitis menapis",
+          "hasHost"
+        ]
+      ],
+      "Birds": [
+        [
+          "Arizelocichla fusciceps",
+          "eats"
+        ],
+        [
+          "Columba arquatrix",
+          "eats"
+        ],
+        [
+          "Zosterops senegalensis",
+          "eats"
+        ],
+        [
+          "Arizelocichla milanjensis",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Solanaceae",
+    "accepted": "Solanum torvum",
+    "gbif": 2932389,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Solanum+torvum&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-035": {
+    "names": {
+      "English": "Brazilian-tea",
+      "Tamil": "நெருஞ்சி"
+    },
+    "wildlife": {
+      "Bees": [
+        [
+          "Apis mellifera",
+          "pollinates"
+        ]
+      ]
+    },
+    "family": "Verbenaceae",
+    "accepted": "Stachytarpheta jamaicensis",
+    "gbif": 2925463,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Stachytarpheta+jamaicensis&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-036": {
+    "names": {
+      "English": "Fishpoison",
+      "Marathi": "उन्हाळी",
+      "Gujarati": "ઘોડાકાન"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Chartocerus hyalipennis",
+          "interactsWith"
+        ],
+        [
+          "Anagyrus dactylopii",
+          "interactsWith"
+        ],
+        [
+          "Homalotylus albiclavatus",
+          "interactsWith"
+        ],
+        [
+          "Erythmelus teleonemiae",
+          "interactsWith"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Eurema blanda",
+          "eats"
+        ],
+        [
+          "Acraea terpsicore",
+          "eats"
+        ],
+        [
+          "Azanus ubaldus",
+          "eats"
+        ],
+        [
+          "Zizula hylax",
+          "eats"
+        ]
+      ],
+      "Bees": [
+        [
+          "Megachile disjuncta",
+          "eats"
+        ],
+        [
+          "Apis florea",
+          "eats"
+        ],
+        [
+          "Apis cerana",
+          "eats"
+        ],
+        [
+          "Nomia westwoodi",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Fabaceae",
+    "accepted": "Tephrosia purpurea",
+    "gbif": 5342239,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Tephrosia+purpurea&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-037": {
+    "names": {
+      "English": "Adam's-apple",
+      "Bengali": "জংলি টগর বা কাঠ মালতি",
+      "Gujarati": "ચાંદની",
+      "Telugu": "నందివర్ధనం"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Daphnis nerii",
+          "interactsWith"
+        ],
+        [
+          "Myzus ornatus",
+          "interactsWith"
+        ],
+        [
+          "Myzus persicae",
+          "interactsWith"
+        ],
+        [
+          "Saissetia coffeae",
+          "interactsWith"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Ancistroides nigrita",
+          "interactsWith"
+        ],
+        [
+          "Parnara bada",
+          "eats"
+        ],
+        [
+          "Euthalia aconthea",
+          "eats"
+        ],
+        [
+          "Junonia atlites",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Apocynaceae",
+    "accepted": "Tabernaemontana divaricata",
+    "gbif": 3169625,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Tabernaemontana+divaricata&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-038": {
+    "names": {
+      "English": "Chinese Chaste Tree",
+      "Marathi": "निरगुडी",
+      "Hindi": "निर्गुंडी",
+      "Assamese": "নিসিন্দা",
+      "Punjabi": "ਨਿਰਗੁੰਡੀ",
+      "Gujarati": "સિંધવર",
+      "Odia": "ନିର୍ଗୁଣ୍ଡି",
+      "Tamil": "நொச்சி",
+      "Malayalam": "കരിനൊച്ചി"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Elasmus anticles",
+          "interactsWith"
+        ],
+        [
+          "Aphis illinoisensis",
+          "interactsWith"
+        ],
+        [
+          "Dinarmus vagabundus",
+          "interactsWith"
+        ],
+        [
+          "Cheilomenes sexmaculata",
+          "interactsWith"
+        ]
+      ],
+      "Bees": [
+        [
+          "Thyreus orbatus",
+          "interactsWith"
+        ],
+        [
+          "Thyreus ceylonicus",
+          "interactsWith"
+        ],
+        [
+          "Megachile disjuncta",
+          "interactsWith"
+        ],
+        [
+          "Megachile bicolor bicolor",
+          "interactsWith"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Delias eucharis",
+          "interactsWith"
+        ],
+        [
+          "Rapala caerulea",
+          "interactsWith"
+        ],
+        [
+          "Catopsilia pyranthe",
+          "eats"
+        ],
+        [
+          "Tirumala septentrionis",
+          "eats"
+        ]
+      ],
+      "Birds": [
+        [
+          "Cinnyris asiaticus",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Lamiaceae",
+    "accepted": "Vitex negundo",
+    "gbif": 2925564,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Vitex+negundo&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-039": {
+    "names": {
+      "English": "Indian Three-leaf Vitax"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Ammianus ravanus",
+          "interactsWith"
+        ],
+        [
+          "Euwallacea fornicatus",
+          "pathogenOf"
+        ],
+        [
+          "Thabena brunnifrons",
+          "eats"
+        ],
+        [
+          "Sarbanissa transiens",
+          "eats"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Danaus chrysippus",
+          "eats"
+        ],
+        [
+          "Danaus genutia",
+          "eats"
+        ],
+        [
+          "Ascia monuste monuste",
+          "visitsFlowersOf"
+        ],
+        [
+          "Hylephila phyleus",
+          "visitsFlowersOf"
+        ]
+      ],
+      "Bees": [
+        [
+          "Megachile umbripennis",
+          "visitsFlowersOf"
+        ],
+        [
+          "Xylocopa aestuans",
+          "visitsFlowersOf"
+        ],
+        [
+          "Apis cerana",
+          "visitsFlowersOf"
+        ],
+        [
+          "Bombus griseocollis",
+          "visits"
+        ]
+      ]
+    },
+    "family": "Lamiaceae",
+    "accepted": "Vitex trifolia",
+    "gbif": 2925561,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Vitex+trifolia&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-040": {
+    "names": {},
+    "wildlife": {
+      "Butterflies": [
+        [
+          "Castalius rosimon",
+          "eats"
+        ],
+        [
+          "Caleta elna",
+          "eats"
+        ],
+        [
+          "Discolampa ethion",
+          "eats"
+        ],
+        [
+          "Castalius rosimon alarbus",
+          "hasHost"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Aganoptila durata",
+          "eats"
+        ],
+        [
+          "Petelia medardaria",
+          "eats"
+        ],
+        [
+          "Petelia medardaria",
+          "hasHost"
+        ],
+        [
+          "Hyperythra lutea",
+          "hasHost"
+        ]
+      ]
+    },
+    "family": "Rhamnaceae",
+    "accepted": "Ziziphus oenoplia",
+    "gbif": 7273729,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Ziziphus+oenoplia&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-041": {
+    "names": {
+      "English": "Sage Leaved Alangium",
+      "Marathi": "अंकोळ",
+      "Bengali": "অঁকোল",
+      "Tamil": "அழிஞ்சில்"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Parasa lepida",
+          "interactsWith"
+        ],
+        [
+          "Daphnis minima",
+          "interactsWith"
+        ],
+        [
+          "Bactrocera dorsalis",
+          "pathogenOf"
+        ],
+        [
+          "Idiobrotis oxygrapha",
+          "eats"
+        ]
+      ],
+      "Bees": [
+        [
+          "Apis cerana",
+          "eats"
+        ],
+        [
+          "Apis dorsata",
+          "eats"
+        ],
+        [
+          "Xylocopa tenuiscapa",
+          "eats"
+        ]
+      ],
+      "Birds": [
+        [
+          "Acridotheres tristis",
+          "eats"
+        ],
+        [
+          "Corvus culminatus",
+          "eats"
+        ],
+        [
+          "Eudynamys scolopaceus",
+          "eats"
+        ],
+        [
+          "Pycnonotus jocosus",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Cornaceae",
+    "accepted": "Alangium salviifolium",
+    "gbif": 3701897,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Alangium+salviifolium&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-042": {
+    "names": {
+      "English": "Bael Tree",
+      "Bengali": "Bel",
+      "Gujarati": "Bili",
+      "Hindi": "beli",
+      "Sanskrit": "बिल्व",
+      "Assamese": "বেল",
+      "Punjabi": "ਬੇਲ",
+      "Odia": "ବେଲ",
+      "Tamil": "வில்வம்",
+      "Telugu": "బిల్వ చెట్టు",
+      "Kannada": "ಬಿಲ್ವ",
+      "Malayalam": "കൂവളം"
+    },
+    "wildlife": {
+      "Butterflies": [
+        [
+          "Papilio demoleus",
+          "interactsWith"
+        ],
+        [
+          "Papilio demoleus demoleus",
+          "interactsWith"
+        ],
+        [
+          "Papilio polymnestor",
+          "interactsWith"
+        ],
+        [
+          "Papilio polytes",
+          "interactsWith"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Bactrocera dorsalis",
+          "pathogenOf"
+        ],
+        [
+          "Diaphorina citri",
+          "pathogenOf"
+        ],
+        [
+          "Bactrocera zonata",
+          "pathogenOf"
+        ],
+        [
+          "Bactrocera tryoni",
+          "pathogenOf"
+        ]
+      ]
+    },
+    "family": "Rutaceae",
+    "accepted": "Aegle marmelos",
+    "gbif": 5421195,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Aegle+marmelos&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-043": {
+    "names": {
+      "English": "coastal boodyarra",
+      "Hindi": "প্রিয়ঙ্গু",
+      "Malayalam": "ചെമ്പുളി"
+    },
+    "wildlife": {
+      "Butterflies": [
+        [
+          "Charaxes bernardus",
+          "hasHost"
+        ],
+        [
+          "Charaxes psaphon",
+          "hasHost"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Eucalymnatus tessellatus",
+          "hasHost"
+        ],
+        [
+          "Arctoscelis epinyctia",
+          "hasHost"
+        ],
+        [
+          "Prasinoxena monospila",
+          "hasHost"
+        ]
+      ]
+    },
+    "family": "Meliaceae",
+    "accepted": "Aglaia elaeagnoidea",
+    "gbif": 5597755,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Aglaia+elaeagnoidea&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-044": {
+    "names": {
+      "English": "Indian Sumac",
+      "Hindi": "baklee",
+      "Marathi": "धावडा"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Sphaerotrypes coimbatorensis",
+          "interactsWith"
+        ],
+        [
+          "Euwallacea perbrevis",
+          "pathogenOf"
+        ],
+        [
+          "Lymantria mathura",
+          "pathogenOf"
+        ],
+        [
+          "Antheraea paphia",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Combretaceae",
+    "accepted": "Terminalia anogeissiana",
+    "gbif": 9256805,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Terminalia+anogeissiana&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-045": {
+    "names": {
+      "English": "Carambola",
+      "Bengali": "কামরাঙ্গা"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Hemiberlesia lataniae",
+          "interactsWith"
+        ],
+        [
+          "Morganella longispina",
+          "interactsWith"
+        ],
+        [
+          "Howardia biclavis",
+          "interactsWith"
+        ],
+        [
+          "Aspidiotus destructor",
+          "interactsWith"
+        ]
+      ],
+      "Bees": [
+        [
+          "Megachile susurrans",
+          "interactsWith"
+        ],
+        [
+          "Eoanthidium salemense",
+          "interactsWith"
+        ],
+        [
+          "Apis cerana",
+          "interactsWith"
+        ],
+        [
+          "Apis mellifera",
+          "eats"
+        ]
+      ],
+      "Birds": [
+        [
+          "Oriolus chinensis",
+          "interactsWith"
+        ],
+        [
+          "Pionus senilis",
+          "eats"
+        ],
+        [
+          "Amazona viridigenalis",
+          "eats"
+        ],
+        [
+          "Thraupis episcopus",
+          "eats"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Rekoa marius",
+          "interactsWith"
+        ],
+        [
+          "Biblis aganisa",
+          "visitsFlowersOf"
+        ],
+        [
+          "Phalanta phalantha phalantha",
+          "visitsFlowersOf"
+        ],
+        [
+          "Rapala pheretima",
+          "hasHost"
+        ]
+      ]
+    },
+    "family": "Oxalidaceae",
+    "accepted": "Averrhoa carambola",
+    "gbif": 2891641,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Averrhoa+carambola&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-046": {
+    "names": {
+      "English": "Bee-Sting",
+      "Tamil": "முட்சங்கன்"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Paracinema tricolor tricolor",
+          "interactsWith"
+        ],
+        [
+          "Ceratitis capitata",
+          "pathogenOf"
+        ]
+      ],
+      "Birds": [
+        [
+          "Crithagra gularis humilis",
+          "interactsWith"
+        ],
+        [
+          "Cisticola subruficapilla",
+          "interactsWith"
+        ],
+        [
+          "Chalcomitra amethystina amethystina",
+          "interactsWith"
+        ],
+        [
+          "Crithagra sulphurata sulphurata",
+          "interactsWith"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Colotis amata",
+          "interactsWith"
+        ],
+        [
+          "Lepidochrysops patricia",
+          "visitsFlowersOf"
+        ],
+        [
+          "Colotis amata",
+          "hasHost"
+        ],
+        [
+          "Nepheronia buquetii",
+          "hasHost"
+        ]
+      ]
+    },
+    "family": "Salvadoraceae",
+    "accepted": "Azima tetracantha",
+    "gbif": 3796625,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Azima+tetracantha&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-047": {
+    "names": {
+      "English": "Camel's foot tree",
+      "Hindi": "kachnar",
+      "Marathi": "कांचन",
+      "Bengali": "কাঞ্চন",
+      "Telugu": "కంచనార"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Aphelinus",
+          "interactsWith"
+        ],
+        [
+          "Hypothenemus glabripennis",
+          "interactsWith"
+        ],
+        [
+          "Clavaspis herculeana",
+          "interactsWith"
+        ],
+        [
+          "Hemiberlesia lataniae",
+          "interactsWith"
+        ]
+      ],
+      "Birds": [
+        [
+          "Ocyceros birostris",
+          "interactsWith"
+        ],
+        [
+          "Nesophlox evelynae",
+          "interactsWith"
+        ],
+        [
+          "Nesophlox evelynae",
+          "eats"
+        ],
+        [
+          "Florisuga fusca",
+          "pollinates"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Rapala manea",
+          "interactsWith"
+        ],
+        [
+          "Danaus plexippus",
+          "interactsWith"
+        ],
+        [
+          "Cyanophrys herodotus",
+          "interactsWith"
+        ],
+        [
+          "Aguna asander",
+          "eats"
+        ]
+      ],
+      "Bees": [
+        [
+          "Apis mellifera",
+          "interactsWith"
+        ],
+        [
+          "Apis cerana",
+          "eats"
+        ],
+        [
+          "Apis cerana",
+          "visitsFlowersOf"
+        ],
+        [
+          "Tetragona clavipes",
+          "visitsFlowersOf"
+        ]
+      ]
+    },
+    "family": "Fabaceae",
+    "accepted": "Bauhinia variegata",
+    "gbif": 2953251,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Bauhinia+variegata&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-048": {
+    "names": {
+      "English": "Flame of The Forest",
+      "Hindi": "पलाश",
+      "Sanskrit": "पलाश / किंशुक",
+      "Marathi": "पळस",
+      "Bengali": "পলাশ",
+      "Punjabi": "ਢੱਕ",
+      "Gujarati": "કેસૂડો",
+      "Tamil": "பொய்க் கொன்றை",
+      "Telugu": "మోదుగ చెట్టు",
+      "Kannada": "ಬೂಟೇಯ"
+    },
+    "wildlife": {
+      "Butterflies": [
+        [
+          "Curetis thetis",
+          "interactsWith"
+        ],
+        [
+          "Lampides boeticus",
+          "eats"
+        ],
+        [
+          "Delias eucharis",
+          "eats"
+        ],
+        [
+          "Delias eucharis",
+          "hasHost"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Aprostocetus purpurea",
+          "interactsWith"
+        ],
+        [
+          "Aleurodicus dispersus",
+          "pathogenOf"
+        ],
+        [
+          "Apriona swainsoni",
+          "pathogenOf"
+        ],
+        [
+          "Lymantria mathura",
+          "pathogenOf"
+        ]
+      ],
+      "Birds": [
+        [
+          "Cinnyris asiaticus",
+          "eats"
+        ],
+        [
+          "Chloropsis aurifrons",
+          "eats"
+        ],
+        [
+          "Psittacula krameri",
+          "eats"
+        ],
+        [
+          "Eudynamys scolopaceus",
+          "eats"
+        ]
+      ],
+      "Bees": [
+        [
+          "Apis florea",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Fabaceae",
+    "accepted": "Butea monosperma",
+    "gbif": 8234570,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Butea+monosperma&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-049": {
+    "names": {
+      "Sanskrit": "Avighna",
+      "English": "Bush Plum",
+      "Tamil": "Kalachedi",
+      "Bengali": "Karamacha",
+      "Gujarati": "Karmarda",
+      "Hindi": "Karunda"
+    },
+    "wildlife": {
+      "Birds": [
+        [
+          "Sylvia atricapilla",
+          "interactsWith"
+        ],
+        [
+          "Acridotheres tristis",
+          "eats"
+        ],
+        [
+          "Cinnyris asiaticus",
+          "eats"
+        ],
+        [
+          "Leptocoma zeylonica",
+          "eats"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Gonimbrasia gueinzii",
+          "interactsWith"
+        ],
+        [
+          "Cirina forda",
+          "interactsWith"
+        ],
+        [
+          "Bactrocera dorsalis",
+          "pathogenOf"
+        ],
+        [
+          "Ceratitis capitata",
+          "pathogenOf"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Pachliopta aristolochiae",
+          "eats"
+        ],
+        [
+          "Colotis aurora",
+          "eats"
+        ],
+        [
+          "Colotis fausta",
+          "eats"
+        ],
+        [
+          "Junonia lemonias",
+          "eats"
+        ]
+      ],
+      "Bees": [
+        [
+          "Bombus haemorrhoidalis",
+          "pollinates"
+        ],
+        [
+          "Apis",
+          "pollinates"
+        ]
+      ]
+    },
+    "family": "Apocynaceae",
+    "accepted": "Carissa spinarum",
+    "gbif": 5536282,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Carissa+spinarum&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-050": {
+    "names": {
+      "Hindi": "Amaltas",
+      "English": "Golden Rain",
+      "Sanskrit": "अरग्वदवृक्षः",
+      "Marathi": "बहावा",
+      "Assamese": "সোণাৰু",
+      "Punjabi": "ਅਮਲਤਾਸ",
+      "Gujarati": "ગરમાળો",
+      "Odia": "ସୁନାର ପୋଡା",
+      "Tamil": "கொன்றை",
+      "Telugu": "రేళ్ల చెట్టు",
+      "Kannada": "ಕಕ್ಕೆ ಗಿಡ",
+      "Malayalam": "കണിക്കൊന്ന"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Elasmus johnstoni",
+          "interactsWith"
+        ],
+        [
+          "Metaphycus portoricensis",
+          "interactsWith"
+        ],
+        [
+          "Brachygrammatella aligarhensis",
+          "interactsWith"
+        ],
+        [
+          "Brachygrammatella indica",
+          "interactsWith"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Eurema blanda arsakia",
+          "interactsWith"
+        ],
+        [
+          "Neptis jumbah",
+          "interactsWith"
+        ],
+        [
+          "Phoebis philea",
+          "interactsWith"
+        ],
+        [
+          "Rapala manea",
+          "interactsWith"
+        ]
+      ],
+      "Birds": [
+        [
+          "Lonchura punctulata",
+          "interactsWith"
+        ],
+        [
+          "Acridotheres tristis",
+          "interactsWith"
+        ],
+        [
+          "Pycnonotus jocosus",
+          "interactsWith"
+        ]
+      ],
+      "Bees": [
+        [
+          "Apis mellifera",
+          "eats"
+        ],
+        [
+          "Xylocopa fenestrata",
+          "eats"
+        ],
+        [
+          "Apis dorsata",
+          "eats"
+        ],
+        [
+          "Apis florea",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Fabaceae",
+    "accepted": "Cassia fistula",
+    "gbif": 5357108,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Cassia+fistula&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-051": {
+    "names": {
+      "English": "Iron Wood",
+      "Tamil": "மஞ்சள் கொன்றை"
+    },
+    "wildlife": {
+      "Butterflies": [
+        [
+          "Catopsilia pomona",
+          "interactsWith"
+        ],
+        [
+          "Catopsilia pyranthe",
+          "interactsWith"
+        ],
+        [
+          "Catopsilia scylla",
+          "eats"
+        ],
+        [
+          "Catopsilia pyranthe",
+          "eats"
+        ]
+      ],
+      "Birds": [
+        [
+          "Psittacula eupatria",
+          "interactsWith"
+        ],
+        [
+          "Lanius schach",
+          "interactsWith"
+        ],
+        [
+          "Psittacula eupatria",
+          "eats"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Aleurocanthus spiniferus",
+          "pathogenOf"
+        ],
+        [
+          "Xylosandrus compactus",
+          "pathogenOf"
+        ],
+        [
+          "Diabrotica virgifera zeae",
+          "pathogenOf"
+        ],
+        [
+          "Euwallacea fornicatus",
+          "pathogenOf"
+        ]
+      ],
+      "Bees": [
+        [
+          "Xylocopa ruficornis",
+          "eats"
+        ],
+        [
+          "Trigona spinipes",
+          "visitsFlowersOf"
+        ],
+        [
+          "Liotrigona bottegoi",
+          "visitsFlowersOf"
+        ]
+      ]
+    },
+    "family": "Fabaceae",
+    "accepted": "Senna siamea",
+    "gbif": 2956905,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Senna+siamea&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-052": {
+    "names": {
+      "English": "cottontree",
+      "Hindi": "galgal",
+      "Marathi": "सोनसावर",
+      "Bengali": "গলগল"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Aleurodicus dispersus",
+          "interactsWith"
+        ],
+        [
+          "Amsacta albistriga",
+          "hasHost"
+        ],
+        [
+          "Aloa lactinea",
+          "hasHost"
+        ]
+      ]
+    },
+    "family": "Cochlospermaceae",
+    "accepted": "Cochlospermum religiosum",
+    "gbif": 2874867,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Cochlospermum+religiosum&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-053": {
+    "names": {
+      "English": "Clammy Cherry",
+      "Hindi": "seloo",
+      "Marathi": "भोकर"
+    },
+    "wildlife": {
+      "Bees": [
+        [
+          "Apis florea",
+          "interactsWith"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Odontoptilum angulata",
+          "interactsWith"
+        ],
+        [
+          "Arhopala micale",
+          "eats"
+        ],
+        [
+          "Phaedyma shepherdi",
+          "eats"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Polyptychus dentatus",
+          "interactsWith"
+        ],
+        [
+          "Amrasca biguttula",
+          "pathogenOf"
+        ],
+        [
+          "Aonidiella aurantii",
+          "eats"
+        ],
+        [
+          "Polyptychus dentatus",
+          "eats"
+        ]
+      ],
+      "Birds": [
+        [
+          "Cyanocorax formosus",
+          "eats"
+        ],
+        [
+          "Ortalis poliocephala",
+          "eats"
+        ],
+        [
+          "Pycnonotus sinensis formosae",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Cordiaceae",
+    "accepted": "Cordia dichotoma",
+    "gbif": 5341270,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Cordia+dichotoma&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-054": {
+    "names": {
+      "English": "Chulta",
+      "Hindi": "chalta"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Aspidiotus destructor",
+          "interactsWith"
+        ],
+        [
+          "Oceanaspidiotus spinosus",
+          "interactsWith"
+        ],
+        [
+          "Sarbanissa albifascia",
+          "eats"
+        ],
+        [
+          "Conogethes punctiferalis",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Dilleniaceae",
+    "accepted": "Dillenia indica",
+    "gbif": 5383898,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Dillenia+indica&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-055": {
+    "names": {
+      "English": "India coralbean",
+      "Hindi": "dadap",
+      "Marathi": "पांगारा"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Bactrocera dorsalis",
+          "interactsWith"
+        ],
+        [
+          "Noctuidae",
+          "interactsWith"
+        ],
+        [
+          "Quadrastichus erythrinae",
+          "interactsWith"
+        ],
+        [
+          "Aprostocetus nitens",
+          "interactsWith"
+        ]
+      ],
+      "Birds": [
+        [
+          "Dicrurus macrocercus",
+          "visitsFlowersOf"
+        ],
+        [
+          "Acridotheres fuscus",
+          "visitsFlowersOf"
+        ],
+        [
+          "Turdus boulboul",
+          "visitsFlowersOf"
+        ],
+        [
+          "Zosterops palpebrosus",
+          "visitsFlowersOf"
+        ]
+      ]
+    },
+    "family": "Fabaceae",
+    "accepted": "Erythrina variegata",
+    "gbif": 5349581,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Erythrina+variegata&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-056": {
+    "names": {
+      "English": "hairy fig"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Apocrypta mega",
+          "interactsWith"
+        ],
+        [
+          "Euwallacea fornicatus",
+          "interactsWith"
+        ],
+        [
+          "Philotrypesis",
+          "interactsWith"
+        ],
+        [
+          "Ceratosolen solmsi",
+          "interactsWith"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Euploea core core",
+          "interactsWith"
+        ],
+        [
+          "Euploea leucostictos",
+          "eats"
+        ],
+        [
+          "Euploea klugii",
+          "eats"
+        ],
+        [
+          "Euploea leucostictos",
+          "hasHost"
+        ]
+      ],
+      "Birds": [
+        [
+          "Alophoixus pallidus",
+          "eats"
+        ],
+        [
+          "Iole propinqua",
+          "eats"
+        ],
+        [
+          "Hypsipetes leucocephalus",
+          "eats"
+        ],
+        [
+          "Dicaeum minullum",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Moraceae",
+    "accepted": "Ficus hispida",
+    "gbif": 7879404,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Ficus+hispida&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-057": {
+    "names": {
+      "English": "Batoka Plum",
+      "Marathi": "तांबट"
+    },
+    "wildlife": {
+      "Butterflies": [
+        [
+          "Phalanta phalantha",
+          "interactsWith"
+        ],
+        [
+          "Phalanta phalantha phalantha",
+          "interactsWith"
+        ],
+        [
+          "Cupha erymanthis",
+          "interactsWith"
+        ],
+        [
+          "Cupha prosope",
+          "eats"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Howardia biclavis",
+          "interactsWith"
+        ],
+        [
+          "Ceratitis capitata",
+          "pathogenOf"
+        ],
+        [
+          "Bactrocera dorsalis",
+          "pathogenOf"
+        ],
+        [
+          "Ceratitis quilicii",
+          "pathogenOf"
+        ]
+      ],
+      "Birds": [
+        [
+          "Eudynamys scolopaceus",
+          "eats"
+        ],
+        [
+          "Megalaima haemacephala",
+          "eats"
+        ],
+        [
+          "Pycnonotus xantholaemus",
+          "eats"
+        ],
+        [
+          "Turdoides affinis",
+          "eats"
+        ]
+      ],
+      "Bees": [
+        [
+          "Apis cerana",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Salicaceae",
+    "accepted": "Flacourtia indica",
+    "gbif": 5331162,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Flacourtia+indica&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-058": {
+    "names": {
+      "English": "Bush Cane"
+    },
+    "wildlife": {},
+    "family": "Flagellariaceae",
+    "accepted": "Flagellaria indica",
+    "gbif": 5287564,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Flagellaria+indica&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-059": {
+    "names": {
+      "English": "Asian Bushbeech"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Lamprophaia ablactalis",
+          "hasHost"
+        ]
+      ]
+    },
+    "family": "Lamiaceae",
+    "accepted": "Gmelina asiatica",
+    "gbif": 5341168,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Gmelina+asiatica&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-060": {
+    "names": {
+      "English": "Phalsa",
+      "Hindi": "फ़ालसा",
+      "Marathi": "फालसा",
+      "Bengali": "ফলসা",
+      "Gujarati": "ફાલસા (વનસ્પતિ)",
+      "Tamil": "தடச்சி",
+      "Kannada": "ಫುಲ್ಶಾ"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Aprostocetus psyllidis",
+          "interactsWith"
+        ],
+        [
+          "Chrysonotomyia postmarginaloides",
+          "interactsWith"
+        ],
+        [
+          "Bactrocera dorsalis",
+          "pathogenOf"
+        ],
+        [
+          "Bactrocera zonata",
+          "pathogenOf"
+        ]
+      ],
+      "Birds": [
+        [
+          "Parus major",
+          "eats"
+        ],
+        [
+          "Pycnonotus cafer",
+          "eats"
+        ],
+        [
+          "Megalaima asiatica",
+          "eats"
+        ],
+        [
+          "Zosterops palpebrosus",
+          "eats"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Catochrysops strabo",
+          "eats"
+        ],
+        [
+          "Leptotes plinius",
+          "eats"
+        ],
+        [
+          "Graphium doson",
+          "eats"
+        ],
+        [
+          "Freyeria putli",
+          "eats"
+        ]
+      ],
+      "Bees": [
+        [
+          "Nomia westwoodi",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Malvaceae",
+    "accepted": "Grewia asiatica",
+    "gbif": 3152080,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Grewia+asiatica&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-061": {
+    "names": {
+      "Hindi": "Anjan",
+      "Marathi": "Kamara",
+      "Telugu": "Yepi",
+      "Malayalam": "Aacha"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Microsarotis palamedes",
+          "eats"
+        ],
+        [
+          "Microsarotis palamedes",
+          "hasHost"
+        ],
+        [
+          "Pinnaspis buxi",
+          "hasHost"
+        ]
+      ]
+    },
+    "family": "Fabaceae",
+    "accepted": "Hardwickia binata",
+    "gbif": 5350021,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Hardwickia+binata&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-062": {
+    "names": {
+      "English": "Bitter Oleander",
+      "Hindi": "kurchi",
+      "Marathi": "पांढरा कुडा",
+      "Bengali": "কুর্চি",
+      "Tamil": "குடசப்பாலை"
+    },
+    "wildlife": {
+      "Butterflies": [
+        [
+          "Euploea core",
+          "interactsWith"
+        ],
+        [
+          "Tirumala limniace",
+          "eats"
+        ],
+        [
+          "Euploea core",
+          "hasHost"
+        ],
+        [
+          "Tirumala limniace",
+          "hasHost"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Agathia lycaenaria",
+          "eats"
+        ],
+        [
+          "Hymenia perspectalis",
+          "eats"
+        ],
+        [
+          "Cydalima conchylalis",
+          "eats"
+        ],
+        [
+          "Cydalima laticostalis",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Apocynaceae",
+    "accepted": "Holarrhena pubescens",
+    "gbif": 3169748,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Holarrhena+pubescens&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-063": {
+    "names": {
+      "English": "Common Crape Myrtle",
+      "Marathi": "ताम्हण"
+    },
+    "wildlife": {
+      "Bees": [
+        [
+          "Dianthidium floridiense",
+          "interactsWith"
+        ],
+        [
+          "Trigonisca longitarsis",
+          "interactsWith"
+        ],
+        [
+          "Epicharis",
+          "interactsWith"
+        ],
+        [
+          "Habropoda",
+          "interactsWith"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Vitroliarus ecologus",
+          "interactsWith"
+        ],
+        [
+          "Andaspis hawaiiensis",
+          "interactsWith"
+        ],
+        [
+          "Neomyzocallis punctata",
+          "interactsWith"
+        ],
+        [
+          "Myzus persicae",
+          "interactsWith"
+        ]
+      ],
+      "Birds": [
+        [
+          "Vireo olivaceus",
+          "interactsWith"
+        ],
+        [
+          "Calypte anna",
+          "interactsWith"
+        ],
+        [
+          "Spinus psaltria",
+          "interactsWith"
+        ],
+        [
+          "Megascops asio",
+          "interactsWith"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Strymon melinus",
+          "interactsWith"
+        ],
+        [
+          "Papilio glaucus",
+          "interactsWith"
+        ],
+        [
+          "Danaus plexippus",
+          "interactsWith"
+        ],
+        [
+          "Polyura sempronius",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Lythraceae",
+    "accepted": "Lagerstroemia indica",
+    "gbif": 3188725,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Lagerstroemia+indica&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-064": {
+    "names": {
+      "Kannada": "Bela",
+      "English": "Indian Woodapple",
+      "Marathi": "Kapith",
+      "Sanskrit": "Kapithama",
+      "Bengali": "Kapittha",
+      "Telugu": "Kapitthhamu",
+      "Hindi": "Katabel",
+      "Assamese": "Kath-bel",
+      "Gujarati": "Kotha",
+      "Odia": "Koyito",
+      "Tamil": "Vila",
+      "Malayalam": "Vilarmaram"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Xylosandrus compactus",
+          "interactsWith"
+        ],
+        [
+          "Diaphorina citri",
+          "pathogenOf"
+        ],
+        [
+          "Aleurodicus dispersus",
+          "pathogenOf"
+        ],
+        [
+          "Aphis citricidus",
+          "pathogenOf"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Papilio demoleus",
+          "interactsWith"
+        ],
+        [
+          "Papilio polytes",
+          "interactsWith"
+        ],
+        [
+          "Chilades lajus",
+          "interactsWith"
+        ],
+        [
+          "Papilio ambrax",
+          "hasHost"
+        ]
+      ]
+    },
+    "family": "Rutaceae",
+    "accepted": "Limonia acidissima",
+    "gbif": 5421342,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Limonia+acidissima&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-065": {
+    "names": {
+      "Kannada": "Bakula",
+      "English": "Ceylon Ironwood",
+      "Hindi": "Khir",
+      "Gujarati": "Khirni",
+      "Bengali": "Krikhiyur",
+      "Sanskrit": "Kshirini",
+      "Marathi": "Rajana",
+      "Malayalam": "Krini"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Indomyrlaea eugraphella",
+          "eats"
+        ],
+        [
+          "Ceroplastes pseudoceriferus",
+          "hasHost"
+        ],
+        [
+          "Indomyrlaea eugraphella",
+          "hasHost"
+        ]
+      ],
+      "Birds": [
+        [
+          "Pastor roseus",
+          "eats"
+        ],
+        [
+          "Spilopelia chinensis",
+          "eats"
+        ],
+        [
+          "Corvus macrorhynchos",
+          "eats"
+        ],
+        [
+          "Sturnia malabarica",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Sapotaceae",
+    "accepted": "Manilkara hexandra",
+    "gbif": 2885079,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Manilkara+hexandra&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-066": {
+    "names": {
+      "Marathi": "अळू"
+    },
+    "wildlife": {},
+    "family": "Rubiaceae",
+    "accepted": "Meyna laxiflora",
+    "gbif": 2908516,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Meyna+laxiflora&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-067": {
+    "names": {
+      "Kannada": "Baaglu",
+      "Marathi": "Bacul",
+      "Bengali": "Bakul",
+      "Gujarati": "Barsoli",
+      "English": "Bulletwood",
+      "Tamil": "Magadam",
+      "Hindi": "Maulsari",
+      "Malayalam": "Bakulam"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Parectopa grisella",
+          "hasHost"
+        ],
+        [
+          "Acrocercops euthycolona",
+          "hasHost"
+        ]
+      ]
+    },
+    "family": "Sapotaceae",
+    "accepted": "Mimusops elengi",
+    "gbif": 2883768,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Mimusops+elengi&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-068": {
+    "names": {
+      "English": "French mulberry"
+    },
+    "wildlife": {
+      "Butterflies": [
+        [
+          "Heliconius charithonia",
+          "interactsWith"
+        ],
+        [
+          "Rathinda amor",
+          "eats"
+        ],
+        [
+          "Pachliopta hector",
+          "eats"
+        ],
+        [
+          "Heliconius charithonia churchi",
+          "eats"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Musca domestica",
+          "interactsWith"
+        ],
+        [
+          "Macroglossum sitiene",
+          "interactsWith"
+        ],
+        [
+          "Ampulex compressa",
+          "interactsWith"
+        ],
+        [
+          "Kallitaxila crini",
+          "interactsWith"
+        ]
+      ],
+      "Birds": [
+        [
+          "Pycnonotus cafer",
+          "interactsWith"
+        ],
+        [
+          "Setophaga tigrina",
+          "eats"
+        ],
+        [
+          "Penelope purpurascens",
+          "eats"
+        ],
+        [
+          "Melanerpes pucherani",
+          "eats"
+        ]
+      ],
+      "Bees": [
+        [
+          "Hylaeus difficilis",
+          "interactsWith"
+        ],
+        [
+          "Apis mellifera",
+          "interactsWith"
+        ],
+        [
+          "Xylocopa sonorina",
+          "interactsWith"
+        ],
+        [
+          "Euglossa dilemma",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Rubiaceae",
+    "accepted": "Morinda citrifolia",
+    "gbif": 5339879,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Morinda+citrifolia&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-069": {
+    "names": {
+      "English": "Ben oil tree",
+      "Punjabi": "Sohanjna",
+      "Hindi": "murungai",
+      "Sanskrit": "शिग्रुः",
+      "Marathi": "शेवगा",
+      "Assamese": "সজনা",
+      "Bengali": "সজনে",
+      "Gujarati": "સેંજણું",
+      "Odia": "ସେଜନା",
+      "Tamil": "முருங்கை",
+      "Telugu": "మునగ చెట్టు",
+      "Kannada": "ನುಗ್ಗೆಕಾಯಿ ಮರ",
+      "Malayalam": "മുരിങ്ങ"
+    },
+    "wildlife": {
+      "Birds": [
+        [
+          "Pycnonotus cafer",
+          "interactsWith"
+        ],
+        [
+          "Cinnyris asiaticus",
+          "interactsWith"
+        ],
+        [
+          "Saltator grandis",
+          "interactsWith"
+        ],
+        [
+          "Lonchura punctulata",
+          "eats"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Glutophrissa drusilla tenuis",
+          "interactsWith"
+        ],
+        [
+          "Tirumala limniace",
+          "interactsWith"
+        ],
+        [
+          "Glutophrissa drusilla",
+          "interactsWith"
+        ],
+        [
+          "Catopsilia pyranthe",
+          "eats"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Noorda blitealis",
+          "interactsWith"
+        ],
+        [
+          "Aleurodicus dispersus",
+          "pathogenOf"
+        ],
+        [
+          "Eupterote hibisci",
+          "eats"
+        ],
+        [
+          "Streblote siva",
+          "eats"
+        ]
+      ],
+      "Bees": [
+        [
+          "Xylocopa fenestrata",
+          "eats"
+        ],
+        [
+          "Xylocopa sonorina",
+          "eats"
+        ],
+        [
+          "Apis dorsata",
+          "eats"
+        ],
+        [
+          "Bombus pensylvanicus",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Moringaceae",
+    "accepted": "Moringa oleifera",
+    "gbif": 3054181,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Moringa+oleifera&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-070": {
+    "names": {
+      "English": "Asian Mulberry"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Micrutalis calva",
+          "interactsWith"
+        ],
+        [
+          "Rhopalosiphum oxyacanthae",
+          "interactsWith"
+        ],
+        [
+          "Ceruraphis viburnicola",
+          "interactsWith"
+        ],
+        [
+          "Aphis sambuci",
+          "interactsWith"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Polygonia c-album",
+          "interactsWith"
+        ],
+        [
+          "Libythea celtis",
+          "visitsFlowersOf"
+        ]
+      ],
+      "Birds": [
+        [
+          "Bombycilla cedrorum",
+          "interactsWith"
+        ],
+        [
+          "Sylvia borin",
+          "eats"
+        ],
+        [
+          "Turdus viscivorus",
+          "eats"
+        ],
+        [
+          "Turdus torquatus",
+          "eats"
+        ]
+      ],
+      "Bees": [
+        [
+          "Apis mellifera",
+          "eats"
+        ],
+        [
+          "Xylocopa virginica virginica",
+          "visitsFlowersOf"
+        ]
+      ]
+    },
+    "family": "Moraceae",
+    "accepted": "Morus alba",
+    "gbif": 5361889,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Morus+alba&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-071": {
+    "names": {
+      "English": "Jamaica cherry"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Idioporus affinis",
+          "interactsWith"
+        ],
+        [
+          "Calyptra minuticornis",
+          "interactsWith"
+        ],
+        [
+          "Bactrocera dorsalis",
+          "pathogenOf"
+        ],
+        [
+          "Xylosandrus compactus",
+          "pathogenOf"
+        ]
+      ],
+      "Bees": [
+        [
+          "Partamona peckolti",
+          "interactsWith"
+        ],
+        [
+          "Augochlorini",
+          "interactsWith"
+        ],
+        [
+          "Trigona corvina",
+          "interactsWith"
+        ],
+        [
+          "Partamona",
+          "interactsWith"
+        ]
+      ],
+      "Birds": [
+        [
+          "Psittacula krameri",
+          "interactsWith"
+        ],
+        [
+          "Ramphocelus carbo",
+          "eats"
+        ],
+        [
+          "Turdus amaurochalinus",
+          "eats"
+        ],
+        [
+          "Empidonomus varius",
+          "eats"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Jamides bochus",
+          "eats"
+        ],
+        [
+          "Graphium nomius",
+          "eats"
+        ],
+        [
+          "Prosotas dubiosa",
+          "eats"
+        ],
+        [
+          "Castalius rosimon",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Muntingiaceae",
+    "accepted": "Muntingia calabura",
+    "gbif": 3152036,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Muntingia+calabura&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-072": {
+    "names": {
+      "English": "Curryleaftree"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Pinnaspis strachani",
+          "interactsWith"
+        ],
+        [
+          "Pteromalus puparum",
+          "interactsWith"
+        ],
+        [
+          "Umairia laiba",
+          "interactsWith"
+        ],
+        [
+          "Umairia chidambaramensis",
+          "interactsWith"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Papilio ambrax",
+          "eats"
+        ],
+        [
+          "Papilio aegeus",
+          "eats"
+        ],
+        [
+          "Papilio fuscus",
+          "eats"
+        ],
+        [
+          "Papilio demoleus",
+          "eats"
+        ]
+      ],
+      "Bees": [
+        [
+          "Xylocopa virginica",
+          "interactsWith"
+        ],
+        [
+          "Euaspis carbonaria",
+          "eats"
+        ],
+        [
+          "Apis florea",
+          "eats"
+        ],
+        [
+          "Apis cerana",
+          "eats"
+        ]
+      ],
+      "Birds": [
+        [
+          "Eudynamys scolopaceus",
+          "interactsWith"
+        ],
+        [
+          "Chlamydera nuchalis",
+          "eats"
+        ],
+        [
+          "Stomiopera flava",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Rutaceae",
+    "accepted": "Murraya koenigii",
+    "gbif": 5421333,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Murraya+koenigii&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-073": {
+    "names": {
+      "English": "Coral jasmine",
+      "Bengali": "Shiuli",
+      "Hindi": "पारिजात",
+      "Sanskrit": "पारिजातः",
+      "Marathi": "पारिजातक",
+      "Gujarati": "હારશિંગાર",
+      "Tamil": "பவிழ மல்லி",
+      "Telugu": "పారిజాతం",
+      "Kannada": "ಪಾರಿಜಾತ"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Psilogramma increta",
+          "interactsWith"
+        ],
+        [
+          "Psilogramma vates",
+          "interactsWith"
+        ],
+        [
+          "Daphnis nerii",
+          "interactsWith"
+        ],
+        [
+          "Acherontia lachesis",
+          "interactsWith"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Cepora nerissa",
+          "eats"
+        ],
+        [
+          "Euploea sylvester",
+          "eats"
+        ],
+        [
+          "Parantica aglea",
+          "eats"
+        ],
+        [
+          "Catopsilia pomona",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Oleaceae",
+    "accepted": "Nyctanthes arbor-tristis",
+    "gbif": 3683008,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Nyctanthes+arbor-tristis&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-074": {
+    "names": {
+      "English": "Indian pavetta",
+      "Hindi": "kankara"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Cephonodes hylas",
+          "interactsWith"
+        ],
+        [
+          "Lygropia distorta",
+          "eats"
+        ],
+        [
+          "Cephonodes hylas",
+          "eats"
+        ],
+        [
+          "Lygropia distorta",
+          "hasHost"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Papilio polymnestor",
+          "eats"
+        ],
+        [
+          "Athyma selenophora",
+          "eats"
+        ],
+        [
+          "Papilio demoleus",
+          "eats"
+        ],
+        [
+          "Leptosia nina",
+          "eats"
+        ]
+      ],
+      "Birds": [
+        [
+          "Acridotheres tristis",
+          "eats"
+        ],
+        [
+          "Turdoides striata",
+          "eats"
+        ],
+        [
+          "Treron bicinctus",
+          "eats"
+        ],
+        [
+          "Spilopelia chinensis",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Rubiaceae",
+    "accepted": "Pavetta indica",
+    "gbif": 2924801,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Pavetta+indica&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-075": {
+    "names": {
+      "English": "Indian-gooseberry"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Eretmocerus adustiscutum",
+          "interactsWith"
+        ],
+        [
+          "Pheidole fervens",
+          "interactsWith"
+        ],
+        [
+          "Technomyrmex albipes",
+          "interactsWith"
+        ],
+        [
+          "Bactrocera ochrosiae",
+          "interactsWith"
+        ]
+      ]
+    },
+    "family": "Phyllanthaceae",
+    "accepted": "Phyllanthus acidus",
+    "gbif": 5381567,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Phyllanthus+acidus&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-076": {
+    "names": {
+      "English": "Emblic",
+      "Sanskrit": "Amla"
+    },
+    "wildlife": {
+      "Butterflies": [
+        [
+          "Rapala manea",
+          "interactsWith"
+        ],
+        [
+          "Deudorix isocrates",
+          "hasHost"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Paraleyrodes minei",
+          "pathogenOf"
+        ],
+        [
+          "Bactrocera dorsalis",
+          "pathogenOf"
+        ],
+        [
+          "Thrips palmi",
+          "pathogenOf"
+        ],
+        [
+          "Maxates dissimulata",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Phyllanthaceae",
+    "accepted": "Phyllanthus emblica",
+    "gbif": 5381660,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Phyllanthus+emblica&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-077": {
+    "names": {
+      "English": "cemetery-tree"
+    },
+    "wildlife": {},
+    "family": "Annonaceae",
+    "accepted": "Polyalthia longifolia",
+    "gbif": 3156422,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Polyalthia+longifolia&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-078": {
+    "names": {},
+    "wildlife": {},
+    "family": "Annonaceae",
+    "accepted": "Polyalthia fragrans",
+    "gbif": 3156445,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Polyalthia+fragrans&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-079": {
+    "names": {
+      "English": "Indian beech tree",
+      "Marathi": "करंज",
+      "Gujarati": "કણજી",
+      "Tamil": "புங்கை",
+      "Kannada": "ಹೊಂಗೆ ಮರ"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Cheiloneurus basiri",
+          "interactsWith"
+        ],
+        [
+          "Bemisia pongamiae",
+          "interactsWith"
+        ],
+        [
+          "Trichogramma japonicum",
+          "interactsWith"
+        ],
+        [
+          "Oecophylla smaragdina",
+          "interactsWith"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Jamides celeno celeno",
+          "interactsWith"
+        ],
+        [
+          "Polygonus leo",
+          "interactsWith"
+        ],
+        [
+          "Jamides bochus",
+          "interactsWith"
+        ],
+        [
+          "Leptotes plinius",
+          "interactsWith"
+        ]
+      ],
+      "Birds": [
+        [
+          "Psittacula krameri",
+          "interactsWith"
+        ],
+        [
+          "Pycnonotus jocosus",
+          "interactsWith"
+        ],
+        [
+          "Corvus splendens",
+          "interactsWith"
+        ],
+        [
+          "Corvus macrorhynchos",
+          "interactsWith"
+        ]
+      ],
+      "Bees": [
+        [
+          "Nomia elliotii",
+          "eats"
+        ],
+        [
+          "Apis cerana",
+          "eats"
+        ],
+        [
+          "Nomia westwoodi",
+          "eats"
+        ],
+        [
+          "Xylocopa ruficornis",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Fabaceae",
+    "accepted": "Pongamia pinnata",
+    "gbif": 2965911,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Pongamia+pinnata&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-080": {
+    "names": {
+      "English": "Guava",
+      "Hindi": "amrood"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Bactrocera dorsalis",
+          "interactsWith"
+        ],
+        [
+          "Abgrallaspis cyanophylli",
+          "interactsWith"
+        ],
+        [
+          "Hemiberlesia rapax",
+          "interactsWith"
+        ],
+        [
+          "Hemiberlesia lataniae",
+          "interactsWith"
+        ]
+      ],
+      "Bees": [
+        [
+          "Apis mellifera",
+          "interactsWith"
+        ],
+        [
+          "Bombus pauloensis",
+          "interactsWith"
+        ],
+        [
+          "Austronomia sicheli",
+          "interactsWith"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Euthalia aconthea",
+          "interactsWith"
+        ],
+        [
+          "Pyrrhopyge pelota",
+          "interactsWith"
+        ],
+        [
+          "Deudorix isocrates",
+          "interactsWith"
+        ],
+        [
+          "Spalgis epius",
+          "interactsWith"
+        ]
+      ],
+      "Birds": [
+        [
+          "Corthylio calendula",
+          "interactsWith"
+        ],
+        [
+          "Psittacara chloropterus",
+          "interactsWith"
+        ],
+        [
+          "Passer montanus",
+          "interactsWith"
+        ],
+        [
+          "Zosterops lateralis lateralis",
+          "interactsWith"
+        ]
+      ]
+    },
+    "family": "Myrtaceae",
+    "accepted": "Psidium guajava",
+    "gbif": 5420380,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Psidium+guajava&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-081": {
+    "names": {
+      "Marathi": "पुत्रंजीव"
+    },
+    "wildlife": {
+      "Butterflies": [
+        [
+          "Appias indra",
+          "interactsWith"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Brachymeria lasus",
+          "interactsWith"
+        ],
+        [
+          "Bactrocera zonata",
+          "pathogenOf"
+        ],
+        [
+          "Phyllocnistis argothea",
+          "eats"
+        ],
+        [
+          "Brachymeria lasus",
+          "parasiteOf"
+        ]
+      ],
+      "Birds": [
+        [
+          "Eudynamys scolopaceus",
+          "visitsFlowersOf"
+        ]
+      ]
+    },
+    "family": "Putranjivaceae",
+    "accepted": "Putranjiva roxburghii",
+    "gbif": 3076079,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Putranjiva+roxburghii&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-082": {
+    "names": {
+      "English": "East Indian Sandalwood",
+      "Hindi": "chandan",
+      "Marathi": "चंदन"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Anagyrus mirzai",
+          "interactsWith"
+        ],
+        [
+          "Aonidiella orientalis",
+          "interactsWith"
+        ],
+        [
+          "Chrysomphalus aonidum",
+          "interactsWith"
+        ],
+        [
+          "Fiorinia fioriniae",
+          "interactsWith"
+        ]
+      ],
+      "Birds": [
+        [
+          "Saxicola maurus",
+          "interactsWith"
+        ],
+        [
+          "Pycnonotus xantholaemus",
+          "eats"
+        ],
+        [
+          "Dicaeum erythrorhynchos",
+          "eats"
+        ],
+        [
+          "Eudynamys scolopaceus",
+          "eats"
+        ]
+      ],
+      "Bees": [
+        [
+          "Apis dorsata",
+          "interactsWith"
+        ],
+        [
+          "Apis dorsata",
+          "eats"
+        ],
+        [
+          "Apis cerana",
+          "eats"
+        ],
+        [
+          "Apis florea",
+          "eats"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Pseudozizeeria maha",
+          "eats"
+        ],
+        [
+          "Deudorix isocrates",
+          "eats"
+        ],
+        [
+          "Junonia almana",
+          "eats"
+        ],
+        [
+          "Pantoporia hordonia",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Santalaceae",
+    "accepted": "Santalum album",
+    "gbif": 2889785,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Santalum+album&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-083": {
+    "names": {},
+    "wildlife": {
+      "Butterflies": [
+        [
+          "Euploea core",
+          "eats"
+        ],
+        [
+          "Tirumala limniace",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Sapindaceae",
+    "accepted": "Sapindus emarginatus",
+    "gbif": 8086757,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Sapindus+emarginatus&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-084": {
+    "names": {
+      "English": "Ashoka",
+      "Hindi": "Sita Ashok",
+      "Sanskrit": "azoka",
+      "Marathi": "अशोक",
+      "Assamese": "অশোক",
+      "Gujarati": "અશોક",
+      "Tamil": "அசோகம்",
+      "Telugu": "అశోకము"
+    },
+    "wildlife": {
+      "Butterflies": [
+        [
+          "Luthrodes pandava",
+          "interactsWith"
+        ],
+        [
+          "Graphium agamemnon",
+          "interactsWith"
+        ],
+        [
+          "Jamides bochus",
+          "interactsWith"
+        ],
+        [
+          "Rathinda amor",
+          "interactsWith"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Agrioglypta itysalis",
+          "eats"
+        ],
+        [
+          "Erygia spissa",
+          "eats"
+        ],
+        [
+          "Endocrossis flavibasalis",
+          "eats"
+        ],
+        [
+          "Glyphodes bivitralis",
+          "eats"
+        ]
+      ],
+      "Bees": [
+        [
+          "Apis cerana",
+          "eats"
+        ],
+        [
+          "Apis cerana",
+          "visitsFlowersOf"
+        ]
+      ],
+      "Birds": [
+        [
+          "Cinnyris asiaticus",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Fabaceae",
+    "accepted": "Saraca asoca",
+    "gbif": 7458904,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Saraca+asoca&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-085": {
+    "names": {
+      "English": "bitter ash"
+    },
+    "wildlife": {},
+    "family": "Simaroubaceae",
+    "accepted": "Simarouba glauca",
+    "gbif": 3190669,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Simarouba+glauca&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-086": {
+    "names": {
+      "Sanskrit": "Aamrataka",
+      "Tamil": "Mambulichi",
+      "English": "amberella",
+      "Marathi": "अंबाडा",
+      "Hindi": "आमड़ा",
+      "Malayalam": "Kattambazham"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Encyrtus albidus",
+          "interactsWith"
+        ],
+        [
+          "Bactrocera kandiensis",
+          "pathogenOf"
+        ],
+        [
+          "Pseudaulacaspis pentagona",
+          "pathogenOf"
+        ],
+        [
+          "Bactrocera dorsalis",
+          "pathogenOf"
+        ]
+      ]
+    },
+    "family": "Anacardiaceae",
+    "accepted": "Spondias pinnata",
+    "gbif": 3661030,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Spondias+pinnata&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-087": {
+    "names": {
+      "English": "Fire-flame bush",
+      "Marathi": "धायटी"
+    },
+    "wildlife": {
+      "Butterflies": [
+        [
+          "Tajuria jehana",
+          "eats"
+        ]
+      ],
+      "Birds": [
+        [
+          "Chrysomma sinense",
+          "eats"
+        ],
+        [
+          "Cinnyris asiaticus",
+          "eats"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Strepsicrates rhothia",
+          "hasHost"
+        ],
+        [
+          "Selepa celtis",
+          "hasHost"
+        ],
+        [
+          "Kunugia latipennis",
+          "hasHost"
+        ]
+      ]
+    },
+    "family": "Lythraceae",
+    "accepted": "Woodfordia fruticosa",
+    "gbif": 5635525,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Woodfordia+fruticosa&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-088": {
+    "names": {
+      "English": "Jaundice curative tree",
+      "Tamil": "Vetpalai",
+      "Marathi": "काळा कुडा",
+      "Malayalam": "Aiyappala"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Xylosandrus crassiusculus",
+          "pathogenOf"
+        ],
+        [
+          "Pygospila tyres",
+          "eats"
+        ],
+        [
+          "Lygropia obrinusalis",
+          "eats"
+        ],
+        [
+          "Delta conoideum",
+          "pollinates"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Tirumala limniace",
+          "eats"
+        ],
+        [
+          "Tirumala limniace exoticus",
+          "eats"
+        ],
+        [
+          "Graphium nomius",
+          "eats"
+        ],
+        [
+          "Pachliopta hector",
+          "eats"
+        ]
+      ],
+      "Bees": [
+        [
+          "Xylocopa tenuiscapa",
+          "eats"
+        ],
+        [
+          "Apis cerana",
+          "eats"
+        ],
+        [
+          "Apis dorsata",
+          "eats"
+        ],
+        [
+          "Tetragonula iridipennis",
+          "pollinates"
+        ]
+      ],
+      "Birds": [
+        [
+          "Aethopyga vigorsii",
+          "visitsFlowersOf"
+        ]
+      ]
+    },
+    "family": "Apocynaceae",
+    "accepted": "Wrightia tinctoria",
+    "gbif": 5536686,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Wrightia+tinctoria&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-089": {
+    "names": {
+      "English": "Buffalo Thorn",
+      "Hindi": "ber",
+      "Marathi": "बोर",
+      "Tamil": "இலந்தை"
+    },
+    "wildlife": {},
+    "family": "Rhamnaceae",
+    "accepted": "Ziziphus mauritiana",
+    "gbif": 3039424,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Ziziphus+mauritiana&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-090": {
+    "names": {
+      "English": "Wrinkled Jujube",
+      "Marathi": "तोरण"
+    },
+    "wildlife": {
+      "Butterflies": [
+        [
+          "Castalius rosimon",
+          "interactsWith"
+        ],
+        [
+          "Caleta decidia",
+          "interactsWith"
+        ],
+        [
+          "Rapala varuna",
+          "eats"
+        ],
+        [
+          "Caleta roxus",
+          "eats"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Paratrechina longicornis",
+          "interactsWith"
+        ],
+        [
+          "Margarodes vitis",
+          "pathogenOf"
+        ],
+        [
+          "Carposina sasakii",
+          "pathogenOf"
+        ],
+        [
+          "Pseudaulacaspis pentagona",
+          "pathogenOf"
+        ]
+      ]
+    },
+    "family": "Rhamnaceae",
+    "accepted": "Ziziphus rugosa",
+    "gbif": 7273665,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Ziziphus+rugosa&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-091": {
+    "names": {
+      "Tamil": "Baga",
+      "English": "Black Cutch",
+      "Hindi": "Cachu",
+      "Kannada": "Kaachu",
+      "Sanskrit": "Khadir",
+      "Bengali": "Khayer",
+      "Assamese": "Kher",
+      "Malayalam": "കരിങ്ങാലി",
+      "Gujarati": "Kher"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Huechys sanguinea",
+          "eats"
+        ],
+        [
+          "Episteme adulatrix",
+          "eats"
+        ],
+        [
+          "Cigaritis ictis",
+          "eats"
+        ],
+        [
+          "Phimenes flavopictus",
+          "visitsFlowersOf"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Rapala manea",
+          "eats"
+        ],
+        [
+          "Junonia lemonias",
+          "eats"
+        ],
+        [
+          "Ixias marianne",
+          "eats"
+        ],
+        [
+          "Delias eucharis",
+          "eats"
+        ]
+      ],
+      "Bees": [
+        [
+          "Apis florea",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Fabaceae",
+    "accepted": "Senegalia catechu",
+    "gbif": 3796190,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Senegalia+catechu&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-092": {
+    "names": {
+      "English": "Arabic Gumtree",
+      "Tamil": "karuvelum",
+      "Sanskrit": "कृष्णखदिरवृक्षः",
+      "Marathi": "गावठी बाभूळ",
+      "Hindi": "बबूल",
+      "Bengali": "বাবলা",
+      "Punjabi": "ਕਿੱਕਰ",
+      "Gujarati": "દેશી બાવળ",
+      "Telugu": "తుమ్మ చెట్టు",
+      "Kannada": "ಕರಿಜಾಲಿ"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Cheiloneurus kerrichi",
+          "interactsWith"
+        ],
+        [
+          "Trichogramma chilonis",
+          "interactsWith"
+        ],
+        [
+          "Trichogramma japonicum",
+          "interactsWith"
+        ],
+        [
+          "Proleurocerus fulgoridis",
+          "interactsWith"
+        ]
+      ],
+      "Birds": [
+        [
+          "Pastor roseus",
+          "interactsWith"
+        ],
+        [
+          "Struthio camelus",
+          "eats"
+        ],
+        [
+          "Struthio camelus",
+          "vectorOf"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Chilades parrhasius",
+          "interactsWith"
+        ],
+        [
+          "Acraea terpsicore",
+          "eats"
+        ],
+        [
+          "Tirumala septentrionis",
+          "eats"
+        ],
+        [
+          "Azanus mirza",
+          "hasHost"
+        ]
+      ],
+      "Bees": [
+        [
+          "Unknown",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Fabaceae",
+    "accepted": "Vachellia nilotica",
+    "gbif": 3974744,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Vachellia+nilotica&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-093": {
+    "names": {
+      "English": "High Ailanthus",
+      "Marathi": "महारुख",
+      "Gujarati": "અરડૂસો"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Brachymeria atteviae",
+          "interactsWith"
+        ],
+        [
+          "Atteva niveigutta",
+          "eats"
+        ],
+        [
+          "Streblote igniflua",
+          "eats"
+        ],
+        [
+          "Atteva fabriciella",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Simaroubaceae",
+    "accepted": "Ailanthus excelsa",
+    "gbif": 3709036,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Ailanthus+excelsa&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-094": {
+    "names": {
+      "English": "Krishna Siris",
+      "Marathi": "काळा शिरीष",
+      "Malayalam": "വരച്ചി"
+    },
+    "wildlife": {
+      "Butterflies": [
+        [
+          "Eurema blanda",
+          "interactsWith"
+        ],
+        [
+          "Catopsilia pomona",
+          "eats"
+        ],
+        [
+          "Delias eucharis",
+          "eats"
+        ],
+        [
+          "Colotis etrida",
+          "eats"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Anoplophora chinensis",
+          "pathogenOf"
+        ],
+        [
+          "Cnestus mutilatus",
+          "pathogenOf"
+        ],
+        [
+          "Anoplophora glabripennis",
+          "pathogenOf"
+        ],
+        [
+          "Euwallacea perbrevis",
+          "pathogenOf"
+        ]
+      ]
+    },
+    "family": "Fabaceae",
+    "accepted": "Albizia amara",
+    "gbif": 2973271,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Albizia+amara&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-095": {
+    "names": {
+      "English": "Acacia-tree",
+      "Kannada": "Baage",
+      "Assamese": "Kothiya-koroi",
+      "Hindi": "Siris",
+      "Tamil": "Vaagai",
+      "Marathi": "शिरीष",
+      "Punjabi": "ਸ਼ਰੀਂਹ",
+      "Malayalam": "Vaka"
+    },
+    "wildlife": {
+      "Butterflies": [
+        [
+          "Eurema",
+          "interactsWith"
+        ],
+        [
+          "Delias eucharis",
+          "interactsWith"
+        ],
+        [
+          "Eurema blanda",
+          "interactsWith"
+        ],
+        [
+          "Eurema hecabe hecabe",
+          "interactsWith"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Hemiberlesia lataniae",
+          "interactsWith"
+        ],
+        [
+          "Aleurodicus pulvinatus",
+          "interactsWith"
+        ],
+        [
+          "Tamarixia radiata",
+          "interactsWith"
+        ],
+        [
+          "Dinarmus altifrons",
+          "interactsWith"
+        ]
+      ],
+      "Birds": [
+        [
+          "Psittacula eupatria",
+          "eats"
+        ],
+        [
+          "Orthorhyncus cristatus",
+          "visitsFlowersOf"
+        ]
+      ]
+    },
+    "family": "Fabaceae",
+    "accepted": "Albizia lebbeck",
+    "gbif": 2973215,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Albizia+lebbeck&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-096": {
+    "names": {
+      "English": "Black Siris",
+      "Marathi": "चिंचवा",
+      "Tamil": "கருவாகை",
+      "Telugu": "చిండుగ",
+      "Kannada": "ಬಿಳಿವಾರ",
+      "Malayalam": "പുളിവാക"
+    },
+    "wildlife": {
+      "Butterflies": [
+        [
+          "Surendra quercetorum",
+          "interactsWith"
+        ],
+        [
+          "Eurema blanda",
+          "eats"
+        ],
+        [
+          "Surendra quercetorum",
+          "eats"
+        ],
+        [
+          "Eurema blanda",
+          "hasHost"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Euwallacea perbrevis",
+          "pathogenOf"
+        ],
+        [
+          "Anoplophora chinensis",
+          "pathogenOf"
+        ],
+        [
+          "Cnestus mutilatus",
+          "pathogenOf"
+        ],
+        [
+          "Anoplophora glabripennis",
+          "pathogenOf"
+        ]
+      ]
+    },
+    "family": "Fabaceae",
+    "accepted": "Albizia odoratissima",
+    "gbif": 2973031,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Albizia+odoratissima&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-097": {
+    "names": {
+      "English": "Blackboard Tree",
+      "Sanskrit": "saptaparna",
+      "Hindi": "चितवन",
+      "Marathi": "सातवीण",
+      "Bengali": "ছাতিম গাছ",
+      "Tamil": "ஏகாளி மரம்",
+      "Telugu": "ఏడాకుల చెట్టు",
+      "Malayalam": "ഏഴിലംപാല"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Daphnis nerii",
+          "interactsWith"
+        ],
+        [
+          "Pseudophacopteron tuberculatum",
+          "interactsWith"
+        ],
+        [
+          "Lymantria mathura",
+          "pathogenOf"
+        ],
+        [
+          "Aphaena farinosa",
+          "eats"
+        ]
+      ],
+      "Birds": [
+        [
+          "Rhipidura albogularis",
+          "interactsWith"
+        ],
+        [
+          "Psilopogon haemacephalus",
+          "interactsWith"
+        ],
+        [
+          "Cinnyris asiaticus",
+          "eats"
+        ],
+        [
+          "Arachnothera chrysogenys chrysogenys",
+          "eats"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Pieris canidia",
+          "eats"
+        ],
+        [
+          "Eurema hecabe",
+          "eats"
+        ],
+        [
+          "Eurema blanda",
+          "eats"
+        ],
+        [
+          "Graphium doson",
+          "eats"
+        ]
+      ],
+      "Bees": [
+        [
+          "Apis dorsata",
+          "eats"
+        ],
+        [
+          "Apis florea",
+          "pollinates"
+        ]
+      ]
+    },
+    "family": "Apocynaceae",
+    "accepted": "Alstonia scholaris",
+    "gbif": 5414410,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Alstonia+scholaris&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-098": {
+    "names": {
+      "Hindi": "Balnimb",
+      "English": "Indian lilac",
+      "Kannada": "Kahi-beyu",
+      "Gujarati": "Limdo",
+      "Marathi": "Nimb",
+      "Bengali": "Nimgach",
+      "Sanskrit": "निम्बः",
+      "Assamese": "নিম",
+      "Punjabi": "ਨਿੰਮ",
+      "Odia": "ନିମ୍ବ",
+      "Tamil": "வேம்பு",
+      "Telugu": "వేప చెట్టు",
+      "Malayalam": "Aryaveppu"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Pinnaspis strachani",
+          "interactsWith"
+        ],
+        [
+          "Aleurocanthus woglumi",
+          "interactsWith"
+        ],
+        [
+          "Homalotylus indicus",
+          "interactsWith"
+        ],
+        [
+          "Ufens",
+          "interactsWith"
+        ]
+      ],
+      "Birds": [
+        [
+          "Alcedo atthis",
+          "interactsWith"
+        ],
+        [
+          "Halcyon smyrnensis",
+          "interactsWith"
+        ],
+        [
+          "Microcarbo niger",
+          "interactsWith"
+        ],
+        [
+          "Eudynamys scolopaceus",
+          "interactsWith"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Papilio polytes",
+          "interactsWith"
+        ],
+        [
+          "Curetis thetis",
+          "interactsWith"
+        ],
+        [
+          "Tirumala limniace",
+          "eats"
+        ],
+        [
+          "Cepora nerissa",
+          "eats"
+        ]
+      ],
+      "Bees": [
+        [
+          "Apis mellifera",
+          "visits"
+        ]
+      ]
+    },
+    "family": "Meliaceae",
+    "accepted": "Azadirachta indica",
+    "gbif": 3190474,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Azadirachta+indica&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-099": {
+    "names": {
+      "English": "Apple Blossom"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Cassianeura cassiae",
+          "eats"
+        ],
+        [
+          "Cephisus siccifolia",
+          "eats"
+        ],
+        [
+          "Eumeta cervina",
+          "hasHost"
+        ],
+        [
+          "Cryptophlebia ombrodelta",
+          "hasHost"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Catopsilia pyranthe",
+          "eats"
+        ],
+        [
+          "Catopsilia pomona",
+          "eats"
+        ],
+        [
+          "Catopsilia florella",
+          "hasHost"
+        ],
+        [
+          "Catopsilia pyranthe",
+          "hasHost"
+        ]
+      ]
+    },
+    "family": "Fabaceae",
+    "accepted": "Cassia javanica",
+    "gbif": 5357125,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Cassia+javanica&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-100": {
+    "names": {
+      "English": "Bombay Blackwood",
+      "Telugu": "Iruguducheva",
+      "Hindi": "Shisham",
+      "Marathi": "शिसम"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Encarsia sundararaji",
+          "interactsWith"
+        ],
+        [
+          "Tricentrus sissoo",
+          "eats"
+        ],
+        [
+          "Ericeia inangulata",
+          "eats"
+        ],
+        [
+          "Achaea janata",
+          "eats"
+        ]
+      ],
+      "Bees": [
+        [
+          "Apis cerana",
+          "interactsWith"
+        ],
+        [
+          "Apis cerana",
+          "eats"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Lasippa viraja",
+          "eats"
+        ],
+        [
+          "Tirumala septentrionis",
+          "eats"
+        ],
+        [
+          "Delias eucharis",
+          "eats"
+        ],
+        [
+          "Catopsilia pomona pomona",
+          "hasHost"
+        ]
+      ]
+    },
+    "family": "Fabaceae",
+    "accepted": "Dalbergia latifolia",
+    "gbif": 2968662,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Dalbergia+latifolia&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-101": {
+    "names": {
+      "English": "Indian Rosewood",
+      "Hindi": "Shisham",
+      "Marathi": "शिसवी",
+      "Punjabi": "ਟਾਹਲੀ",
+      "Tamil": "சிசு மரம்",
+      "Telugu": "శిశం చెట్టు",
+      "Malayalam": "ശിംശപ"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Aphelinoidea longiclavata",
+          "interactsWith"
+        ],
+        [
+          "Andaspis hawaiiensis",
+          "interactsWith"
+        ],
+        [
+          "Hemiberlesia lataniae",
+          "interactsWith"
+        ],
+        [
+          "Myzus persicae",
+          "interactsWith"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Catopsilia pomona",
+          "eats"
+        ],
+        [
+          "Prosotas dubiosa",
+          "eats"
+        ],
+        [
+          "Charaxes solon",
+          "eats"
+        ],
+        [
+          "Pachliopta aristolochiae",
+          "eats"
+        ]
+      ],
+      "Bees": [
+        [
+          "Apis mellifera",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Fabaceae",
+    "accepted": "Dalbergia sissoo",
+    "gbif": 2968532,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Dalbergia+sissoo&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-102": {
+    "names": {
+      "English": "Flamboyan",
+      "Hindi": "Gulmohar",
+      "Marathi": "गुलमोहोर",
+      "Gujarati": "ગુલમોહર",
+      "Odia": "କୃଷ୍ଣଚୁଡା",
+      "Tamil": "மயிர்க்கொன்றை"
+    },
+    "wildlife": {
+      "Birds": [
+        [
+          "Spilopelia chinensis",
+          "interactsWith"
+        ],
+        [
+          "Mniotilta varia",
+          "interactsWith"
+        ],
+        [
+          "Setophaga ruticilla",
+          "interactsWith"
+        ],
+        [
+          "Zosterops simplex",
+          "interactsWith"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Xenomyrmex floridanus",
+          "interactsWith"
+        ],
+        [
+          "Hemiberlesia lataniae",
+          "interactsWith"
+        ],
+        [
+          "Pinnaspis strachani",
+          "interactsWith"
+        ],
+        [
+          "Beaverium sundaensis",
+          "interactsWith"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Eurema blanda arsakia",
+          "interactsWith"
+        ],
+        [
+          "Eurema blanda",
+          "interactsWith"
+        ],
+        [
+          "Anthene seltuttus",
+          "eats"
+        ],
+        [
+          "Jamides celeno",
+          "eats"
+        ]
+      ],
+      "Bees": [
+        [
+          "Apis mellifera",
+          "eats"
+        ],
+        [
+          "Xylocopa fenestrata",
+          "eats"
+        ],
+        [
+          "Megachile ianthoptera",
+          "visitsFlowersOf"
+        ],
+        [
+          "Dactylurina schmidti",
+          "visitsFlowersOf"
+        ]
+      ]
+    },
+    "family": "Fabaceae",
+    "accepted": "Delonix regia",
+    "gbif": 2956176,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Delonix+regia&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-103": {
+    "names": {
+      "Kannada": "Bandadamara",
+      "Tamil": "Gaab",
+      "Hindi": "Gaub",
+      "English": "Indian Persimmon",
+      "Assamese": "Kandu",
+      "Telugu": "Panancca",
+      "Marathi": "Tumbika",
+      "Malayalam": "പനച്ചി"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Diabrotica virgifera zeae",
+          "pathogenOf"
+        ],
+        [
+          "Pseudaulacaspis pentagona",
+          "pathogenOf"
+        ],
+        [
+          "Trichoferus campestris",
+          "pathogenOf"
+        ],
+        [
+          "Bactrocera dorsalis",
+          "pathogenOf"
+        ]
+      ]
+    },
+    "family": "Ebenaceae",
+    "accepted": "Diospyros malabarica",
+    "gbif": 7295796,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Diospyros+malabarica&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-104": {
+    "names": {
+      "Hindi": "Bistendu",
+      "English": "Bombay Ebony",
+      "Kannada": "Jagalaganti",
+      "Telugu": "Kakaulimera",
+      "Marathi": "Lohari",
+      "Bengali": "Tamal"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Diabrotica virgifera zeae",
+          "pathogenOf"
+        ],
+        [
+          "Bactrocera dorsalis",
+          "pathogenOf"
+        ],
+        [
+          "Trichoferus campestris",
+          "pathogenOf"
+        ],
+        [
+          "Pseudaulacaspis pentagona",
+          "pathogenOf"
+        ]
+      ]
+    },
+    "family": "Ebenaceae",
+    "accepted": "Diospyros montana",
+    "gbif": 4070768,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Diospyros+montana&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-105": {
+    "names": {
+      "Kannada": "Godmurki",
+      "Tamil": "Kadalatti",
+      "Marathi": "मेडशिंगी",
+      "Malayalam": "Attulottappala"
+    },
+    "wildlife": {},
+    "family": "Bignoniaceae",
+    "accepted": "Dolichandrone falcata",
+    "gbif": 4091174,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Dolichandrone+falcata&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-106": {
+    "names": {},
+    "wildlife": {
+      "Other insects": [
+        [
+          "Brachymeria excarinata",
+          "interactsWith"
+        ],
+        [
+          "Tetrastichus",
+          "interactsWith"
+        ],
+        [
+          "Euderus alcidodes",
+          "interactsWith"
+        ],
+        [
+          "Brachymeria",
+          "interactsWith"
+        ]
+      ],
+      "Birds": [
+        [
+          "Zosterops palpebrosus",
+          "interactsWith"
+        ],
+        [
+          "Poicephalus fuscicollis suahelicus",
+          "eats"
+        ],
+        [
+          "Ara macao",
+          "eats"
+        ],
+        [
+          "Zosterops japonicus",
+          "visitsFlowersOf"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Aphnaeus syama",
+          "hasHost"
+        ]
+      ]
+    },
+    "family": "Lamiaceae",
+    "accepted": "Gmelina arborea",
+    "gbif": 8247889,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Gmelina+arborea&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-107": {
+    "names": {
+      "English": "Black Poui"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Dikrella lilloi",
+          "eats"
+        ],
+        [
+          "Cystosoma saundersii",
+          "eats"
+        ],
+        [
+          "Cystosoma schmeltzi",
+          "eats"
+        ],
+        [
+          "Bracharoa mixta",
+          "hasHost"
+        ]
+      ],
+      "Bees": [
+        [
+          "Apis mellifera",
+          "pollinates"
+        ]
+      ]
+    },
+    "family": "Bignoniaceae",
+    "accepted": "Jacaranda mimosifolia",
+    "gbif": 3172499,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Jacaranda+mimosifolia&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-108": {
+    "names": {
+      "Marathi": "वारंग",
+      "Malayalam": "വീമ്പ്"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Balcha indica",
+          "interactsWith"
+        ],
+        [
+          "Balcha elegans",
+          "interactsWith"
+        ],
+        [
+          "Dysdercus cingulatus",
+          "pathogenOf"
+        ],
+        [
+          "Xanthodes intersepta",
+          "eats"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Euploea mulciber",
+          "eats"
+        ],
+        [
+          "Tajuria cippus",
+          "eats"
+        ],
+        [
+          "Deudorix isocrates",
+          "eats"
+        ],
+        [
+          "Parantica aglea",
+          "eats"
+        ]
+      ],
+      "Bees": [
+        [
+          "Apis florea",
+          "eats"
+        ],
+        [
+          "Apis cerana",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Malvaceae",
+    "accepted": "Kydia calycina",
+    "gbif": 7279431,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Kydia+calycina&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-109": {
+    "names": {
+      "Kannada": "Ajjashringi",
+      "Tamil": "Anaikkarai",
+      "Telugu": "Appriyada",
+      "Hindi": "Goonja",
+      "English": "Indian Ash",
+      "Odia": "Jia",
+      "Sanskrit": "Jingani",
+      "Gujarati": "Madhol",
+      "Marathi": "Moin",
+      "Malayalam": "Anakkaram"
+    },
+    "wildlife": {
+      "Birds": [
+        [
+          "Ardeola grayii",
+          "interactsWith"
+        ],
+        [
+          "Spilopelia senegalensis",
+          "interactsWith"
+        ],
+        [
+          "Saxicola caprata",
+          "interactsWith"
+        ],
+        [
+          "Microcarbo niger",
+          "interactsWith"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Odinadiplosis odinae",
+          "interactsWith"
+        ],
+        [
+          "Actias selene",
+          "interactsWith"
+        ],
+        [
+          "Xylosandrus crassiusculus",
+          "pathogenOf"
+        ],
+        [
+          "Phocoderma velutina",
+          "eats"
+        ]
+      ],
+      "Bees": [
+        [
+          "Apis florea",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Anacardiaceae",
+    "accepted": "Lannea coromandelica",
+    "gbif": 3661151,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Lannea+coromandelica&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-110": {
+    "names": {
+      "English": "Bolly Beech",
+      "Hindi": "কুকুরচিতা",
+      "Malayalam": "കള്ളക്കറുവ"
+    },
+    "wildlife": {},
+    "family": "Lauraceae",
+    "accepted": "Litsea glutinosa",
+    "gbif": 7304140,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Litsea+glutinosa&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-111": {
+    "names": {
+      "English": "Mahua"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Aprostocetus dehradunensis",
+          "interactsWith"
+        ],
+        [
+          "Quadrastichus manmohani",
+          "interactsWith"
+        ],
+        [
+          "Chrysonotomyia madhucae",
+          "interactsWith"
+        ],
+        [
+          "Aprostocetus madhucae",
+          "interactsWith"
+        ]
+      ]
+    },
+    "family": "Sapotaceae",
+    "accepted": "Madhuca longifolia",
+    "gbif": 2883352,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Madhuca+longifolia&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-112": {
+    "names": {
+      "English": "Am"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Mischocyttarus cubensis",
+          "interactsWith"
+        ],
+        [
+          "Euwallacea fornicatus",
+          "interactsWith"
+        ],
+        [
+          "Hypothenemus areccae",
+          "interactsWith"
+        ],
+        [
+          "Ambrosiodmus lecontei",
+          "interactsWith"
+        ]
+      ],
+      "Bees": [
+        [
+          "Megachile bicolor bicolor",
+          "interactsWith"
+        ],
+        [
+          "Apis mellifera",
+          "interactsWith"
+        ]
+      ],
+      "Birds": [
+        [
+          "Sturnia blythii",
+          "interactsWith"
+        ],
+        [
+          "Coracias benghalensis",
+          "interactsWith"
+        ],
+        [
+          "Merops orientalis",
+          "interactsWith"
+        ],
+        [
+          "Sturnia malabarica",
+          "interactsWith"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Euthalia phemius",
+          "interactsWith"
+        ],
+        [
+          "Euthalia nais",
+          "interactsWith"
+        ],
+        [
+          "Pseudolycaena marsyas",
+          "interactsWith"
+        ],
+        [
+          "Junonia iphita",
+          "interactsWith"
+        ]
+      ]
+    },
+    "family": "Anacardiaceae",
+    "accepted": "Mangifera indica",
+    "gbif": 3190638,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Mangifera+indica&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-113": {
+    "names": {
+      "English": "Bead Tree",
+      "Marathi": "बकान नीम",
+      "Sanskrit": "महानिम्बिसस्यम्",
+      "Bengali": "ঘোড়ানিম",
+      "Punjabi": "ਡੇਕ",
+      "Malayalam": "ശീമവേപ്പ്"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Neotibicen lyricen lyricen",
+          "interactsWith"
+        ],
+        [
+          "Aspidiotus nerii",
+          "interactsWith"
+        ],
+        [
+          "Deraeocoris nebulosus",
+          "interactsWith"
+        ],
+        [
+          "Hemiberlesia lataniae",
+          "interactsWith"
+        ]
+      ],
+      "Birds": [
+        [
+          "Cyanocitta cristata",
+          "interactsWith"
+        ],
+        [
+          "Pycnonotus sinensis",
+          "interactsWith"
+        ],
+        [
+          "Hypsipetes leucocephalus",
+          "interactsWith"
+        ],
+        [
+          "Amazona finschi",
+          "interactsWith"
+        ]
+      ],
+      "Bees": [
+        [
+          "Apis mellifera",
+          "eats"
+        ],
+        [
+          "Xylocopa violacea",
+          "eats"
+        ],
+        [
+          "Apis mellifera",
+          "visitsFlowersOf"
+        ],
+        [
+          "Xylocopa violacea",
+          "visitsFlowersOf"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Cressida cressida",
+          "eats"
+        ],
+        [
+          "Papilio demoleus",
+          "eats"
+        ],
+        [
+          "Danaus plexippus",
+          "eats"
+        ],
+        [
+          "Danaus plexippus",
+          "visitsFlowersOf"
+        ]
+      ]
+    },
+    "family": "Meliaceae",
+    "accepted": "Melia azedarach",
+    "gbif": 5914287,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Melia+azedarach&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-114": {
+    "names": {},
+    "wildlife": {},
+    "family": "Meliaceae",
+    "accepted": "Melia dubia",
+    "gbif": 7738086,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Melia+dubia&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-115": {
+    "names": {},
+    "wildlife": {
+      "Butterflies": [
+        [
+          "Graphium nomius",
+          "interactsWith"
+        ],
+        [
+          "Graphium agamemnon",
+          "interactsWith"
+        ],
+        [
+          "Graphium doson",
+          "interactsWith"
+        ],
+        [
+          "Graphium doson",
+          "eats"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Jocara malefica",
+          "hasHost"
+        ],
+        [
+          "Acroclita notophthalma",
+          "hasHost"
+        ]
+      ]
+    },
+    "family": "Annonaceae",
+    "accepted": "Miliusa tomentosa",
+    "gbif": 3156624,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Miliusa+tomentosa&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-116": {
+    "names": {
+      "English": "Indian Cork Tree"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Psilogramma increta",
+          "interactsWith"
+        ],
+        [
+          "Acherontia styx",
+          "interactsWith"
+        ],
+        [
+          "Acherontia lachesis",
+          "interactsWith"
+        ],
+        [
+          "Hyblaea puera",
+          "eats"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Troides minos",
+          "eats"
+        ],
+        [
+          "Hypolycaena philippus",
+          "hasHost"
+        ]
+      ]
+    },
+    "family": "Bignoniaceae",
+    "accepted": "Millingtonia hortensis",
+    "gbif": 7629955,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Millingtonia+hortensis&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-117": {
+    "names": {
+      "English": "Indian mesquite",
+      "Hindi": "jand",
+      "Sanskrit": "वह्नि",
+      "Marathi": "शमी",
+      "Gujarati": "ખીજડો",
+      "Tamil": "வன்னி (மரம்)",
+      "Malayalam": "വന്നി"
+    },
+    "wildlife": {
+      "Butterflies": [
+        [
+          "Chilades parrhasius",
+          "interactsWith"
+        ],
+        [
+          "Jamides celeno",
+          "visits"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Pediobopsis",
+          "interactsWith"
+        ],
+        [
+          "Scirtothrips citri",
+          "pathogenOf"
+        ],
+        [
+          "Phyllonorycter",
+          "eats"
+        ],
+        [
+          "Grammacephalus rahmani",
+          "eats"
+        ]
+      ],
+      "Bees": [
+        [
+          "Apis dorsata",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Fabaceae",
+    "accepted": "Prosopis cineraria",
+    "gbif": 5358521,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Prosopis+cineraria&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-118": {
+    "names": {
+      "Sanskrit": "Agarujandha",
+      "English": "Almug",
+      "Kannada": "Kempujandha",
+      "Hindi": "Lal Chandan",
+      "Gujarati": "Ratanjali",
+      "Marathi": "Ratanjan",
+      "Tamil": "Semmaram",
+      "Telugu": "Yerrachandanam",
+      "Malayalam": "Chenchandanam"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Symplana major",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Fabaceae",
+    "accepted": "Pterocarpus santalinus",
+    "gbif": 5708628,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Pterocarpus+santalinus&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-119": {
+    "names": {},
+    "wildlife": {
+      "Butterflies": [
+        [
+          "Delias eucharis",
+          "eats"
+        ],
+        [
+          "Delias eucharis",
+          "hasHost"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Paratachardina pseudolobata",
+          "hasHost"
+        ],
+        [
+          "Kerria albizziae",
+          "hasHost"
+        ],
+        [
+          "Aonidiella orientalis",
+          "hasHost"
+        ],
+        [
+          "Eucalymnatus tessellatus",
+          "hasHost"
+        ]
+      ]
+    },
+    "family": "Malvaceae",
+    "accepted": "Pterospermum acerifolium",
+    "gbif": 3669210,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Pterospermum+acerifolium&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-120": {
+    "names": {
+      "English": "East Indian kino",
+      "Hindi": "bijasal",
+      "Marathi": "बिबला",
+      "Tamil": "வேங்கை"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Balcha indica",
+          "interactsWith"
+        ],
+        [
+          "Balcha elegans",
+          "interactsWith"
+        ],
+        [
+          "Centrotypus flexuosus",
+          "eats"
+        ],
+        [
+          "Clanis bilineata",
+          "eats"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Neptis jumbah",
+          "eats"
+        ],
+        [
+          "Pachliopta hector",
+          "eats"
+        ],
+        [
+          "Hypolimnas bolina",
+          "eats"
+        ],
+        [
+          "Pachliopta aristolochiae",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Fabaceae",
+    "accepted": "Pterocarpus marsupium",
+    "gbif": 5349309,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Pterocarpus+marsupium&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-121": {
+    "names": {
+      "English": "Ceylon-oak",
+      "Hindi": "kusum"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Anastatus colemani",
+          "interactsWith"
+        ],
+        [
+          "Aprostocetus purpurea",
+          "interactsWith"
+        ],
+        [
+          "Anastatus amarus",
+          "interactsWith"
+        ],
+        [
+          "Eupelmus tachardiae",
+          "interactsWith"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Acytolepis puspa",
+          "interactsWith"
+        ],
+        [
+          "Rathinda amor",
+          "interactsWith"
+        ],
+        [
+          "Arhopala pseudocentaurus",
+          "eats"
+        ],
+        [
+          "Acytolepis puspa",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Sapindaceae",
+    "accepted": "Schleichera oleosa",
+    "gbif": 3189945,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Schleichera+oleosa&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-122": {
+    "names": {
+      "Bengali": "Sal",
+      "English": "sal tree",
+      "Hindi": "salwa",
+      "Sanskrit": "zala",
+      "Marathi": "साल"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Lakshaphagus indicus",
+          "interactsWith"
+        ],
+        [
+          "Monodontomerus obscurus",
+          "interactsWith"
+        ],
+        [
+          "Mokrzeckia orientalis",
+          "interactsWith"
+        ],
+        [
+          "Embia dobhali",
+          "interactsWith"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Arhopala amantes",
+          "eats"
+        ],
+        [
+          "Arhopala atrax",
+          "eats"
+        ],
+        [
+          "Amblypodia rama",
+          "eats"
+        ],
+        [
+          "Poritia hewitsoni",
+          "hasHost"
+        ]
+      ]
+    },
+    "family": "Dipterocarpaceae",
+    "accepted": "Shorea robusta",
+    "gbif": 3189684,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Shorea+robusta&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-123": {
+    "names": {},
+    "wildlife": {},
+    "family": "Dipterocarpaceae",
+    "accepted": "Shorea tumbuggaia",
+    "gbif": 4096582,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Shorea+tumbuggaia&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-124": {
+    "names": {
+      "English": "African Flame Tree",
+      "Marathi": "आफ्रिकन ट्युलीप ट्री",
+      "Bengali": "রুদ্রপলাশ",
+      "Malayalam": "സ്കൂട്ട്മരം"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Metaleurodicus bahiensis",
+          "interactsWith"
+        ],
+        [
+          "Gonatocerus ashmeadi",
+          "interactsWith"
+        ],
+        [
+          "Encarsia hispida",
+          "interactsWith"
+        ],
+        [
+          "Icerya seychellarum",
+          "interactsWith"
+        ]
+      ],
+      "Birds": [
+        [
+          "Psittacula cyanocephala",
+          "interactsWith"
+        ],
+        [
+          "Eupsittula canicularis",
+          "interactsWith"
+        ],
+        [
+          "Coereba flaveola",
+          "interactsWith"
+        ],
+        [
+          "Serinus canaria",
+          "interactsWith"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Catopsilia pomona",
+          "eats"
+        ],
+        [
+          "Hypolimnas bolina",
+          "eats"
+        ],
+        [
+          "Acytolepis puspa",
+          "visitsFlowersOf"
+        ],
+        [
+          "Dione moneta poeyii",
+          "visitsFlowersOf"
+        ]
+      ],
+      "Bees": [
+        [
+          "Apis cerana",
+          "eats"
+        ],
+        [
+          "Trigona spinipes",
+          "visitsFlowersOf"
+        ],
+        [
+          "Apis mellifera",
+          "visitsFlowersOf"
+        ],
+        [
+          "Tetragonisca angustula",
+          "visits"
+        ]
+      ]
+    },
+    "family": "Bignoniaceae",
+    "accepted": "Spathodea campanulata",
+    "gbif": 3172574,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Spathodea+campanulata&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-125": {
+    "names": {
+      "English": "Ghost tree",
+      "Hindi": "Kulu",
+      "Marathi": "कहांडळ",
+      "Gujarati": "કડાયો",
+      "Tamil": "செந்தனுக்கு",
+      "Kannada": "ಕೆಂಪುದಾಳೆ",
+      "Malayalam": "തൊണ്ടി"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Pleuroptya balteata",
+          "eats"
+        ],
+        [
+          "Bocula megastigmata",
+          "eats"
+        ],
+        [
+          "Achaea janata",
+          "eats"
+        ],
+        [
+          "Oglasa separata",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Malvaceae",
+    "accepted": "Sterculia urens",
+    "gbif": 5406674,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Sterculia+urens&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-126": {
+    "names": {
+      "English": "Indian tamarind",
+      "Marathi": "चिंच",
+      "Bengali": "তেঁতুল",
+      "Telugu": "చింతచెట్టు"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Aonidiella orientalis",
+          "interactsWith"
+        ],
+        [
+          "BOLD:AAU4812",
+          "interactsWith"
+        ],
+        [
+          "Umbonia crassicornis",
+          "interactsWith"
+        ],
+        [
+          "Prochiloneurus aegyptiacus",
+          "interactsWith"
+        ]
+      ],
+      "Bees": [
+        [
+          "Amegilla antimena",
+          "interactsWith"
+        ],
+        [
+          "Megachile bicolor",
+          "eats"
+        ],
+        [
+          "Apis dorsata",
+          "pollinates"
+        ],
+        [
+          "Xylocopa fimbriata",
+          "visitsFlowersOf"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Deudorix isocrates",
+          "interactsWith"
+        ],
+        [
+          "Suastus gremius",
+          "interactsWith"
+        ],
+        [
+          "Cephrenes chrysozona",
+          "eats"
+        ],
+        [
+          "Deudorix isocrates",
+          "eats"
+        ]
+      ],
+      "Birds": [
+        [
+          "Euodice malabarica",
+          "interactsWith"
+        ],
+        [
+          "Treron calvus",
+          "eats"
+        ],
+        [
+          "Ploceus cucullatus",
+          "eats"
+        ],
+        [
+          "Pternistis afer",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Fabaceae",
+    "accepted": "Tamarindus indica",
+    "gbif": 2975768,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Tamarindus+indica&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-127": {
+    "names": {
+      "English": "Cuban pink trumpet-tree"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Xylosandrus crassiusculus",
+          "pathogenOf"
+        ],
+        [
+          "Spodoptera ornithogalli",
+          "pathogenOf"
+        ],
+        [
+          "Xyleborus perforans",
+          "pathogenOf"
+        ],
+        [
+          "Xylosandrus compactus",
+          "pathogenOf"
+        ]
+      ]
+    },
+    "family": "Bignoniaceae",
+    "accepted": "Tabebuia pallida",
+    "gbif": 3172527,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Tabebuia+pallida&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-128": {
+    "names": {
+      "English": "Bankok teak",
+      "Marathi": "साग",
+      "Hindi": "सागौन",
+      "Bengali": "সেগুন",
+      "Gujarati": "સાગ",
+      "Tamil": "தேக்கு",
+      "Telugu": "టేకు",
+      "Kannada": "ಸಾಗುವಾನಿ",
+      "Malayalam": "തേക്ക്"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Euwallacea fornicatus",
+          "interactsWith"
+        ],
+        [
+          "Hypothenemus eruditus",
+          "interactsWith"
+        ],
+        [
+          "Chlorida festiva",
+          "interactsWith"
+        ],
+        [
+          "Acherontia lachesis",
+          "interactsWith"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Badamia exclamationis",
+          "interactsWith"
+        ],
+        [
+          "Acraea consanguinea",
+          "eats"
+        ],
+        [
+          "Hamanumida daedalus",
+          "eats"
+        ],
+        [
+          "Suastus gremius",
+          "eats"
+        ]
+      ],
+      "Birds": [
+        [
+          "Tockus alboterminatus",
+          "eats"
+        ],
+        [
+          "Pternistis afer",
+          "eats"
+        ],
+        [
+          "Treron calvus",
+          "eats"
+        ],
+        [
+          "Ploceus cucullatus",
+          "eats"
+        ]
+      ],
+      "Bees": [
+        [
+          "Melipona solani",
+          "visitsFlowersOf"
+        ],
+        [
+          "Tetragona mayarum",
+          "visitsFlowersOf"
+        ],
+        [
+          "Melipona beecheii",
+          "visitsFlowersOf"
+        ],
+        [
+          "Tetragonisca angustula",
+          "visitsFlowersOf"
+        ]
+      ]
+    },
+    "family": "Lamiaceae",
+    "accepted": "Tectona grandis",
+    "gbif": 2925649,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Tectona+grandis&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-129": {
+    "names": {
+      "Odia": "Bahada",
+      "Gujarati": "Baheda",
+      "Sanskrit": "Bahuvirya",
+      "English": "Bastard Myrobalan",
+      "Assamese": "Bhoira",
+      "Marathi": "Kalidruma",
+      "Hindi": "Kalk",
+      "Tamil": "Semmaram",
+      "Telugu": "Tadi",
+      "Kannada": "Tare Mara",
+      "Punjabi": "ਬਹੇੜਾ",
+      "Bengali": "Baheda",
+      "Malayalam": "Thanni"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Antheraea paphia",
+          "interactsWith"
+        ],
+        [
+          "Bactrocera dorsalis",
+          "pathogenOf"
+        ],
+        [
+          "Lymantria mathura",
+          "pathogenOf"
+        ],
+        [
+          "Euwallacea perbrevis",
+          "pathogenOf"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Badamia exclamationis",
+          "interactsWith"
+        ],
+        [
+          "Badamia exclamationis",
+          "hasHost"
+        ],
+        [
+          "Cupitha purreea",
+          "hasHost"
+        ]
+      ]
+    },
+    "family": "Combretaceae",
+    "accepted": "Terminalia bellirica",
+    "gbif": 3189390,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Terminalia+bellirica&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-130": {
+    "names": {
+      "English": "Alman Tree",
+      "Hindi": "badam",
+      "Marathi": "खोटा बदाम",
+      "Bengali": "কাঠ বাদাম",
+      "Odia": "କାଠ ବାଦାମ",
+      "Tamil": "வாதாம் கொட்டை மரம்",
+      "Kannada": "ಇಂಗುದಿ",
+      "Malayalam": "തല്ലിമരം"
+    },
+    "wildlife": {
+      "Birds": [
+        [
+          "Ara macao",
+          "interactsWith"
+        ],
+        [
+          "Dulus dominicus",
+          "interactsWith"
+        ],
+        [
+          "Tyrannus dominicensis dominicensis",
+          "interactsWith"
+        ],
+        [
+          "Dinopium javanense",
+          "interactsWith"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Anastrus sempiternus",
+          "interactsWith"
+        ],
+        [
+          "Polythrix procerus",
+          "interactsWith"
+        ],
+        [
+          "Rekoa stagira",
+          "interactsWith"
+        ],
+        [
+          "Synargis calyce",
+          "interactsWith"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Hemiberlesia lataniae",
+          "interactsWith"
+        ],
+        [
+          "Aspidiotus destructor",
+          "interactsWith"
+        ],
+        [
+          "Brachymeria koehleri",
+          "interactsWith"
+        ],
+        [
+          "Tachinaephagus",
+          "interactsWith"
+        ]
+      ],
+      "Bees": [
+        [
+          "Palaeorhiza flavomellea",
+          "interactsWith"
+        ],
+        [
+          "Anthodioctes gualanensis",
+          "interactsWith"
+        ],
+        [
+          "Dactylurina staudingeri",
+          "interactsWith"
+        ],
+        [
+          "Apis florea",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Combretaceae",
+    "accepted": "Terminalia catappa",
+    "gbif": 3189394,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Terminalia+catappa&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-131": {
+    "names": {
+      "Sanskrit": "Abhaya",
+      "Kannada": "Alale",
+      "Tamil": "Amagola",
+      "Bengali": "Haritaki",
+      "Hindi": "Harra",
+      "Assamese": "Hilika",
+      "Gujarati": "Hirda",
+      "Odia": "Karedha",
+      "Telugu": "Karkchettu",
+      "English": "King of Medicine",
+      "Marathi": "हिरडा",
+      "Malayalam": "Kadukka"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Mestocharella indica",
+          "interactsWith"
+        ],
+        [
+          "Ceratitis capitata",
+          "pathogenOf"
+        ],
+        [
+          "Euwallacea perbrevis",
+          "pathogenOf"
+        ],
+        [
+          "Bactrocera dorsalis",
+          "pathogenOf"
+        ]
+      ]
+    },
+    "family": "Combretaceae",
+    "accepted": "Terminalia chebula",
+    "gbif": 3189388,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Terminalia+chebula&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-132": {
+    "names": {
+      "English": "Australian Redcedar",
+      "Hindi": "टुन"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Oecophylla smaragdina",
+          "interactsWith"
+        ],
+        [
+          "Kriechbaumerella destructor",
+          "interactsWith"
+        ],
+        [
+          "Torymus orientalis",
+          "interactsWith"
+        ],
+        [
+          "Eunotus obscurus",
+          "interactsWith"
+        ]
+      ]
+    },
+    "family": "Meliaceae",
+    "accepted": "Toona ciliata",
+    "gbif": 3190472,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Toona+ciliata&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-133": {
+    "names": {},
+    "wildlife": {},
+    "family": "Euphorbiaceae",
+    "accepted": "Trewia nudiflora",
+    "gbif": 8355753,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Trewia+nudiflora&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-134": {
+    "names": {
+      "English": "Jackfruit",
+      "Hindi": "kathal",
+      "Sanskrit": "panasa",
+      "Marathi": "फणस",
+      "Bengali": "কাঁঠাল",
+      "Telugu": "పనస",
+      "Malayalam": "പിലാവ്"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Klabonosa indica",
+          "interactsWith"
+        ],
+        [
+          "Pinnaspis strachani",
+          "interactsWith"
+        ],
+        [
+          "Anagyrus dactylopii",
+          "interactsWith"
+        ],
+        [
+          "Cyphonia clavata",
+          "interactsWith"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Hamadryas amphinome",
+          "interactsWith"
+        ],
+        [
+          "Marpesia chiron",
+          "eats"
+        ],
+        [
+          "Doleschallia bisaltide",
+          "eats"
+        ],
+        [
+          "Marpesia chiron",
+          "hasHost"
+        ]
+      ],
+      "Birds": [
+        [
+          "Passer domesticus",
+          "interactsWith"
+        ],
+        [
+          "Ploceus cucullatus",
+          "eats"
+        ],
+        [
+          "Treron calvus",
+          "eats"
+        ],
+        [
+          "Pternistis afer",
+          "eats"
+        ]
+      ],
+      "Bees": [
+        [
+          "Tetragonisca angustula",
+          "visitsFlowersOf"
+        ]
+      ]
+    },
+    "family": "Moraceae",
+    "accepted": "Artocarpus heterophyllus",
+    "gbif": 2984565,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Artocarpus+heterophyllus&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-135": {
+    "names": {},
+    "wildlife": {
+      "Other insects": [
+        [
+          "Lymantria mathura",
+          "pathogenOf"
+        ],
+        [
+          "Euwallacea perbrevis",
+          "pathogenOf"
+        ],
+        [
+          "Bactrocera dorsalis",
+          "pathogenOf"
+        ],
+        [
+          "Bactrocera carambolae",
+          "pathogenOf"
+        ]
+      ]
+    },
+    "family": "Moraceae",
+    "accepted": "Artocarpus lacucha",
+    "gbif": 7873234,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Artocarpus+lacucha&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-136": {
+    "names": {
+      "English": "Hijal"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Aleurocanthus spiniferus",
+          "pathogenOf"
+        ],
+        [
+          "Gesonula mundata",
+          "eats"
+        ],
+        [
+          "Acrocercops barringtoniella",
+          "eats"
+        ],
+        [
+          "Geometra flavifrontaria",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Lecythidaceae",
+    "accepted": "Barringtonia acutangula",
+    "gbif": 3082835,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Barringtonia+acutangula&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-137": {
+    "names": {
+      "English": "Indian kapok"
+    },
+    "wildlife": {
+      "Birds": [
+        [
+          "Aplonis panayensis",
+          "interactsWith"
+        ],
+        [
+          "Sturnia malabarica",
+          "interactsWith"
+        ],
+        [
+          "Hypsipetes leucocephalus",
+          "interactsWith"
+        ],
+        [
+          "Copsychus saularis",
+          "interactsWith"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Aleurolobus philippinensis",
+          "interactsWith"
+        ],
+        [
+          "Opogona sacchari",
+          "pathogenOf"
+        ],
+        [
+          "Aphis citricidus",
+          "pathogenOf"
+        ],
+        [
+          "Euwallacea fornicatus",
+          "pathogenOf"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Phaedyma shepherdi",
+          "eats"
+        ],
+        [
+          "Neptis jumbah",
+          "hasHost"
+        ],
+        [
+          "Phaedyma shepherdi",
+          "hasHost"
+        ]
+      ],
+      "Bees": [
+        [
+          "Apis dorsata",
+          "eats"
+        ],
+        [
+          "Apis cerana",
+          "visitsFlowersOf"
+        ]
+      ]
+    },
+    "family": "Malvaceae",
+    "accepted": "Bombax ceiba",
+    "gbif": 3152226,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Bombax+ceiba&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-138": {
+    "names": {
+      "Tamil": "Alai",
+      "English": "Banyan",
+      "Hindi": "Bargad",
+      "Telugu": "Peddimari",
+      "Sanskrit": "वटवृक्षः",
+      "Marathi": "वड",
+      "Assamese": "বট",
+      "Punjabi": "ਬੋਹੜ",
+      "Gujarati": "વડ"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Parasa lepida",
+          "interactsWith"
+        ],
+        [
+          "Aleurodicus floccissimus",
+          "interactsWith"
+        ],
+        [
+          "Aleuroplatus spina",
+          "interactsWith"
+        ],
+        [
+          "Erencyrtus dewitzii",
+          "interactsWith"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Iraota timoleon",
+          "interactsWith"
+        ],
+        [
+          "Euploea core core",
+          "interactsWith"
+        ],
+        [
+          "Euploea core",
+          "interactsWith"
+        ],
+        [
+          "Philiris innotatus",
+          "eats"
+        ]
+      ],
+      "Birds": [
+        [
+          "Psittacula eupatria",
+          "interactsWith"
+        ],
+        [
+          "Acridotheres tristis",
+          "interactsWith"
+        ],
+        [
+          "Acridotheres fuscus",
+          "interactsWith"
+        ],
+        [
+          "Oriolus kundoo",
+          "interactsWith"
+        ]
+      ]
+    },
+    "family": "Moraceae",
+    "accepted": "Ficus benghalensis",
+    "gbif": 5361919,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Ficus+benghalensis&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-139": {
+    "names": {
+      "English": "Ficus"
+    },
+    "wildlife": {
+      "Birds": [
+        [
+          "Eupsittula canicularis",
+          "interactsWith"
+        ],
+        [
+          "Megalaima haemacephala",
+          "eats"
+        ],
+        [
+          "Pycnonotus xanthorrhous",
+          "eats"
+        ],
+        [
+          "Hypsipetes leucocephalus",
+          "eats"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Chrysomphalus dictyospermi",
+          "interactsWith"
+        ],
+        [
+          "Abgrallaspis cyanophylli",
+          "interactsWith"
+        ],
+        [
+          "Lindingaspis floridana",
+          "interactsWith"
+        ],
+        [
+          "Hemiberlesia lataniae",
+          "interactsWith"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Heliconius charithonia",
+          "interactsWith"
+        ],
+        [
+          "Asbolis capucinus",
+          "interactsWith"
+        ],
+        [
+          "Iraota timoleon",
+          "interactsWith"
+        ],
+        [
+          "Euploea core",
+          "interactsWith"
+        ]
+      ],
+      "Bees": [
+        [
+          "Tetragonisca angustula",
+          "interactsWith"
+        ],
+        [
+          "Bombus sonorus",
+          "visitsFlowersOf"
+        ]
+      ]
+    },
+    "family": "Moraceae",
+    "accepted": "Ficus benjamina",
+    "gbif": 5361932,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Ficus+benjamina&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-140": {
+    "names": {
+      "English": "brown-woolly fig"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Micranisa pteromaloides",
+          "interactsWith"
+        ],
+        [
+          "Pseudaulacaspis pentagona",
+          "pathogenOf"
+        ],
+        [
+          "Opogona sacchari",
+          "pathogenOf"
+        ],
+        [
+          "Anoplophora chinensis",
+          "pathogenOf"
+        ]
+      ],
+      "Birds": [
+        [
+          "Alophoixus pallidus",
+          "eats"
+        ],
+        [
+          "Zosterops japonicus",
+          "eats"
+        ],
+        [
+          "Pycnonotus aurigaster",
+          "eats"
+        ],
+        [
+          "Sturnia malabarica",
+          "eats"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Euploea core core",
+          "hasHost"
+        ]
+      ]
+    },
+    "family": "Moraceae",
+    "accepted": "Ficus drupacea",
+    "gbif": 5361914,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Ficus+drupacea&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-141": {
+    "names": {
+      "English": "cluster fig"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Pauropsylla depressa",
+          "interactsWith"
+        ],
+        [
+          "Cecidomyiinae",
+          "interactsWith"
+        ],
+        [
+          "Phauda flammans",
+          "interactsWith"
+        ],
+        [
+          "Loboschiza koenigiana",
+          "interactsWith"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Iraota timoleon",
+          "interactsWith"
+        ],
+        [
+          "Danaus chrysippus",
+          "interactsWith"
+        ],
+        [
+          "Cyrestis thyodamas",
+          "interactsWith"
+        ],
+        [
+          "Euploea core core",
+          "interactsWith"
+        ]
+      ],
+      "Birds": [
+        [
+          "Muscicapa dauurica",
+          "interactsWith"
+        ],
+        [
+          "Cyclopsitta diophthalma",
+          "eats"
+        ],
+        [
+          "Megalaima haemacephala",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Moraceae",
+    "accepted": "Ficus racemosa",
+    "gbif": 5361904,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Ficus+racemosa&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-142": {
+    "names": {
+      "English": "Bodhi tree",
+      "Hindi": "pipal"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Howardia biclavis",
+          "interactsWith"
+        ],
+        [
+          "Parlatoria proteus",
+          "interactsWith"
+        ],
+        [
+          "Aleuroplatus spina",
+          "interactsWith"
+        ],
+        [
+          "Baeoentedon balios",
+          "interactsWith"
+        ]
+      ],
+      "Birds": [
+        [
+          "Columba livia domestica",
+          "interactsWith"
+        ],
+        [
+          "Sturnia blythii",
+          "interactsWith"
+        ],
+        [
+          "Ploceus philippinus",
+          "interactsWith"
+        ],
+        [
+          "Gracupica contra",
+          "interactsWith"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Euploea core",
+          "interactsWith"
+        ],
+        [
+          "Iraota timoleon",
+          "interactsWith"
+        ],
+        [
+          "Iraota timoleon",
+          "eats"
+        ],
+        [
+          "Euploea core",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Moraceae",
+    "accepted": "Ficus religiosa",
+    "gbif": 5361935,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Ficus+religiosa&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-143": {
+    "names": {
+      "English": "Albayi",
+      "Marathi": "पायर"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Choreutis aegyptiaca",
+          "eats"
+        ],
+        [
+          "Ceroplastes rusci",
+          "hasHost"
+        ],
+        [
+          "Icerya aegyptiaca",
+          "hasHost"
+        ],
+        [
+          "Sycophila batheri",
+          "interactsWith"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Cyrestis thyodamas",
+          "hasHost"
+        ],
+        [
+          "Euploea corinna",
+          "eats"
+        ]
+      ],
+      "Birds": [
+        [
+          "Megalaima haemacephala",
+          "eats"
+        ],
+        [
+          "Aethopyga siparaja",
+          "eats"
+        ],
+        [
+          "Zosterops palpebrosus",
+          "eats"
+        ],
+        [
+          "Iole propinqua",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Moraceae",
+    "accepted": "Ficus virens",
+    "gbif": 9512597,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Ficus+virens&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-144": {
+    "names": {
+      "English": "Champak, Champak tree, Joy Perfume Tree, Champaca, Yellow Champaka, Orange Chempaca, Orange Champak, Orange Champaka, Chempaca Merah, Sapu, Cempaka Kuning"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Brachymeria jambolana",
+          "interactsWith"
+        ],
+        [
+          "Hyposidra talaca",
+          "interactsWith"
+        ],
+        [
+          "Diabolocatantops innotabilis",
+          "interactsWith"
+        ],
+        [
+          "Orgyia leucostigma",
+          "pathogenOf"
+        ]
+      ],
+      "Birds": [
+        [
+          "Ocyceros birostris",
+          "interactsWith"
+        ],
+        [
+          "Pycnonotus jocosus",
+          "interactsWith"
+        ],
+        [
+          "Psittinus cyanurus",
+          "interactsWith"
+        ],
+        [
+          "Corvus splendens",
+          "eats"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Charaxes psaphon",
+          "interactsWith"
+        ],
+        [
+          "Graphium agamemnon",
+          "interactsWith"
+        ],
+        [
+          "Graphium doson",
+          "interactsWith"
+        ],
+        [
+          "Papilio demoleus",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Magnoliaceae",
+    "accepted": "Magnolia champaca",
+    "gbif": 3153099,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Magnolia+champaca&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-145": {
+    "names": {
+      "English": "Kadam",
+      "Hindi": "kadam",
+      "Marathi": "कदंब",
+      "Bengali": "কদম",
+      "Tamil": "கடம்பு",
+      "Telugu": "కదంబము",
+      "Kannada": "ಕದಂಬ",
+      "Malayalam": "കടമ്പു"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Daphnis hypothous",
+          "interactsWith"
+        ],
+        [
+          "Cephonodes hylas",
+          "interactsWith"
+        ],
+        [
+          "Daphnis nerii",
+          "interactsWith"
+        ],
+        [
+          "Bactrocera dorsalis",
+          "pathogenOf"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Moduza procris",
+          "interactsWith"
+        ],
+        [
+          "Euthalia aconthea",
+          "eats"
+        ],
+        [
+          "Euploea core",
+          "eats"
+        ],
+        [
+          "Hasora chromus",
+          "eats"
+        ]
+      ],
+      "Birds": [
+        [
+          "Aves",
+          "vectorOf"
+        ]
+      ]
+    },
+    "family": "Rubiaceae",
+    "accepted": "Neolamarckia cadamba",
+    "gbif": 2896888,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Neolamarckia+cadamba&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-146": {
+    "names": {
+      "Marathi": "Surangi"
+    },
+    "wildlife": {
+      "Bees": [
+        [
+          "Apis dorsata",
+          "eats"
+        ],
+        [
+          "Apis cerana",
+          "eats"
+        ]
+      ],
+      "Other insects": [
+        [
+          "Conotrachelus",
+          "preysOn"
+        ],
+        [
+          "Anchonus",
+          "preysOn"
+        ],
+        [
+          "Conotrachelus sp. cur164SG",
+          "preysOn"
+        ]
+      ]
+    },
+    "family": "Calophyllaceae",
+    "accepted": "Mammea suriga",
+    "gbif": 3712686,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Mammea+suriga&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-147": {
+    "names": {
+      "English": "American Mahogany"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Hemiberlesia lataniae",
+          "interactsWith"
+        ],
+        [
+          "Howardia biclavis",
+          "interactsWith"
+        ],
+        [
+          "Mycetaspis defectopalus",
+          "interactsWith"
+        ],
+        [
+          "Hypsipyla grandella",
+          "interactsWith"
+        ]
+      ]
+    },
+    "family": "Meliaceae",
+    "accepted": "Swietenia mahagoni",
+    "gbif": 3190485,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Swietenia+mahagoni&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-148": {
+    "names": {
+      "English": "Black Plum",
+      "Hindi": "jaman",
+      "Sanskrit": "जम्बूफलम्",
+      "Marathi": "जांभूळ",
+      "Bengali": "জাম",
+      "Punjabi": "ਜਾਮਣ",
+      "Tamil": "இலவங்கம்",
+      "Telugu": "నేరేడు",
+      "Malayalam": "ഞാവൽ"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Pterogonius kanalensis",
+          "interactsWith"
+        ],
+        [
+          "Aspidiotus destructor",
+          "interactsWith"
+        ],
+        [
+          "Dialeurodes",
+          "interactsWith"
+        ],
+        [
+          "Singhiella bicolor",
+          "interactsWith"
+        ]
+      ],
+      "Bees": [
+        [
+          "Apis dorsata",
+          "interactsWith"
+        ],
+        [
+          "Apis dorsata",
+          "eats"
+        ],
+        [
+          "Apis florea",
+          "eats"
+        ]
+      ],
+      "Birds": [
+        [
+          "Leptocoma zeylonica",
+          "interactsWith"
+        ],
+        [
+          "Eudynamys scolopaceus",
+          "interactsWith"
+        ],
+        [
+          "Zosterops japonicus",
+          "eats"
+        ],
+        [
+          "Leiothrix lutea",
+          "eats"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Phocides lilea",
+          "interactsWith"
+        ],
+        [
+          "Flos apidanus",
+          "eats"
+        ],
+        [
+          "Badamia exclamationis",
+          "eats"
+        ],
+        [
+          "Euploea core",
+          "eats"
+        ]
+      ]
+    },
+    "family": "Myrtaceae",
+    "accepted": "Syzygium cumini",
+    "gbif": 3183840,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Syzygium+cumini&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-149": {
+    "names": {
+      "English": "Arjun tree",
+      "Hindi": "arjuna",
+      "Sanskrit": "अर्जुनवृक्षः",
+      "Bengali": "অর্জুন",
+      "Assamese": "অৰ্জুন",
+      "Punjabi": "ਅਰਜੁਨ",
+      "Gujarati": "અર્જુન",
+      "Odia": "ଅର୍ଜୁନ",
+      "Tamil": "வெண் மருது",
+      "Telugu": "అర్జున చెట్టు",
+      "Kannada": "ಅರ್ಜುನ ಮರ",
+      "Malayalam": "അർജുന മരം"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Encarsia occultans",
+          "interactsWith"
+        ],
+        [
+          "Sphaerotrypes globulus",
+          "interactsWith"
+        ],
+        [
+          "Aprostocetus bouceki",
+          "interactsWith"
+        ],
+        [
+          "Mestocharella indica",
+          "interactsWith"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Arhopala amantes",
+          "interactsWith"
+        ],
+        [
+          "Arhopala amantes",
+          "hasHost"
+        ]
+      ],
+      "Bees": [
+        [
+          "Apis florea",
+          "eats"
+        ],
+        [
+          "Apis florea",
+          "visitsFlowersOf"
+        ]
+      ]
+    },
+    "family": "Combretaceae",
+    "accepted": "Terminalia arjuna",
+    "gbif": 3699548,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Terminalia+arjuna&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  },
+  "PRC-REST-150": {
+    "names": {
+      "English": "Indian tuliptree",
+      "Marathi": "पारस पिंपळ",
+      "Bengali": "পরশপিপুল",
+      "Tamil": "பூவரசன்"
+    },
+    "wildlife": {
+      "Other insects": [
+        [
+          "Dysdercus andreae",
+          "interactsWith"
+        ],
+        [
+          "Coccinellidae",
+          "interactsWith"
+        ],
+        [
+          "Haritalodes derogata",
+          "interactsWith"
+        ],
+        [
+          "Xylosandrus crassiusculus",
+          "interactsWith"
+        ]
+      ],
+      "Butterflies": [
+        [
+          "Coladenia indrani",
+          "interactsWith"
+        ],
+        [
+          "Cogia indrani",
+          "interactsWith"
+        ],
+        [
+          "Neptis jumbah",
+          "eats"
+        ],
+        [
+          "Phocides batabano batabano",
+          "visitsFlowersOf"
+        ]
+      ],
+      "Birds": [
+        [
+          "Gracupica contra",
+          "interactsWith"
+        ],
+        [
+          "Psilopogon haemacephalus",
+          "interactsWith"
+        ]
+      ],
+      "Bees": [
+        [
+          "Xylocopa sonorina",
+          "interactsWith"
+        ],
+        [
+          "Apis mellifera",
+          "pollinates"
+        ],
+        [
+          "Trigona spinipes",
+          "visitsFlowersOf"
+        ],
+        [
+          "Trigona",
+          "visitsFlowersOf"
+        ]
+      ]
+    },
+    "family": "Malvaceae",
+    "accepted": "Thespesia populnea",
+    "gbif": 3152795,
+    "recordsUrl": "https://api.globalbioticinteractions.org/interaction?targetTaxon=Thespesia+populnea&fields=source_taxon_name%2Csource_taxon_path%2Cinteraction_type%2Ctarget_taxon_name&limit=500"
+  }
+}

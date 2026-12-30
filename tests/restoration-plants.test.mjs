@@ -41,6 +41,15 @@ test('collection, admin controls and enquiry pricing are isolated from balcony c
   assert.match(read('app/api/admin/content/route.ts'),/restoration: "restoration_plants"/);
   assert.match(read('components/admin-content-manager.tsx'),/Trees & Restoration Plants/);
   assert.match(read('app/api/assessments/route.ts'),/Quotation required/);
-  assert.match(read('components/restoration-plants-page.tsx'),/Load 12 more plants/);
+  assert.match(read('components/platform-app.tsx'),/Load 12 more plants/);
   assert.match(read('lib/cart.ts'),/isQuotedItem/);
+});
+
+test('restoration profiles are keyed to the original SKUs and separate visiting from pollination',()=>{
+  const profiles=JSON.parse(read('data/restoration-profiles.json'));
+  assert.deepEqual(Object.keys(profiles),plants.map(p=>p.sku));
+  for(const profile of Object.values(profiles)) assert.ok(profile.family && Number.isInteger(profile.gbif));
+  assert.equal(profiles['PRC-REST-001'].accepted,'Justicia adhatoda');
+  assert.match(read('components/restoration-wildlife-profile.tsx'),/Flower visitor/);
+  assert.match(read('components/restoration-wildlife-profile.tsx'),/Recorded pollinator/);
 });

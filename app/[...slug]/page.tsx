@@ -15,7 +15,7 @@ export async function generateMetadata({params}:{params:Promise<{slug?:string[]}
   if(plant) return {title:`${plant.commonName} | Prachurja™`,description:`${plant.botanicalName}. ${plant.installation}. ${plant.sunlight}. Plant + pot + soil mix ₹${plant.retailBundlePrice}.`};
   const tree=slug[0]==="restoration-plants" ? restorationCatalogue.find(p=>p.id===slug[1]) : undefined;
   if(tree) return {title:`${tree.botanicalName} | Prachurja™`,description:`${tree.botanicalName} · ${tree.layer}. Explore the Trees & Restoration Plants collection. Availability and pricing confirmed on enquiry.`};
-  if(slug[0]==="trees-restoration-plants") return {title:"Trees & Restoration Plants | Prachurja™",description:"Explore 150 original planting entries across shrub, sub-tree, tree and canopy layers."};
+  if(slug[0]==="nursery") return {title:"Native Products & Plant Nursery | Prachurja™",description:"Explore trees and restoration plants by planting layer, plus three Mumbai balcony plant collections."};
   return {};
 }
 
@@ -26,6 +26,7 @@ const protectedPortals = new Set(["/client", "/partner-portal", "/field", "/admi
 export default async function PrototypeRoute({ params }: { params: Promise<{ slug?: string[] }> }) {
   const { slug = [] } = await params;
   const pathname = `/${slug.join("/")}`;
+  if (pathname === "/trees-restoration-plants") redirect("/nursery");
 
   if ((protectedPortals.has(pathname) || pathname === "/portal") &&
       (!process.env.SUPABASE_URL || !process.env.SUPABASE_PUBLISHABLE_KEY)) {

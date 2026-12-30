@@ -983,3 +983,22 @@ footer { padding: 64px 0 22px; background: #0d2721; color: white; }
 .detail-grid>*{min-width:0}.detail-copy h1,.plant-photo-note{overflow-wrap:anywhere}.spec-table dd{min-width:0;overflow-wrap:anywhere}.breadcrumb{flex-wrap:wrap}
 .restoration-layer-overview{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin-bottom:2rem}.restoration-layer-overview button{display:flex;flex-direction:column;align-items:flex-start;gap:.6rem;text-align:left;border:1px solid #d4ddcf;background:#fff;padding:1.4rem;color:#173f35}.restoration-layer-overview button[aria-pressed=true]{background:#173f35;color:#fff}.restoration-layer-overview span{font-size:.8rem;color:#b96743}.restoration-layer-overview b{font-size:1.15rem}.restoration-tabs{display:flex;flex-wrap:wrap;margin-bottom:1.5rem}.restoration-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem}.restoration-card{border:1px solid #d4ddcf;background:#fff;min-width:0;display:flex;flex-direction:column}.restoration-card>a{display:block;background:#edf1e8}.restoration-card img{width:100%;height:240px;object-fit:contain}.restoration-card-copy{padding:1.4rem;display:flex;flex:1;flex-direction:column;align-items:flex-start;gap:.6rem}.restoration-card-copy h2{font-size:1.7rem;line-height:1.2;margin:0;overflow-wrap:anywhere}.restoration-card-copy i{color:#617066;font-size:.9rem}.restoration-card-copy>small{font-size:.75rem;color:#7a827a}.restoration-card-copy .button-row{margin-top:auto;padding-top:.7rem;gap:1rem;flex-wrap:wrap}.restoration-card-copy p{font-size:.9rem}.restoration-quote{padding:1rem 0;font-weight:600;color:#173f35}.restoration-detail-image{width:100%;height:480px;object-fit:contain;background:#edf1e8}.restoration-collection .qty{flex-wrap:wrap}.restoration-collection .qty output{padding:0 1rem}.restoration-reference-note{font-size:.875rem;color:#617066;max-width:850px;margin-top:2rem}.restoration-reference-note a{text-decoration:underline}.restoration-collection-link{display:flex;align-items:center;justify-content:space-between;gap:1rem;border:1px solid #c9d6c0;background:#edf1e8;padding:1.2rem 1.5rem;margin-bottom:2rem;color:#173f35}.restoration-collection-link small{display:block;margin-top:.3rem}.restoration-collection-link svg{flex-shrink:0}@media(max-width:1000px){.restoration-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.restoration-layer-overview{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.restoration-cards{grid-template-columns:1fr}.restoration-card img{height:260px}.restoration-card-copy h2{font-size:1.55rem}.restoration-layer-overview{gap:.6rem}.restoration-layer-overview button{padding:1rem}.restoration-layer-overview b{font-size:1rem}.restoration-detail-image{height:310px}.restoration-collection .detail-copy h1{font-size:2.25rem}.restoration-collection .page-hero h1{font-size:2.7rem}.restoration-collection-link{padding:1rem}.restoration-tabs button{font-size:.8rem}}
 .restoration-collection .page-hero .eyebrow{color:#ead4bc}
+.nursery-restoration-card > a:first-child{display:block;min-width:0}
+.nursery-restoration-card img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.nursery-restoration-card.plant-card-list img{height:100%;min-height:190px}
+.wildlife-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:20px;margin-top:24px}
+.wildlife-panel{border:1px solid var(--line);background:#fff;padding:clamp(16px,3vw,32px)}
+.wildlife-panel h3{margin:0 0 16px}
+.wildlife-names{margin:0}
+.wildlife-names div{display:grid;grid-template-columns:minmax(85px,.85fr) minmax(0,1.4fr);gap:12px;border-top:1px solid var(--line);padding:9px 0;overflow-wrap:anywhere}
+.wildlife-names dt,.wildlife-note{color:#52665a;font-size:.9rem}
+.wildlife-names dd{margin:0}
+.wildlife-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.wildlife-groups > div{border-top:1px solid var(--line);padding-top:10px;overflow-wrap:anywhere}
+.wildlife-groups h4{margin:0;color:var(--forest)}
+.wildlife-groups ul{margin:.55rem 0 0;padding-left:1.1rem}
+.wildlife-groups li{margin-bottom:.4rem}
+.wildlife-note{margin-top:16px}
+.wildlife-note a{text-decoration:underline;text-underline-offset:.15em}
+@media(max-width:900px){.wildlife-grid{grid-template-columns:1fr}}
+@media(max-width:480px){.wildlife-groups{grid-template-columns:1fr}}
